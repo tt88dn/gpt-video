@@ -1,0 +1,2 @@
+# Required for Bloomwork, not for unrelated cases or an offline receipt audit.
+opencv-python-headless==4.13.0.92

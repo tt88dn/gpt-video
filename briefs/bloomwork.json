@@ -1,0 +1,10 @@
+{
+  "id": "bloomwork",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "frames": 360,
+  "audio": false,
+  "turn_frame": 240,
+  "first_direction": "clockwise"
+}

@@ -1,0 +1,139 @@
+{
+  "comparison_sha256": "6c30f0fbeaf0b0e320a1053a2f1bb0bd3ec13b54429b5ecd25d37f01c2980f98",
+  "constant_10_degree_offset": {
+    "adjacent_matches": 0,
+    "angle_misses": 360,
+    "contact_misses": 360,
+    "decoded_frames": 360,
+    "max_angle_error_deg": 10.166452,
+    "max_contact_error_px": 37.539537,
+    "max_phase_error_pitch": 0.499998,
+    "max_step_error_deg": 0.163508,
+    "media_sha256": "a61321c5663835f8edcf8c34742076d2aad67f770503fb46d7bc3ee3be376f9f",
+    "min_phase_error_pitch": 0.498577,
+    "phase_misses": 360,
+    "reason": "tooth phase F0: 0.4998 > 0.008 (mesh_pitch)",
+    "status": "reject"
+  },
+  "cover": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      94
+    ],
+    "decoded_frames": 360,
+    "identical_rgb_region_hashes": {
+      "contact": 360,
+      "gold_far_side": 360,
+      "turquoise_body": 360
+    },
+    "media_sha256": "088cf6dc45eef48cb77d0bdbd4ecb1973c8ae260d85582e7d710cc47236c3930",
+    "reason": "unknown: ruby 2 absent, split or ambiguous at F94",
+    "status": "unknown",
+    "unknown_frames": [
+      94
+    ]
+  },
+  "frame_numbers": [
+    0,
+    94,
+    310
+  ],
+  "matched_overview_frame": 94,
+  "mesh": {
+    "adjacent_matches": 0,
+    "angle_misses": 0,
+    "changed_frames": [
+      92,
+      93,
+      94,
+      95,
+      96
+    ],
+    "contact_misses": 5,
+    "decoded_frames": 360,
+    "identical_rgb_region_hashes": {
+      "gold_body": 360,
+      "gold_far_side": 360,
+      "turquoise_body": 360
+    },
+    "max_angle_error_deg": 0.17141,
+    "max_contact_error_px": 40.655269,
+    "max_phase_error_pitch": 0.001486,
+    "max_step_error_deg": 0.157899,
+    "media_sha256": "b8e75080c3288f51872cfe56dc3a634f3807aff86b8b52f8aeaf59886659e9f9",
+    "min_phase_error_pitch": 2e-06,
+    "phase_misses": 0,
+    "reason": "contact profile F92: 40.6553 > 8 (contact_px)",
+    "status": "reject"
+  },
+  "original": {
+    "adjacent_matches": 0,
+    "angle_misses": 0,
+    "contact_misses": 0,
+    "decoded_frames": 360,
+    "max_angle_error_deg": 0.17141,
+    "max_contact_error_px": 7.08481,
+    "max_phase_error_pitch": 0.001486,
+    "max_step_error_deg": 0.157899,
+    "media_sha256": "9ba23d9f6800a4a4b6199403e851af457717863f5f8bf215b9b6e8b6d2de26ed",
+    "min_phase_error_pitch": 2e-06,
+    "phase_misses": 0,
+    "status": "pass"
+  },
+  "phase_limit_pitch": 0.008,
+  "rim": {
+    "adjacent_matches": 0,
+    "angle_misses": 0,
+    "changed_frames": [
+      92,
+      93,
+      94,
+      95,
+      96
+    ],
+    "contact_misses": 0,
+    "decoded_frames": 360,
+    "identical_rgb_region_hashes": {
+      "contact": 360,
+      "gold_body": 360,
+      "turquoise_body": 360
+    },
+    "max_angle_error_deg": 0.17141,
+    "max_contact_error_px": 7.08481,
+    "max_phase_error_pitch": 0.481879,
+    "max_step_error_deg": 0.157899,
+    "media_sha256": "e45e618e961c85bfd23efcd115f844c535e8c17e36286319db923476a79c67e8",
+    "min_phase_error_pitch": 2e-06,
+    "phase_misses": 5,
+    "reason": "tooth phase F92: 0.4819 > 0.008 (mesh_pitch)",
+    "status": "reject"
+  },
+  "shaft": {
+    "adjacent_matches": 0,
+    "angle_misses": 5,
+    "changed_frames": [
+      92,
+      93,
+      94,
+      95,
+      96
+    ],
+    "contact_misses": 5,
+    "decoded_frames": 360,
+    "identical_rgb_region_hashes": {
+      "contact": 360,
+      "gold_far_side": 360,
+      "turquoise_body": 360
+    },
+    "max_angle_error_deg": 9.589616,
+    "max_contact_error_px": 40.568524,
+    "max_phase_error_pitch": 0.001486,
+    "max_step_error_deg": 9.67613,
+    "media_sha256": "752d629bc455512e8ea693a2e07fbe1b058b6cc79e83cc1c90c668623595562f",
+    "min_phase_error_pitch": 2e-06,
+    "phase_misses": 0,
+    "reason": "ruby angle F92: 9.5896 > 0.25 (angle_deg)",
+    "status": "reject"
+  },
+  "step_limit_deg": 0.35
+}

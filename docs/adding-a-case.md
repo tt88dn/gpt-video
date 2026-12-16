@@ -1,6 +1,6 @@
 # Add one case without invalidating the whole lab
 
-Start with a falsifiable question and a **specific incorrect file** that the verifier must catch. A second backdrop with the same failure mode is not a new skill. Keep new code under review before importing it: these modules run as ordinary local Python, not in a sandbox.
+Start with a falsifiable question and a **specific incorrect file** that the verifier must catch. A second backdrop with the same failure mode is not a new skill. For moving parts that interact, follow the [complex-motion checklist](complex-motion.md) before accepting evidence. Keep new code under review before importing it: these modules run as ordinary local Python, not in a sandbox.
 
 1. Pick a lowercase identifier such as `latch`. Use only letters and digits so the Python module and agent skill names agree. A file `lab/cases/latch.py` is discovered automatically. Do not edit the central registry.
 2. Write `skills/latch/SKILL.md`: YAML name and description, a concrete use case, creative decisions, how to vary the brief, and what a pass cannot tell you. Keep references relative to the repository.

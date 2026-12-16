@@ -1,0 +1,37 @@
+{
+  "alternate_render": {
+    "control": {
+      "mutation": "advance the exposed gold rim by three frames at F92-96, keeping both rubies",
+      "reason": "tooth phase F92: 0.4569 > 0.008 (mesh_pitch)",
+      "rejected": true
+    },
+    "first_direction": "counterclockwise",
+    "maxima": {
+      "angle_deg": 0.160172,
+      "contact_px": 6.628618,
+      "max_gap_px": 48.0,
+      "mesh_pitch": 0.001486,
+      "orbit_px": 0.358549,
+      "registration_pitch": 0.007676,
+      "shaft_pitch": 0.013378,
+      "step_deg": 0.165808,
+      "tooth_pitch": 0.008389
+    },
+    "media_sha256": "ee810bf7dcb1d32fa2443747a9b84c0ffaacda45d4f6c563d5c7775d24a04a85",
+    "result_under_original": "ruby angle F1: 7.5695 > 0.25 (angle_deg)",
+    "turn_frame": 262
+  },
+  "authoring_model": "gpt-6.3-astra",
+  "calibration": "The largest step error is 0.157899 degrees per frame in the original and 0.163508 in the half-pitch control, both below 0.35. The free-arc error is at most 0.001486 pitch in the original and at least 0.498577 in the control. The 0.008 pitch limit is local to these colours, camera, dimensions and encode.",
+  "case": "bloomwork",
+  "controls": "The main encoded challenge advances only the free gold rim. Separate matched scans change the mesh window or the gold centre. At F94 a missing stone blocks verification. RGB hashes establish preservation of the named crops, not every pixel of either wheel. A whole-pitch identity error is covered by a synthetic track test, not another master.",
+  "entry_points": "The main run and standalone verify accepted the original. Standalone verify rejected the offset at F0. The covered stone at F94 and a missing OpenCV environment both returned unknown with a nonzero exit.",
+  "limits": "The visible flat silhouette is tested against a calibrated envelope. No hidden surfaces, physical mesh, manufacturing tolerance, disengagement, sound, moving camera or real mechanism is certified.",
+  "observation": "The turquoise and gold flowers turn in opposite directions, approach a common reversal at F240 and unwind. The red stones track different petals through more than a full turn. In the correct crop a dark gap separates the teeth. With a 10-degree head start the gold teeth cover the turquoise ones even though the speed change stays on target.",
+  "paired_sha256": "7c0cf226e4d32fbce0023baa8635bc77f22ae27fd6c1c13888bb0d789f07c58e",
+  "proof_sha256": "c755a90f8eacaafbc9cf4d4d228eb9c1cc61cb7c7b56541a11beaa5ad86c6916",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-16",
+  "review_type": "Agent inspection of the decoded eight-frame sheet, 24 ordered overview frames, 13 adjacent mesh crops at F234-246 and the matched F0, F94 and F310 crops from the two masters. All-frame measurements are automatic; no continuous playback claim.",
+  "reviewed_sheets": true
+}

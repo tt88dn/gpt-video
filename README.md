@@ -2,7 +2,7 @@
 
 **A video skill earns its place by rendering a scene and catching a deliberately bad version.**
 
-Fifteen original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
+Sixteen original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
 
 | Study | What happens | What the test caught |
 |---|---|---|
@@ -21,6 +21,7 @@ Fifteen original, editable studies. No borrowed footage, font downloads, sample 
 | [Glasshouse](skills/glasshouse/SKILL.md) · [proof](evidence/glasshouse/proof.json) | Six numbered rings reveal clues in a greenhouse. 7 s · landscape · silent. | [Two independent errors](evidence/glasshouse/paired.json) at F330: a winking cat with every ring correct, and a wrong ring on unchanged art. |
 | [Fireside](skills/fireside/SKILL.md) · [proof](evidence/fireside/proof.json) | Two neighbours share a tray of cocoa for 53 frames before one lets go. 5 s · landscape · silent. | [The tray lifted 40 px or slipped 20 px sideways](evidence/fireside/paired.json). Both versions passed every sleeve check. The slide left no vertical gap. |
 | [Moonchime](skills/moonchime/SKILL.md) · [proof](evidence/moonchime/proof.json) | A ruby swings twice while a turquoise planet circles a sleeping moon. 5 s · landscape · silent. | [Swapping two nearby poses](evidence/moonchime/paired.json) kept both endpoint pictures and the join step identical, yet reversed the ruby on each side. |
+| [Bloomwork](skills/bloomwork/SKILL.md) · [proof](evidence/bloomwork/proof.json) | Two enamel flowers wind and reverse together. 6 s · landscape · silent. | A half-tooth slip passed every speed check but failed the mesh test in all 360 frames. |
 
 <table><tr>
 <td width="25%"><a href="evidence/seedling/sheet.jpg"><img src="evidence/seedling/sheet.jpg" alt="Droplet misses a sad planter, then a second drop makes the flower bloom"></a></td>
@@ -59,7 +60,9 @@ Fifteen original, editable studies. No borrowed footage, font downloads, sample 
 
 **Moonchime: [decoded frames](evidence/moonchime/sheet.jpg) · [two loops](evidence/moonchime/paired.json) · [upper dial](evidence/moonchime/planet.json).** Run `python -m lab run moonchime`, `python -m tools.moonchime_pair` and `python -m tools.moonchime_planet`. Check the two middle columns in `build/moonchime/comparison.jpg`: the first two rows have the same join. Look one frame farther out to see the reversal. The last row is an intentional turn. The [separate upper-dial check](tools/moonchime_planet.py) uses [Pillow channel masks](https://pillow.readthedocs.io/en/stable/reference/ImageChops.html#PIL.ImageChops.logical_and) to track the planet independently. A covered planet returns **unknown**, not a pass.
 
-These are contact sheets from **decoded delivery files**, not storyboard sketches. The fifteen studies cover 5,332 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
+**Bloomwork: [decoded frames](evidence/bloomwork/sheet.jpg) · [paired controls](evidence/bloomwork/paired.json) · [complex-motion checklist](docs/complex-motion.md).** Run `python -m lab run bloomwork` and `python -m tools.bloomwork_pair`. Compare the two F94 crops in `build/bloomwork/comparison.jpg`. The gold tooth should enter a gap, not cover the turquoise tooth. The normal verifier uses OpenCV on the decoded frames.
+
+These are contact sheets from **decoded delivery files**, not storyboard sketches. The sixteen studies cover 5,692 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
 
 ## Run a study
 
@@ -68,11 +71,13 @@ Use Python 3.11+, Pillow with FreeType for the mock interface, and a local FFmpe
 ```sh
 python3 -m venv .venv
 . .venv/bin/activate
-python -m pip install -r requirements.txt
+python -m pip install -r requirements.txt -r lab/motion/requirements.txt
 python -m lab audit
 python -m lab run resonance
 python -m lab audit resonance --local
 ```
+
+The second requirements file pins OpenCV for Bloomwork and the full test suite. It is not needed to audit existing receipts or run the other fifteen studies. Keep the optional human-footage environment separate.
 
 Open **`build/resonance/resonance.mp4`**. The same folder contains `sheet.jpg` and `proof.json`. A rerun replaces that case's local outputs only after its checks pass. It does not update the repository's reviewed evidence.
 
@@ -88,13 +93,14 @@ Change `open_at` in [the camera brief](briefs/aperture.json) from 57 to 73. Now 
 
 ## What is verified?
 
-Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these fifteen studies. The two musical studies used separate visual and audio authoring passes. **Python, Pillow, NumPy and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The fifteen renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
+Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these sixteen studies. The two musical studies used separate visual and audio authoring passes. **Python, Pillow, NumPy, OpenCV and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The sixteen renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
 
 The runner checks rational presentation times, dimensions, stream origins, duration, colour tags and a full RGB decode. Each profile adds its own physical observation. For example, Resonance checks 2,880 flower states against 21 audio attacks, with zero measured sample lag on this build. No adjacent decoded RGB checksums matched. That is not proof of perfect motion or audience comprehension. Different encoders can produce different file hashes.
 
 ## Explore and extend
 
 - [Research notes: two starting points and thirteen related projects](docs/related-work.md)
+- [Check complex motion and choose an open-source method](docs/complex-motion.md)
 - [Add a genre and its acceptance test](docs/adding-a-case.md)
 - [Unverified ideas, separate from the gallery](docs/queue.md)
 - [Coordinate periodic runs without overlapping work](docs/lease.md)
