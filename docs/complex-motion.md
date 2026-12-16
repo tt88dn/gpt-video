@@ -30,3 +30,28 @@ The wheels start tooth to gap, turn more than once and reverse together at F240.
 Run `python -m lab run bloomwork` and `python -m tools.bloomwork_pair` after installing [the pinned dependency](../lab/motion/requirements.txt). The latter writes `build/bloomwork/comparison.jpg` and matches SHA-256 hashes of selected RGB crops. Both pivots and the camera stay fixed. This gate is not calibrated for disengagement, an oblique camera or a different palette.
 
 **Method choice.** [SciPy's coordinate mapper](https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.map_coordinates.html) ([BSD license](https://github.com/scipy/scipy/blob/v1.17.0/LICENSE.txt)) could resample the arcs. OpenCV also supplies contour fitting and component statistics in the same headless package. Tested with [opencv-python-headless 4.13.0.92](https://pypi.org/project/opencv-python-headless/4.13.0.92/) and [OpenCV 4.13.0, Apache-2.0](https://github.com/opencv/opencv/blob/4.13.0/LICENSE). The packaging scripts are MIT; the wheel carries separate third-party terms, including FFmpeg. No wheel, model or external artwork is bundled.
+
+## Stillwater: a two-frame echo
+
+[Skill](../skills/stillwater/SKILL.md) · [Decoded comparison](../evidence/stillwater/comparison.jpg) · [Profile](../lab/cases/stillwater.py) · [Measured controls](../evidence/stillwater/paired.json)
+
+When the bird hovers, a frozen reflection can have the correct **position** but the wrong **pose**. Test the two separately. This illustration uses a flat, horizontal mirror and a translating camera. Both the bird and the camera change position. The reflection must use the bird's current pose in the camera's current coordinates.
+
+1. Recover the horizontal camera offset from the two purple lamp bases, 1,500 px apart. Read the four-row waterline across twelve 80 px sections between them. Both bases must agree with the line. Reject a camera path error over 0.75 px. Missing, duplicate or inconsistent references are **unknown**, not estimated from the brief.
+2. Read both green eyes independently. Subtract the measured camera transform before checking the upper eye against the two flight arcs (1.25 px). If the first row below the mirror is `L`, reflected pixel row `y` folds to `2L − 1 − y`. Limit the Euclidean eye mismatch to **0.95 px** per frame.
+3. Fold the warm foreground masks about that axis without aligning their eyes. Measure the fraction of disagreeing pixels in their union (one minus intersection over union), first in the wing band and then across the full silhouette. Limit each to **2.8%** per frame. The wing band is the 230-column slice from 274 to 45 pixels left of the upper eye, inclusive. Any above-limit sample blocks the shot.
+4. In the moving interval F64–87 only, compare world-space eye tracks over integer lags from −4 to +4 frames. Require a unique match below 1 px RMS, at least 3 px better than the next candidate. This diagnoses the control, not a correction: **never** resynchronise before grading. An unmoving eye cannot establish lag.
+
+| Test on decoded H.264 | Deliberately preserved | Result |
+|---|---|---|
+| Original, 300 frames | Hover F124–166, wings still beating | Peak eye error 0.438 px; peak wing mismatch 1.302% |
+| Reflection delayed two frames in F64–87 | Upper crop, camera and both endpoint frames | All 24 miss. Best lag +2 (0.195 px RMS), versus 12.686 px at zero |
+| F136 reflected feather patch from F134 | Upper crop, lower eye crop, current camera translation | Eye passes. Wing mismatch 15.12% on just F136 |
+| Lower eye covered or waterline interrupted at F74 | Upper crop | Each independently returns unknown on F74 |
+| New 72 px rise and second launch at F180 | Longer intentional hover, F124–180 | All 300 pass the new brief, not the original |
+
+Run `python -m lab run stillwater`, then `python -m tools.stillwater_pair`. The latter verifies RGB hashes of the top 480 rows in all 300 frames and, for the isolated feather fault, an 80 × 102 crop around the F136 reflected eye. Both lag controls translate the old patch into the current camera rather than shifting the whole shot. The optional edit is a separate render; its figures are in [the review](../evidence/stillwater/review.json).
+
+**Method choice.** [SciPy ndimage.label](https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.label.html) ([BSD](https://github.com/scipy/scipy/blob/v1.17.0/LICENSE.txt)) can group foreground components. The existing [OpenCV wheel](https://pypi.org/project/opencv-python-headless/4.13.0.92/) also provides [colour masks, flips, XOR and union](https://docs.opencv.org/4.13.0/d2/de8/group__core__array.html) and [component centroids with area checks](https://docs.opencv.org/4.13.0/d3/dc0/group__imgproc__shape.html). The actual `run` and `verify` path requires the pinned 4.13.0.92 headless package with [Apache-2.0 OpenCV 4.13.0](https://github.com/opencv/opencv/blob/4.13.0/LICENSE); packaging scripts are MIT, bundled third-party terms separate. SciPy is an alternative, not a tested dependency. No model, binary or external artwork is redistributed.
+
+These thresholds belong to this artwork, palette and delivery. A matching pair could still share an incorrect wing pose. The test does not infer hidden parts, physical bird anatomy, refraction, real waves, camera roll or perspective.

@@ -1,0 +1,70 @@
+{
+  "alternate_render": {
+    "control": {
+      "mutation": "hold back the reflection by two frames at F64-87 in current camera coordinates",
+      "reason": "mirror_px F64: 12.14895 > 0.95",
+      "rejected": true
+    },
+    "measurements": {
+      "camera_pan_tilt_px": [
+        -298.93557,
+        72.0
+      ],
+      "eyes": 600,
+      "folded_fan_pairs": 300,
+      "folded_silhouettes": 300,
+      "hover_frames_inclusive": [
+        124,
+        180
+      ],
+      "hover_observations": 57,
+      "hover_world_range_xy_px": [
+        0.58547,
+        0.46476
+      ],
+      "lamp_observations": 600,
+      "library": "opencv-python-headless 4.13.0.92",
+      "limits": {
+        "camera_px": 0.75,
+        "fan_loss": 0.028,
+        "flight_px": 1.25,
+        "mirror_px": 0.95,
+        "silhouette_loss": 0.028
+      },
+      "maxima": {
+        "camera_px": 0.493559,
+        "fan_loss": 0.014025,
+        "flight_px": 1.04259,
+        "mirror_px": 0.553907,
+        "silhouette_loss": 0.024792
+      },
+      "mirrored_eye_pairs": 300,
+      "opencv": "4.13.0",
+      "waterline_sections": 3600,
+      "worst_frames": {
+        "camera_px": 191,
+        "fan_loss": 57,
+        "flight_px": 75,
+        "mirror_px": 75,
+        "silhouette_loss": 157
+      }
+    },
+    "media_sha256": "66fa94983db3e0be5e360aaaef3d8b46e91937c3811c3ebbdbd2b695fcb9f7cb",
+    "result_under_original": "flight_px F27: 1.41761 > 1.25",
+    "rise_px": 72,
+    "second_launch": 180
+  },
+  "authoring_model": "gpt-6.3-astra",
+  "calibration": "The original and revised flight stay within 0.554 px eye error and 2.48% silhouette mismatch. The default control peaks at 13.347 px eye error; the one-frame feather fault reaches 15.12% fan mismatch. These limits belong to the reviewed artwork and encoder, not arbitrary exports.",
+  "case": "stillwater",
+  "controls": "The original and rerun match by media, contact-sheet, comparison and paired-report hashes. A camera-compensated two-frame lag at F64-87 leaves all 300 upper strips identical. Replacing just the reflected wing and tail patch at F136 leaves the lower-eye crop intact too. Lost lower eye and broken waterline at F74 were separate H.264 controls.",
+  "entry_points": "The user-facing run and verify commands passed the original. Standalone verify rejected both timing controls and reported unknown for the obscured eye, missing line and missing OpenCV. No implicit fallback.",
+  "limits": "This is a two-dimensional illustrated mirror with camera translation only. Agreement between the masks cannot establish independent feather anatomy, hidden motion, physical optics, waves or perspective.",
+  "observation": "The sunbird rises toward the crescent in two flights. The two shore lights and waterline move together. The bird hovers between flights while the fan opens and closes. The second eye lags the crop guide on the right at F74. At F136 the two eye positions match but the reflected primary feathers point in different directions.",
+  "paired_sha256": "2858ded94e8a387a53aded2408a5df7ab6c794d1877bd7b6d6de2496cb75ebca",
+  "proof_sha256": "3eddffe9bdd9e646a78e730d00e6c2650bfb4947576630afad61386b67f8dd7c",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-16",
+  "review_type": "Agent inspection of the decoded eight-frame sheets for both flight briefs, 25 ordered overview frames, 16 consecutive reflection crops at F129-144 and the two matched control crops at F74 and F136. Full-frame measurements are automatic, not a claim of continuous playback.",
+  "reviewed_sheets": true
+}

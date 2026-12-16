@@ -1,0 +1,10 @@
+{
+  "id": "stillwater",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "frames": 300,
+  "audio": false,
+  "second_launch": 166,
+  "rise_px": 91
+}
