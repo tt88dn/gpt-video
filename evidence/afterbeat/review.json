@@ -1,0 +1,29 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "afterbeat",
+  "controls": "An audio-only cut first fails at F28. The paired control retains all 28 felt contacts, lens starts and scheduled audio attacks but loses six frames of light and sound after each of five doubles. Frame checksums outside the masked lens crops match on both decodes. A different AAC file keeps two channels and 28 attacks but fails the signed stereo check at F6.",
+  "decoded_meter": {
+    "integrated_lufs": -16.0,
+    "loudness_range_lu": 0.4,
+    "method": "FFmpeg ebur128=peak=true on the delivered stereo stream",
+    "true_peak_dbtp": -3.0
+  },
+  "edit_control": {
+    "change": "In an isolated copy remove F24, F114, F264 and F324. Keep only the double at F168 and F174.",
+    "modified_attacks": 24,
+    "modified_lamp_control": "lamp mismatch at F178 (lane 0): expected body, got off",
+    "modified_rejected": "attack mismatch at F24: -206 samples late or early",
+    "modified_sha256": "8f5bfcb06201d5f0f074b8b7a249366381a3405b4879ee68ccc7f011e3494001",
+    "modified_stale_control": "body mismatch at F178 (lane 0, age 4): similarity=-0.012, gain=0.001, RMS=0.00016",
+    "original_rejected": "body mismatch at F24 (lane 3, age 6): similarity=-0.028, gain=6.023, RMS=0.13401",
+    "stale_receipt_rejected": true
+  },
+  "limitation": "The matching windows are tied to this four-pad palette, geometry and single-voice score. They do not test arbitrary percussion, certify every painted joint or replace continuous playback. Sampled images and an audio audition are separate observations.",
+  "observation": "The orange bird rebounds between the two kick contacts at F168 and F174. Its lens is amber at F178 and dark at F184. In the paired control the same lamp is dark too early and the F178\u2013183 stereo RMS drops from 0.135146 to 0.000066. The low kick, ringing hand drum, snare and shaker remain distinct in the original.",
+  "paired_sha256": "a8a7bff8597e633a1db1d91e04ead9e1f1bd6a96ac1fb40e8c13d608ba579664",
+  "proof_sha256": "95917482aa5325158212201c13a2c40332f48cbf53c2e0736b0193211dd94aa1",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-16",
+  "review_type": "Separate visual and audio agents authored the picture and score. The integrating agent reviewed eight decoded contact frames, 59 samples at six-frame intervals, the matched F178 crops and waveforms, and a 24 kHz stereo audition of the full AAC decode. Software measured all 352 frames at 60 fps and both channels at 48 kHz.",
+  "reviewed_sheets": true
+}

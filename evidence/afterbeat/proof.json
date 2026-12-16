@@ -1,0 +1,93 @@
+{
+  "audio": {
+    "attack_frames": 56,
+    "attacks": 28,
+    "body_frames": 204,
+    "max_abs_lag_samples": 0,
+    "max_body_gain": 1.003138,
+    "max_side_gain": 1.009987,
+    "max_silent_rms": 0.001694,
+    "min_attack_similarity": 0.97297,
+    "min_body_gain": 0.962728,
+    "min_body_rms": 0.010575,
+    "min_body_similarity": 0.96859,
+    "min_side_gain": 0.98225,
+    "min_side_similarity": 0.959448,
+    "sample_peak": 0.711337,
+    "sample_rate_hz": 48000,
+    "samples_per_channel": 281600,
+    "silent_frames": 92,
+    "stereo_hits": 28
+  },
+  "case": "afterbeat",
+  "inputs_sha256": {
+    "briefs/afterbeat.json": "d26fca9fdc2dbd79a16b4677007bdfa3ad610766de6485d8302a0759477d801d",
+    "lab/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/__main__.py": "f5466946225d82bd4511482f36c2cf5ff5e7477949fac3b08909d8295d3dbce4",
+    "lab/cases/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/cases/afterbeat.py": "4252eeb82ccbf028d1e85cecedefa5848bc6888c95bf3d81aa7b6f308a08245b",
+    "lab/challenges.py": "985fe77ef3ca979aeb08181f5ad352df546f78c0befaf29b950ad13a9ad5b9ed",
+    "lab/core.py": "946692604735fc843d9a9d4ef86005c25e4cc61deaf7e3f5521c2580437672c6",
+    "lab/paint.py": "f2c45e1970571857e0aa7b0b77c6b492c9885ef2f18094b42b7c1a9a82faa11b",
+    "lab/quality.py": "cb90a19f1ccb067e00f3b43626dae296c54f15e43873354936f0969866468462",
+    "lab/scenes/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/scenes/afterbeat.py": "204dfef0b83ba970bcf2f84e3f6023579b338915d917544c128b53337947676a",
+    "lab/sound/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/sound/afterbeat.py": "8d0e5bc6d05095fc993201bfa2f0c31d53fc81a7dd2c8436f92ec1327cd62b35",
+    "requirements.txt": "a509c49afed3ace9d354d2661e03c151c762d6c300da77c3c3b354be6a364615",
+    "skills/afterbeat/SKILL.md": "4e251d1c749530e05177598d136b0721ec5c8ce5f084b5fc5b6806973e03bf0f",
+    "tools/afterbeat_pair.py": "9799cf5cef16453542bea2619f9fdb0e74422fa9baab81f638d68f1c64a16ff7"
+  },
+  "media_bytes": 7943666,
+  "media_sha256": "658517ff1a00803141492fa37645483962354d59691e89a9cfe4513b7b968bcb",
+  "negative_control": {
+    "mutation": "stale release: silence F28 through F33 after the double on lane 3",
+    "reason": "body mismatch at F28 (lane 3, age 4): similarity=0.089, gain=0.004, RMS=0.00031",
+    "rejected": true
+  },
+  "picture": {
+    "adjacent_crc_matches": 0,
+    "contact_sheet_frames": [
+      0,
+      168,
+      173,
+      174,
+      178,
+      183,
+      184,
+      351
+    ],
+    "frames_tested": 352,
+    "measurements": {
+      "body_frames": 204,
+      "contact_checks": 1408,
+      "doubles": 5,
+      "felt_contacts": 28,
+      "flash_frames": 56,
+      "lamp_frames": 1408,
+      "off_frames": 1148,
+      "starts": 28
+    }
+  },
+  "schema": 1,
+  "sheet_sha256": "2d8d0adbfe85b0a4630dd8f2f1348b3c3b54c74c5a4e8785d9445bae7b958fe2",
+  "streams": {
+    "audio": "AAC stereo",
+    "color": "BT.709 limited",
+    "exact_pts": 352,
+    "fps": 60,
+    "frames": 352,
+    "height": 1080,
+    "sar": "1:1",
+    "seconds": 5.866666666666666,
+    "start_pts": 0,
+    "video": "H.264 yuv420p",
+    "width": 1920
+  },
+  "toolchain": {
+    "ffmpeg": "7.1.6-0+deb13u1",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "python": "3.12.16"
+  }
+}

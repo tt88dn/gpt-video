@@ -1,0 +1,58 @@
+{
+  "audio_rejection": "body mismatch at F28 (lane 3, age 4): similarity=0.089, gain=0.004, RMS=0.00031",
+  "comparison_frame": 178,
+  "comparison_sha256": "9c64c27ea355d972c6ae45623244e8fac51c663eb9ef188fa2983e173f3f8e62",
+  "damaged_audio": {
+    "attack_frames": 56,
+    "attacks": 28,
+    "max_abs_lag_samples": 0,
+    "min_attack_similarity": 0.972633
+  },
+  "damaged_sha256": "63d22eeef8c196ed7f693812a0442af9dd08d09a3fef0fa3be7e825efadb7612",
+  "dual_mono": {
+    "audio": {
+      "attack_frames": 56,
+      "attacks": 28,
+      "max_abs_lag_samples": 0,
+      "min_attack_similarity": 0.939519
+    },
+    "media_sha256": "b596d575a8f4e12a63951aedb65c2da2edabadb4a3642d11f6c29f18a2ed8532",
+    "rejected": "stereo mismatch at F6 (lane 0): L-R similarity=0.000, gain=0.000"
+  },
+  "lamp_rejection": "lamp mismatch at F28 (lane 3): expected body, got off",
+  "largest_remaining_rms_fraction": 0.004383,
+  "lost_lamp_body_frames": 30,
+  "lost_ranges_inclusive": [
+    [
+      28,
+      33
+    ],
+    [
+      118,
+      123
+    ],
+    [
+      178,
+      183
+    ],
+    [
+      268,
+      273
+    ],
+    [
+      328,
+      333
+    ]
+  ],
+  "lost_sound_body_frames": 30,
+  "matching_felt_hits": 28,
+  "matching_lamp_starts": 28,
+  "original_sha256": "658517ff1a00803141492fa37645483962354d59691e89a9cfe4513b7b968bcb",
+  "reference_audio": {
+    "attack_frames": 56,
+    "attacks": 28,
+    "max_abs_lag_samples": 0,
+    "min_attack_similarity": 0.97297
+  },
+  "unchanged_outside_lens_frames": 352
+}
