@@ -1,0 +1,65 @@
+{
+  "audio": null,
+  "case": "seedling",
+  "inputs_sha256": {
+    "briefs/seedling.json": "c66e3b463906965974f97eebdb2a4da6ef92731601f98c0f3d36bafe81d7bc45",
+    "lab/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/__main__.py": "f5466946225d82bd4511482f36c2cf5ff5e7477949fac3b08909d8295d3dbce4",
+    "lab/cases/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/cases/seedling.py": "021bf1af96b11d3898129ba320b3a22fa576152dfaffaf3297e3cbba84ea3425",
+    "lab/challenges.py": "985fe77ef3ca979aeb08181f5ad352df546f78c0befaf29b950ad13a9ad5b9ed",
+    "lab/core.py": "946692604735fc843d9a9d4ef86005c25e4cc61deaf7e3f5521c2580437672c6",
+    "lab/paint.py": "f2c45e1970571857e0aa7b0b77c6b492c9885ef2f18094b42b7c1a9a82faa11b",
+    "lab/quality.py": "cb90a19f1ccb067e00f3b43626dae296c54f15e43873354936f0969866468462",
+    "lab/scenes/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/scenes/seedling.py": "586927c4b4590f45a00daf4bdcb5123df5f9ab7608d7f2b47d8acfeae6c66a1c",
+    "requirements.txt": "a509c49afed3ace9d354d2661e03c151c762d6c300da77c3c3b354be6a364615",
+    "skills/seedling/SKILL.md": "2a3637a66ba7cba807e0057acd967ed648357fa64aecdaad43c3abd3568147bf"
+  },
+  "media_bytes": 1255870,
+  "media_sha256": "b221db28d329adaf78126b4d0901e3a8e1504ba3cc7fcd674e65bebf44c588ff",
+  "negative_control": {
+    "mutation": "occlude bloom for one frame",
+    "reason": "flower vanishes at F303: 0",
+    "rejected": true
+  },
+  "picture": {
+    "adjacent_crc_matches": 0,
+    "contact_sheet_frames": [
+      0,
+      64,
+      86,
+      202,
+      272,
+      419
+    ],
+    "frames_tested": 420,
+    "measurements": {
+      "first_detected_bloom": 255,
+      "hit_frame": 222,
+      "miss_frame": 76,
+      "retained_petals_min_px": 28899
+    }
+  },
+  "schema": 1,
+  "sheet_sha256": "9dc07142518aee5b6a63e8f5541cd5ccc240ddb95c0669f4f6ca4d7f34f85a0e",
+  "streams": {
+    "audio": null,
+    "color": "BT.709 limited",
+    "exact_pts": 420,
+    "fps": 60,
+    "frames": 420,
+    "height": 1080,
+    "sar": "1:1",
+    "seconds": 7.0,
+    "start_pts": 0,
+    "video": "H.264 yuv420p",
+    "width": 1920
+  },
+  "toolchain": {
+    "ffmpeg": "7.1.6-0+deb13u1",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "python": "3.12.16"
+  }
+}

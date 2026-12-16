@@ -1,0 +1,6 @@
+{
+  "id": "seedling", "width": 1920, "height": 1080, "fps": 60, "frames": 420, "audio": false,
+  "miss": 76, "hit": 222, "bloom": 248,
+  "miss_x": 424, "hit_x": 1200,
+  "petals": 10
+}

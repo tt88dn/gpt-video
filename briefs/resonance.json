@@ -1,0 +1,41 @@
+{
+  "id": "resonance",
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "frames": 480,
+  "audio": true,
+  "meter": "6/8",
+  "sound": {
+    "tuning_hz": 440.0,
+    "felt": 0.62,
+    "room": 0.20,
+    "width": 0.68
+  },
+  "notes": [
+    {"frame":   6, "midi": 50, "velocity":  92, "lane": 0},
+    {"frame":  25, "midi": 57, "velocity":  69, "lane": 1},
+    {"frame":  43, "midi": 65, "velocity":  78, "lane": 3},
+    {"frame":  61, "midi": 69, "velocity":  87, "lane": 4},
+    {"frame":  80, "midi": 62, "velocity":  64, "lane": 2},
+
+    {"frame": 117, "midi": 57, "velocity":  80, "lane": 1},
+    {"frame": 136, "midi": 62, "velocity":  70, "lane": 2},
+    {"frame": 154, "midi": 65, "velocity":  80, "lane": 3},
+    {"frame": 173, "midi": 74, "velocity":  88, "lane": 5},
+    {"frame": 192, "midi": 69, "velocity":  69, "lane": 4},
+
+    {"frame": 228, "midi": 50, "velocity":  94, "lane": 0},
+    {"frame": 247, "midi": 57, "velocity":  73, "lane": 1},
+    {"frame": 265, "midi": 62, "velocity":  79, "lane": 2},
+    {"frame": 283, "midi": 65, "velocity":  91, "lane": 3},
+    {"frame": 302, "midi": 69, "velocity":  84, "lane": 4},
+    {"frame": 320, "midi": 74, "velocity": 100, "lane": 5},
+
+    {"frame": 339, "midi": 69, "velocity":  84, "lane": 4},
+    {"frame": 357, "midi": 65, "velocity":  77, "lane": 3},
+    {"frame": 375, "midi": 62, "velocity":  72, "lane": 2},
+    {"frame": 395, "midi": 57, "velocity":  64, "lane": 1},
+    {"frame": 416, "midi": 50, "velocity":  87, "lane": 0}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "seedling",
+  "limitation": "Only the declared contact areas and petal mask were measured. This is not a viewer study.",
+  "observation": "The first drop leaves a separate puddle. The planter changes expression before the large red flower appears.",
+  "proof_sha256": "d3d575f0311c322055a2a708e13d95949cd3de7dd2cd97fbd242cad1ea31c00a",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-16",
+  "review_type": "agent review of decoded contact sheet and measurement record",
+  "reviewed_sheets": true
+}

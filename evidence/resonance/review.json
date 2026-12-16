@@ -1,0 +1,11 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "resonance",
+  "limitation": "The sparse single-note pitch check is not suitable for chords or transcribing an arbitrary recording.",
+  "observation": "The six stamens remain legible above the moving fish. The audio pass auditioned an AAC downmix; final-file checks compared decoded stereo to the synthesized score.",
+  "proof_sha256": "b207764fd5f416a2b7922696c9127720f5df5c5bde634ef704bf1498e7748afa",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-16",
+  "review_type": "agent review of decoded contact sheet and measurement record",
+  "reviewed_sheets": true
+}

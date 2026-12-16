@@ -1,0 +1,4 @@
+{
+  "id": "aperture", "width": 1920, "height": 1080, "fps": 60, "frames": 360, "audio": false,
+  "open_at": 57, "close_at": 204, "blades": 9, "sweep": 245
+}

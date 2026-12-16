@@ -1,0 +1,59 @@
+# Render Skill Lab
+
+**A video skill earns its place by rendering a scene and catching a deliberately bad version.**
+
+Three original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
+
+| Study | What happens | What the test caught |
+|---|---|---|
+| [Seedling](skills/seedling/SKILL.md) · [proof](evidence/seedling/proof.json) | A cloud misses the planter, moves, then waters it. 7 s · landscape · silent. | A flower missing for a single frame, F303. |
+| [Aperture](skills/aperture/SKILL.md) · [proof](evidence/aperture/proof.json) | A moving product shot separates the camera move from an opening iris. 6 s · landscape · silent. | An aperture obscured for one frame, F152. |
+| [Resonance](skills/resonance/SKILL.md) · [proof](evidence/resonance/proof.json) | Two carp pass under six flowers. An original stereo phrase opens them in sequence. 8 s · portrait. | Audio shifted 3,200 samples while every video frame was untouched. |
+
+<table><tr>
+<td width="36%"><a href="evidence/seedling/sheet.jpg"><img src="evidence/seedling/sheet.jpg" alt="Droplet misses a sad planter, then a second drop makes the flower bloom"></a></td>
+<td width="36%"><a href="evidence/aperture/sheet.jpg"><img src="evidence/aperture/sheet.jpg" alt="The turquoise opening grows then shrinks as the framing changes"></a></td>
+<td width="28%"><a href="evidence/resonance/sheet.jpg"><img src="evidence/resonance/sheet.jpg" alt="Carp and illuminated lotus flowers in an indigo pond"></a></td>
+</tr></table>
+
+These are contact sheets from **decoded delivery files**, not storyboard sketches. The initial batch covers 1,260 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
+
+## Run a study
+
+Use Python 3.11+ and a local FFmpeg installation with `ffprobe`, libx264 and AAC on your PATH. Tested on Linux with Python 3.12.16, NumPy 2.3.5, Pillow 13.0.0 and FFmpeg 7.1.6. The commands below use a POSIX shell.
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m lab audit
+python -m lab run resonance
+python -m lab audit resonance --local
+```
+
+Open **`build/resonance/resonance.mp4`**. The same folder contains `sheet.jpg` and `proof.json`. A rerun replaces that case's local outputs only after its checks pass. It does not update the repository's reviewed evidence.
+
+- `python -m lab run` runs every current case, including an encoded negative control per case.
+- `python -m lab verify aperture --file path/to/aperture.mp4` checks a candidate against that exact brief.
+- `python -m lab challenge seedling` injects an error into a temporary copy of the local build. A decoder failure or the wrong error does not count.
+- `python -m unittest discover -s tests -v` exercises timeline edits, seeks, malformed stories, wrong motion, sound and workspace ownership.
+- `python -m lab audit` checks committed inputs, review links and sheets. It does **not** verify an absent video. Add `--local` after rendering to check local media hashes.
+
+## Try an edit
+
+Change `open_at` in [the camera brief](briefs/aperture.json) from 57 to 73. Now `python -m lab audit aperture` should fail: the old result belongs to another edit. Run `python -m lab run aperture` and inspect the newly timed motion. The local build can pass while the checked-in review is still stale. Restore the original brief to compare versions.
+
+## What is verified?
+
+Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised this initial batch. The musical picture and score had separate authoring passes. **Python, Pillow, NumPy and FFmpeg** performed local rasterization, synthesis, encoding and analysis. No runtime model call is needed. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
+
+The runner checks rational presentation times, dimensions, stream origins, duration, colour tags and a full RGB decode. Each profile adds its own physical observation. For example, Resonance checks 2,880 flower states against 21 audio attacks, with zero measured sample lag on this build. No adjacent decoded RGB checksums matched. That is not proof of perfect motion or audience comprehension. Different encoders can produce different file hashes.
+
+## Explore and extend
+
+- [Research notes: two starting points and thirteen related projects](docs/related-work.md)
+- [Add a genre and its acceptance test](docs/adding-a-case.md)
+- [Unverified ideas, separate from the gallery](docs/queue.md)
+- [Coordinate periodic runs without overlapping work](docs/lease.md)
+
+This is a source-and-evidence repository. Rebuild the MP4s locally; generated media and live workspace state stay out of Git.

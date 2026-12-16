@@ -1,0 +1,11 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "aperture",
+  "limitation": "The geometry test is for a designed 2D silhouette, not a physically calibrated lens.",
+  "observation": "The camera moves through the wide-open hold. The turquoise opening remains inside the moving rim.",
+  "proof_sha256": "b6b90b55d424b8a053fe0eec795f9475d78943b46df3929882e7cc3863484852",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-16",
+  "review_type": "agent review of decoded contact sheet and measurement record",
+  "reviewed_sheets": true
+}
