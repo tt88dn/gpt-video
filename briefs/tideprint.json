@@ -1,0 +1,13 @@
+{
+  "id": "tideprint",
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "frames": 360,
+  "audio": false,
+  "title": ["STAY", "WILD"],
+  "upper_arrival": 48,
+  "lower_arrival": 83,
+  "dwell": 134,
+  "stagger": 5
+}

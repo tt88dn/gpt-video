@@ -4,7 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| Kinetic typography | Measure the continuous shared readable interval of two moving words. | Each word individually gets its allotted time but they are never legible together. |
 | Data explainer | Measure segment endpoints against the data during a reorder, not just at the end. | A colour follows screen position instead of category identity. |
 | Stop-motion craft | Test approved holds at the material level separately from smooth camera motion. | The lens moves while a puppet's arm skips a pose. |
 | Sports diagram | Recover an original runner's support-foot location in track coordinates. | Background scrolling masks a sliding planted foot. |

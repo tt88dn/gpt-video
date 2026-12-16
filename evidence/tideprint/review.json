@@ -1,0 +1,18 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "tideprint",
+  "correction": "An early proof showed stray sun rays below the hills on exit. The sky is now clipped independently from the other layers; F282 is covered by a regression.",
+  "edit_control": {
+    "change": "Move lower_arrival from F83 to F89 in an isolated source copy.",
+    "reproduce": "Use the brief edit in the skill; run audit, verify on the original movie, then run tideprint again.",
+    "result": "The old receipt was stale. The old MP4 also failed the lower arrival test. A fresh render passed, moving the shared interval from [79,186) to [85,186) without changing the separate word durations.",
+    "shared_frames_after_edit": 101
+  },
+  "limitation": "The solid and open patches test exposure of these eight hand-cut shapes, not OCR, reading speed, or human comprehension.",
+  "observation": "Sky and sea part for the two lines. Both words settle from F79 through F185 inclusive. The sailboat moves during the title hold; the sun sets behind the peaks without stray rays below the hills.",
+  "proof_sha256": "d909627459c4e182678b5df9a98188f820a22b56903d7088bda360e7c03c4bed",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-16",
+  "review_type": "agent review of decoded sheet, entry/exit frame pairs, measured intervals and re-encoded control",
+  "reviewed_sheets": true
+}
