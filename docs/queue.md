@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| Folded textile registration | Track independent seams and stitches on two flat cloth facets. Rectify each facet with an OpenCV homography and check held-out landmarks before measuring the printed shapes. | Opposite print slips can leave the global centroid unchanged. An intentional fold should pass; a hidden glyph should return unknown. |
+| Rack focus between two moving subjects | Locate each subject independently of its detail pattern. Measure local edge spread against a calibrated blur ladder, with an intentional crossing where both are equally soft. | Exchanging the near and far focus curves can preserve overall sharpness but draw attention to the wrong subject. Covering a required edge should block the reading. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.

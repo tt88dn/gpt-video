@@ -1,0 +1,57 @@
+{
+  "alternate_render": {
+    "fold_degrees": 36,
+    "measurements": {
+      "corner_observations": 2400,
+      "fitted_planes": 600,
+      "held_out_limit_units": 2.1,
+      "held_out_stitches": 1200,
+      "library": "opencv-python-headless 4.13.0.92",
+      "limits": {
+        "ink_units": 2.0,
+        "path_px": 1.25
+      },
+      "max_held_out_units": 0.56988,
+      "maxima": {
+        "ink_units": 0.57382,
+        "path_px": 0.77117
+      },
+      "opencv": "4.13.0",
+      "print_observations": 1200,
+      "top_stud_span_range_px": [
+        [
+          389.165,
+          429.457
+        ],
+        [
+          528.979,
+          522.862
+        ]
+      ],
+      "worst_frames": {
+        "ink_units": 184,
+        "path_px": 54
+      }
+    },
+    "media_sha256": "b9d4b2d7226af612072fd2f8a3c5228c1ab2a4bd298e943a7c2a31779e4b3428",
+    "negative_control": {
+      "mutation": "separate both printed motifs by 12 px per side at F148-152",
+      "reason": "ink_units F148: 17.150 > 2",
+      "rejected": true
+    },
+    "rejected_under_original": "path_px F0: 21.363 > 1.25",
+    "travel_px": 96
+  },
+  "authoring_model": "gpt-6.3-astra",
+  "calibration": "Fit each face to its own four observed gold studs. Two separate violet knots per face must project to within 2.1 units on a 640 by 760 design grid. Require every print centre within 2 units and all stud paths within 1.25 screen pixels. The original and a shallower variant passed their own bounds. The variant failed the original path.",
+  "case": "inkfold",
+  "controls": "Two bounded print regions moved 12 px outward at F148-152. Their four-marker screen mean was unchanged, but all 20 shifted marks exceeded the local limit. Covering an eye, covering one witness knot and displacing a witness each blocked approval at F150.",
+  "limits": "Visible, distinct, colour-coded landmarks on two planar textile leaves. Registration of four printed details only. No claim about arbitrary folds, physical cloth, hidden ink, every printed pixel, rail dynamics or real-world colour fidelity.",
+  "observation": "As the crease drifts right, the orange carp narrows first. The turquoise one catches up before both unfold. Both pairs of violet knots remain visible. At F150, each clean eye sits between the registration ticks; in the control the eyes have moved apart.",
+  "paired_sha256": "5c2efc5a0a89f99f4c97b5ca8ff1e5105190b0da36fb42434fe98526186a0047",
+  "proof_sha256": "fc7d6d7d87dbd4891d0f0d9714b205aba13b2199ad8a3d7138f8c2f2432c6e93",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-16",
+  "review_type": "Agent inspection of both eight-frame decoded sheets, 30 ordered frames sampled every ten frames, adjacent print crops F146-154, and the decoded F150 comparison with rectified details. Every frame measured automatically. Not real-time playback or audience review.",
+  "reviewed_sheets": true
+}

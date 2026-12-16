@@ -1,0 +1,140 @@
+{
+  "comparison_sha256": "a874da65ff5fc0cb341f2a6b719ade8f198f54f2a469a7d782637c81fc5825a5",
+  "creep": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      150
+    ],
+    "frames": 300,
+    "media_sha256": "294188dd84bf97ff7e2857fa745f1c8906b1b237715356ff01bd77ab74125260",
+    "reason": "unknown: held-out stitches inconsistent F150",
+    "status": "unknown",
+    "unknown_frames": [
+      150
+    ]
+  },
+  "eye": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      150
+    ],
+    "frames": 300,
+    "media_sha256": "a07aa0c0867c19d4796621d66d09a9c747caf4bf455febbbfed57d48f73db500",
+    "reason": "unknown: eye hidden or ambiguous F150",
+    "status": "unknown",
+    "unknown_frames": [
+      150
+    ]
+  },
+  "limits": {
+    "ink_units": 2.0,
+    "path_px": 1.25
+  },
+  "original": {
+    "adjacent_matches": 0,
+    "f150_screen_mean_px": [
+      977.74059,
+      519.52585
+    ],
+    "f150_uv_error": [
+      [
+        [
+          -0.2019,
+          -0.0199
+        ],
+        [
+          0.1718,
+          0.1478
+        ]
+      ],
+      [
+        [
+          0.08,
+          0.0078
+        ],
+        [
+          0.0502,
+          -0.0006
+        ]
+      ]
+    ],
+    "frames": 300,
+    "max_held_out_units": 0.56753,
+    "media_sha256": "280a62467006680618397dab82fcd96568b51db09fa726195bc9c0533d7bd6fe",
+    "misses": {
+      "ink_units": [],
+      "path_px": []
+    },
+    "peak_ink_error_units": 0.5959,
+    "status": "pass"
+  },
+  "slip": {
+    "adjacent_matches": 0,
+    "bad_print_observations": 20,
+    "changed_frames": [
+      148,
+      149,
+      150,
+      151,
+      152
+    ],
+    "f150_screen_mean_px": [
+      977.74059,
+      519.52585
+    ],
+    "f150_uv_error": [
+      [
+        [
+          -18.4653,
+          -0.1181
+        ],
+        [
+          -20.0743,
+          0.0672
+        ]
+      ],
+      [
+        [
+          15.5443,
+          -0.06
+        ],
+        [
+          16.8533,
+          -0.0565
+        ]
+      ]
+    ],
+    "frames": 300,
+    "identical_border_crops": 300,
+    "max_held_out_units": 0.56753,
+    "max_screen_centroid_change_px": 0.0,
+    "media_sha256": "c6a4710d83cf0ace75d44d083b42e12ff9ad8c92a3c01d3f372fa98efd245b7b",
+    "min_affected_error_units": 15.39482,
+    "misses": {
+      "ink_units": [
+        148,
+        149,
+        150,
+        151,
+        152
+      ],
+      "path_px": []
+    },
+    "peak_ink_error_units": 20.38544,
+    "reason": "ink_units F148: 20.385 > 2",
+    "status": "reject"
+  },
+  "stitch": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      150
+    ],
+    "frames": 300,
+    "media_sha256": "557692e5eebbac9f3b389ee5e515e0fed78bd1aaa9c7c93ed61b0ef1a990149c",
+    "reason": "unknown: stitch hidden or ambiguous F150",
+    "status": "unknown",
+    "unknown_frames": [
+      150
+    ]
+  }
+}

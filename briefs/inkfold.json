@@ -1,0 +1,10 @@
+{
+  "id": "inkfold",
+  "width": 1920,
+  "height": 1080,
+  "frames": 300,
+  "fps": 60,
+  "audio": false,
+  "fold_degrees": 44,
+  "travel_px": 132
+}
