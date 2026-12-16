@@ -1,0 +1,353 @@
+{
+  "alternate": {
+    "measurements": {
+      "calibrated_flat_frames": [
+        0,
+        40,
+        80,
+        120,
+        160,
+        200,
+        240,
+        280
+      ],
+      "columns_per_frame": 1200,
+      "display_samples_per_cycle": 80,
+      "library": "opencv-python-headless 4.13.0.92",
+      "limits": {
+        "absolute_profile_px": 1.5,
+        "attachment_px": 1.55,
+        "bridge_step_px": 0.75,
+        "bridges_px": 0.7,
+        "centre_px": 1.0,
+        "flat_px": 1.0,
+        "phase_mismatch": 0,
+        "quarter_step_px": 1.6,
+        "signed_profile_px": 1.5,
+        "span_px": 0.7
+      },
+      "maxima": {
+        "absolute_profile_px": 0.965269,
+        "attachment_px": 1.0,
+        "bridge_step_px": 0.300311,
+        "bridges_px": 0.228321,
+        "centre_px": 0.757345,
+        "flat_px": 0.5,
+        "phase_mismatch": 0.0,
+        "quarter_step_px": 1.049634,
+        "signed_profile_px": 1.080821,
+        "span_px": 0.57557
+      },
+      "mode": 1,
+      "observed_bridges": 600,
+      "opencv": "4.13.0",
+      "quarter_and_centre_px": {
+        "F0": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "F10": [
+          67.75,
+          96.5,
+          68.0
+        ],
+        "F140": [
+          -96.25,
+          -136.0,
+          -96.25
+        ],
+        "F150": [
+          -68.0,
+          -96.5,
+          -68.0
+        ],
+        "F230": [
+          -68.0,
+          -96.0,
+          -68.0
+        ],
+        "F299": [
+          -95.5,
+          -135.5,
+          -96.0
+        ],
+        "F30": [
+          67.5,
+          95.5,
+          67.5
+        ],
+        "F75": [
+          -36.5,
+          -51.5,
+          -36.5
+        ]
+      },
+      "sign_floor_px": 4.0,
+      "sign_pairs": 292,
+      "smallest_live_quarter_px": 7.0,
+      "worst_flat_px": 0.5,
+      "worst_frames": {
+        "absolute_profile_px": 264,
+        "attachment_px": 22,
+        "bridge_step_px": 40,
+        "bridges_px": 97,
+        "centre_px": 194,
+        "flat_px": 40,
+        "phase_mismatch": 0,
+        "quarter_step_px": 17,
+        "signed_profile_px": 126,
+        "span_px": 282
+      }
+    },
+    "media_sha256": "c2287d3ea19bb4252dda43c95bbf632add0a641b2567c4cae5e9bd54b2ed5717",
+    "mode": 1,
+    "negative_control": {
+      "mutation": "reflect the right lobe on F148-152",
+      "reason": "phase_mismatch F148: 1.00000 > 0",
+      "rejected": true
+    },
+    "rejected_under_original": "centre_px F1: 10.50000 > 1"
+  },
+  "alternate_sheet_sha256": "2c908052ed2297384bfadaa1b259e67c4585e78ff3aaf5f5b2e06da9ea2f861a",
+  "bridge": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      150
+    ],
+    "first_rgb_sha256": "0d96e74282c07d1e2103cd8a51f9a0aab1099ed4e24edcf4afde5125a63c72b6",
+    "frames": 300,
+    "last_rgb_sha256": "2ad37eee406500fd649ed649cc7e02978d0b0b4878561e696b612359c0ffeb2b",
+    "media_sha256": "597644cc90ff2139b07e210a69a00c2f092c9f0851928da5126191a2dcf09699",
+    "reason": "unknown: bridge 320 F150",
+    "status": "unknown",
+    "unknown_frames": [
+      150
+    ]
+  },
+  "centre": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      150
+    ],
+    "first_rgb_sha256": "0d96e74282c07d1e2103cd8a51f9a0aab1099ed4e24edcf4afde5125a63c72b6",
+    "frames": 300,
+    "last_rgb_sha256": "2ad37eee406500fd649ed649cc7e02978d0b0b4878561e696b612359c0ffeb2b",
+    "media_sha256": "eb066119489c92f2015955f9829062585d31b45e29e38426b88c49dc76c145ef",
+    "reason": "unknown: strand F150",
+    "status": "unknown",
+    "unknown_frames": [
+      150
+    ]
+  },
+  "comparison_sha256": "751635719d731b78aee350b7ebab724e9d645ec01f1ef0675e20cb0b1ee21c49",
+  "flat": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      150
+    ],
+    "first_rgb_sha256": "0d96e74282c07d1e2103cd8a51f9a0aab1099ed4e24edcf4afde5125a63c72b6",
+    "frames": 300,
+    "last_rgb_sha256": "2ad37eee406500fd649ed649cc7e02978d0b0b4878561e696b612359c0ffeb2b",
+    "media_sha256": "4c7725e26db815b0fe1503845056e0bf9b42891af80e7c56cae673c1b27e628a",
+    "reason": "unknown: sign F150",
+    "source_frame": 0,
+    "status": "unknown",
+    "unknown_frames": [
+      150
+    ]
+  },
+  "frame_index_origin": 0,
+  "limits": {
+    "absolute_profile_px": 1.5,
+    "attachment_px": 1.55,
+    "bridge_step_px": 0.75,
+    "bridges_px": 0.7,
+    "centre_px": 1.0,
+    "flat_px": 1.0,
+    "phase_mismatch": 0,
+    "quarter_step_px": 1.6,
+    "signed_profile_px": 1.5,
+    "span_px": 0.7
+  },
+  "mirror": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      148,
+      149,
+      150,
+      151,
+      152
+    ],
+    "exact_rgb_reflections": 5,
+    "first_rgb_sha256": "0d96e74282c07d1e2103cd8a51f9a0aab1099ed4e24edcf4afde5125a63c72b6",
+    "frames": 300,
+    "identical_absolute_readings": 360000,
+    "identical_bridge_pairs": 300,
+    "identical_centres": 300,
+    "identical_end_pairs": 300,
+    "identical_left_halves": 300,
+    "last_rgb_sha256": "2ad37eee406500fd649ed649cc7e02978d0b0b4878561e696b612359c0ffeb2b",
+    "left_centre_right_after_px": [
+      [
+        -121.5,
+        0.0,
+        121.0
+      ],
+      [
+        -129.5,
+        0.0,
+        -129.5
+      ],
+      [
+        -134.5,
+        0.0,
+        -134.5
+      ],
+      [
+        -136.0,
+        0.0,
+        -135.5
+      ],
+      [
+        -134.5,
+        0.0,
+        -134.5
+      ],
+      [
+        -129.5,
+        0.0,
+        -129.5
+      ],
+      [
+        -121.0,
+        0.0,
+        121.5
+      ]
+    ],
+    "left_centre_right_before_px": [
+      [
+        -121.5,
+        0.0,
+        121.0
+      ],
+      [
+        -129.5,
+        0.0,
+        129.5
+      ],
+      [
+        -134.5,
+        0.0,
+        134.5
+      ],
+      [
+        -136.0,
+        0.0,
+        135.5
+      ],
+      [
+        -134.5,
+        0.0,
+        134.5
+      ],
+      [
+        -129.5,
+        0.0,
+        129.5
+      ],
+      [
+        -121.0,
+        0.0,
+        121.5
+      ]
+    ],
+    "maxima": {
+      "absolute_profile_px": 1.338358,
+      "attachment_px": 1.5,
+      "bridge_step_px": 0.323275,
+      "bridges_px": 0.224632,
+      "centre_px": 0.5,
+      "flat_px": 0.5,
+      "phase_mismatch": 1.0,
+      "quarter_step_px": 259.166771,
+      "signed_profile_px": 271.977163,
+      "span_px": 0.585803
+    },
+    "media_sha256": "a164b06a49c46b11947179b60a0e3c361d9aafedeb6ec9469367fdb4914fe8df",
+    "misses": {
+      "absolute_profile_px": [],
+      "attachment_px": [],
+      "bridge_step_px": [],
+      "bridges_px": [],
+      "centre_px": [],
+      "flat_px": [],
+      "phase_mismatch": [
+        148,
+        149,
+        150,
+        151,
+        152
+      ],
+      "quarter_step_px": [
+        148,
+        149,
+        150,
+        151,
+        152,
+        153
+      ],
+      "signed_profile_px": [
+        148,
+        149,
+        150,
+        151,
+        152
+      ],
+      "span_px": []
+    },
+    "reason": "phase_mismatch F148: 1.00000 > 0",
+    "status": "reject",
+    "window": [
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153
+    ]
+  },
+  "original": {
+    "adjacent_matches": 0,
+    "first_rgb_sha256": "0d96e74282c07d1e2103cd8a51f9a0aab1099ed4e24edcf4afde5125a63c72b6",
+    "frames": 300,
+    "last_rgb_sha256": "2ad37eee406500fd649ed649cc7e02978d0b0b4878561e696b612359c0ffeb2b",
+    "maxima": {
+      "absolute_profile_px": 1.338358,
+      "attachment_px": 1.5,
+      "bridge_step_px": 0.323275,
+      "bridges_px": 0.224632,
+      "centre_px": 0.5,
+      "flat_px": 0.5,
+      "phase_mismatch": 0.0,
+      "quarter_step_px": 1.227672,
+      "signed_profile_px": 1.338358,
+      "span_px": 0.585803
+    },
+    "media_sha256": "293824a0a25e176fabfafc2fd4052d6f15f671befa2cb95f2a9effa2aa46269c",
+    "misses": {
+      "absolute_profile_px": [],
+      "attachment_px": [],
+      "bridge_step_px": [],
+      "bridges_px": [],
+      "centre_px": [],
+      "flat_px": [],
+      "phase_mismatch": [],
+      "quarter_step_px": [],
+      "signed_profile_px": [],
+      "span_px": []
+    },
+    "status": "pass"
+  }
+}

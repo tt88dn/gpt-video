@@ -1,0 +1,15 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "calibration": "A strict colour box broke up the last few columns near the brass sockets after chroma subsampling. The final detector uses the green band with a separate core check, allows one internal dropout per column and checks every terminal column. Rechecked both modes after the adjustment.",
+  "case": "overtone",
+  "controls": "The reflected half changes sign at F148-152 and the incoming steps fail at F148-153. All 360,000 absolute offsets match, as do the bridge pairs, left halves, centres and end pairs. Obscuring one stone, covering the centre or pasting the genuine F0 flat instant at F150 each gives unknown. The fundamental passes under its own rule, fails the original at F1 and rejects the reflection at F148.",
+  "independent_decode": "OpenCV VideoCapture read all 300 frames of the same original, mirror, fundamental and misplaced-flat MP4 hashes. Presentation times matched within 0.0001 ms. The first three files each had 300 distinct BGR hashes. The last had 299 because F0 was duplicated at F150. A separate ten-column colour scan at each quarter relative to the overall mean height of the pink studs detected just F148-152 in the mirror and a weak sign at F150 only in the misplaced flat.",
+  "limits": "A single ideal mode in translation, seen in slow motion. No evidence about unseen contact, a real pluck, pitch, sound, material tension, motion between samples, the decorative birds, different camera models or other palettes.",
+  "observation": "F10 dips on the left. F30 rises there. At F150 the reflected version makes a pointed join between two raised arches, in place of a smooth centre crossing. The fundamental has just one arch, with its centre 96.5 px above rest at F150.",
+  "paired_sha256": "66c9eca32e537714f845514f87672f9d9692b9366b826cff917a4789335ab32e",
+  "proof_sha256": "02c3383db986d8154b1696806ecaf992b25d05d4aa423fdfc1615a7e449063a3",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-16",
+  "review_type": "Agent inspection of both decoded eight-frame sheets, original and alternate sampled every 13 frames and at F147-153, matched F150 comparison, local mirror and flat sequences and obstruction details. No human real-time playback or audience review. Silent.",
+  "reviewed_sheets": true
+}
