@@ -1,0 +1,37 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "calibration": "The maximum measured position errors were 0.7136 px for the crossing and 0.6721 px for the turn. The largest two-dimensional step errors were 0.5460 and 0.5851 px/frame. The limits of 1 px in position and 0.95 px/frame in velocity are local to this artwork and encode.",
+  "case": "moonchime",
+  "controls": "All four decoded repeats contained 600 frames with matching first and second passes. Swapping just the F1 and F298 lower plates left both endpoints and the wrap step unchanged but reversed the adjacent horizontal steps to -47.97 and -48.01 px/frame. A separate local repeat gave zero motion at the join with no adjacent whole-frame match.",
+  "edit_control": {
+    "change": "Change join from crossing to turn in an isolated copy.",
+    "media_sha256": "88701289d15b156a01619ec432f796bde3fa7d06b6fa2e1064ad6a51a8047f4f",
+    "new_under_old": "FAILED: seam velocity F299->F0: (+0.47, -0.00) instead of (+23.99, +0.43) px/frame",
+    "old_under_new": "FAILED: seam velocity F299->F0: (+24.02, +0.49) instead of (+0.33, -0.38) px/frame",
+    "stale_local_proof_rejected_in_both_directions": true,
+    "turn_control": {
+      "mutation": "swap the lower plates of F1 and F295, keeping both endpoints",
+      "reason": "seam velocity F0->F1: (-8.44, +8.97) instead of (-0.33, +0.38) px/frame",
+      "rejected": true
+    }
+  },
+  "edited_dial": {
+    "failed_frames": [],
+    "limit_px": 1.5,
+    "max_error_px": 1.007,
+    "media_sha256": "88701289d15b156a01619ec432f796bde3fa7d06b6fa2e1064ad6a51a8047f4f",
+    "status": "pass",
+    "unknown_frames": [],
+    "visible_frames": 300
+  },
+  "limitation": "These are two shot-specific 2-D landmarks, not a general motion or mechanical test. Rod deformation, other ornamentation, hidden geometry, physical dynamics and player latency are not measured. The dial is a separate check, not part of the main ruby verifier.",
+  "observation": "The ruby swings above the lake twice. The smaller planet returns to the top of the clock once. In the crossing the ruby moves right through the lowest point, with 23.99, 24.02 and 23.95 horizontal pixels per frame. In the turn it approaches the right edge and eases back left instead.",
+  "paired_sha256": "ce0f4b1e45fa221a20a889a66baeb83405eea735029ec6020ca35f76c50896e9",
+  "planet_sha256": "c6f0e357fe30be1b8dbdc734cf659d9162b2d7c626ff2160d499377ab94e9f45",
+  "proof_sha256": "2d8b8ee6bba1bbf7ffe46fbde6d8e4ec8c68f36b2806042993969e61305d7452",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-16",
+  "review_type": "Agent inspection of two eight-frame decoded sheets, 30 ordered overview frames of the crossing and four matched sets of F298, F299, F0 and F1 crops from decoded repeats. Frame measurements are automatic. No continuous playback claim.",
+  "reviewed_sheets": true,
+  "upper_dial": "The separate Pillow channel-mask gate measures a 151 px orbit in a 360 px square. Median filtering suppresses isolated compression specks. A position error over 1.5 px fails; a missing, separated or implausibly sized patch yields unknown. The independently encoded upper-only swap failed at F1 and F4. Covering the planet yielded unknown at F75. Decoded YUV hashes of rows 310 through 1079 matched the original in both edits."
+}

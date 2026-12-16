@@ -1,0 +1,38 @@
+{
+  "covered": {
+    "failed_frames": [],
+    "limit_px": 1.5,
+    "max_error_px": 0.9933,
+    "media_sha256": "454afb82c571e1182c04acb6047e6f1668a769b214d810b3b3d21e2de029fa33",
+    "status": "unknown",
+    "unknown_frames": [
+      75
+    ],
+    "visible_frames": 299
+  },
+  "inspector_sha256": "3a448c57241197abd7f709aaddcf167fb633f4eac01caa8af5af5f04cf74c739",
+  "original": {
+    "failed_frames": [],
+    "limit_px": 1.5,
+    "max_error_px": 0.9933,
+    "media_sha256": "0978663124f3d6e7b73cc1165d7774206197440f076b660f1d9a0ae1e280b5a3",
+    "status": "pass",
+    "unknown_frames": [],
+    "visible_frames": 300
+  },
+  "pillow": "13.0.0",
+  "proof_sha256": "2d8b8ee6bba1bbf7ffe46fbde6d8e4ec8c68f36b2806042993969e61305d7452",
+  "swap": {
+    "failed_frames": [
+      1,
+      4
+    ],
+    "limit_px": 1.5,
+    "max_error_px": 9.6499,
+    "media_sha256": "5eeb91e8e71dbcadb123eed0e00508b3a266489019a3cd95e46017ea741e1b2b",
+    "status": "fail",
+    "unknown_frames": [],
+    "visible_frames": 300
+  },
+  "unchanged_lower_yuv_sha256": "471db483ec7da7ed5ad50bf75d0e68cf3534fb7531e3a51c10f9b76a8c86259f"
+}
