@@ -4,7 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| UI demo | Compare a pointer action and the first frame of the resulting state. | A transition quietly reveals success before the click. |
 | Architecture | Test near and far occlusion boundaries under a camera move. | Foreground and background have identical parallax. |
 | Percussion | Match repeated hits with short releases to independent sound and light traces. | A stale release extinguishes a valid second hit. |
 | Map journey | Compare visible route distance to actual path length instead of waypoint index. | Movement accelerates across widely spaced vertices. |

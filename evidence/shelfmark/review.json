@@ -1,0 +1,17 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "shelfmark",
+  "edit_control": {
+    "change": "In an isolated copy, shorten pending from 72 to 60 frames. In a separate copy, change only a comment in the scene source.",
+    "edited_media_sha256": "910b64c06eef96b8e07c2c49475e7344c62b54ff38916393c6d39ff61856b3b3",
+    "reproduce": "Audit each altered copy against the original evidence. Verify the old file under the shorter timing, then run and audit the retimed example locally.",
+    "result": "Both edits made the original proof stale. The original video failed the retimed progress check at F133. The new video passed all 360 frames with confirmation at F192 instead of F204. Its control still rejected the early one at F108–119."
+  },
+  "limitation": "This is a fictional catalogue, not a live software session. The checks cover a drawn pointer, three icons, a progress bar and two numerals in a fixed layout. They do not validate every word, a backend operation or audience comprehension.",
+  "observation": "The button depresses under a pink arrow at F120. At F132 the arrow releases and a progress bar starts beneath the hourglass. The check mark and numeral one first appear together at F204. At F114, 100 ms before the press, the control already shows one while the button still offers Add to shelf. Comparing the complete RGB decodes found differences only inside the count badge crop on F108–119. The remaining 348 frames were byte-identical, including the last frame.",
+  "proof_sha256": "5f3b95a5c785e0687a9dea7d5f28dac5e42174aeadc4bfdf90161af1555cdf34",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-16",
+  "review_type": "agent review of both decoded timing sheets, 20 sampled frames, paired F114 crops, all-frame RGB and state comparisons, and independent source and timing edits",
+  "reviewed_sheets": true
+}

@@ -1,0 +1,12 @@
+{
+  "id": "shelfmark",
+  "width": 1920,
+  "height": 1080,
+  "frames": 360,
+  "fps": 60,
+  "audio": false,
+  "press": 120,
+  "hold": 12,
+  "pending": 72,
+  "landing_x": 1632
+}
