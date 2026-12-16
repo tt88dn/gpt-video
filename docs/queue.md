@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| Two coloured lights casting moving shadows | Track the two visible light sources and a moving cutout independently. Project its silhouette onto a flat receiver from each light, including intentional overlap. | Exchanging the shadow colours can preserve total dark area and both silhouettes. A missing light reference should block approval, not become an inferred trajectory. |
+| A moving magnifier over a drifting map | Track the lens rim independently of the map. Recover the map motion outside the glass, then measure several visible features inside against a declared enlargement about the moving optical centre. | An old view inside the moving lens can preserve scale and show the right landmarks at the wrong positions. A covered rim or too few features must block approval. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.

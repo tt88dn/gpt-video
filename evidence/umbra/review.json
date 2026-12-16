@@ -1,0 +1,186 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "umbra",
+  "controls": "The brightness-only mask is identical point for point when the shadow colours exchange at F148\u2013152. The local contour check also catches a notch at F150 even though both whole masks match above 97%. Hiding a lamp, hiding the hare and removing colour separation each block exactly F150.",
+  "corners": [
+    {
+      "left": "jade",
+      "measurements": {
+        "cutouts": 300,
+        "library": "opencv-python-headless 4.13.0.92",
+        "light_centres": 600,
+        "limits": {
+          "cutout_px": 0.5,
+          "lamp_px": 0.9,
+          "overlap_xor_px": 1400,
+          "remote_pixels": 8,
+          "shape_loss": 0.035
+        },
+        "maxima": {
+          "cutout_px": 0.1280838,
+          "lamp_px": 0.7321563,
+          "overlap_xor_px": 901.0,
+          "remote_pixels": 0.0,
+          "shape_loss": 0.024783
+        },
+        "minimum_iou": {
+          "jade": 0.9753974,
+          "rose": 0.975217
+        },
+        "opencv": "4.13.0",
+        "overlap_at_least_1000_px": 154,
+        "peak_frame": 157,
+        "peak_overlap_px": 22418,
+        "projections": 600,
+        "worst_frames": {
+          "cutout_px": 75,
+          "lamp_px": 267,
+          "overlap_xor_px": 162,
+          "remote_pixels": 0,
+          "shape_loss": 120
+        }
+      },
+      "media_sha256": "2ad6478ab6b781719f21dccfd4507f19f898c40645da467d9f1c4ac05719a183",
+      "nearest": 120,
+      "travel": 126
+    },
+    {
+      "left": "rose",
+      "measurements": {
+        "cutouts": 300,
+        "library": "opencv-python-headless 4.13.0.92",
+        "light_centres": 600,
+        "limits": {
+          "cutout_px": 0.5,
+          "lamp_px": 0.9,
+          "overlap_xor_px": 1400,
+          "remote_pixels": 8,
+          "shape_loss": 0.035
+        },
+        "maxima": {
+          "cutout_px": 0.122939,
+          "lamp_px": 0.7562853,
+          "overlap_xor_px": 916.0,
+          "remote_pixels": 0.0,
+          "shape_loss": 0.0261941
+        },
+        "minimum_iou": {
+          "jade": 0.9760892,
+          "rose": 0.9738059
+        },
+        "opencv": "4.13.0",
+        "overlap_at_least_1000_px": 154,
+        "peak_frame": 157,
+        "peak_overlap_px": 22426,
+        "projections": 600,
+        "worst_frames": {
+          "cutout_px": 115,
+          "lamp_px": 117,
+          "overlap_xor_px": 166,
+          "remote_pixels": 0,
+          "shape_loss": 152
+        }
+      },
+      "media_sha256": "a358ad2391b8faf214a84988d0c9299b6fa1a84b898b8794fc178be358c0da96",
+      "nearest": 120,
+      "travel": 80
+    },
+    {
+      "left": "rose",
+      "measurements": {
+        "cutouts": 300,
+        "library": "opencv-python-headless 4.13.0.92",
+        "light_centres": 600,
+        "limits": {
+          "cutout_px": 0.5,
+          "lamp_px": 0.9,
+          "overlap_xor_px": 1400,
+          "remote_pixels": 8,
+          "shape_loss": 0.035
+        },
+        "maxima": {
+          "cutout_px": 0.1280838,
+          "lamp_px": 0.7702072,
+          "overlap_xor_px": 1201.0,
+          "remote_pixels": 0.0,
+          "shape_loss": 0.0262684
+        },
+        "minimum_iou": {
+          "jade": 0.9761924,
+          "rose": 0.9737316
+        },
+        "opencv": "4.13.0",
+        "overlap_at_least_1000_px": 165,
+        "peak_frame": 152,
+        "peak_overlap_px": 29940,
+        "projections": 600,
+        "worst_frames": {
+          "cutout_px": 75,
+          "lamp_px": 255,
+          "overlap_xor_px": 138,
+          "remote_pixels": 0,
+          "shape_loss": 110
+        }
+      },
+      "media_sha256": "6b018cf9c5623efdbc8390b016df2e66850839f6ef5ba5ed6ea7bf4d334e98d6",
+      "nearest": 84,
+      "travel": 126
+    },
+    {
+      "left": "jade",
+      "measurements": {
+        "cutouts": 300,
+        "library": "opencv-python-headless 4.13.0.92",
+        "light_centres": 600,
+        "limits": {
+          "cutout_px": 0.5,
+          "lamp_px": 0.9,
+          "overlap_xor_px": 1400,
+          "remote_pixels": 8,
+          "shape_loss": 0.035
+        },
+        "maxima": {
+          "cutout_px": 0.122939,
+          "lamp_px": 0.765428,
+          "overlap_xor_px": 1194.0,
+          "remote_pixels": 0.0,
+          "shape_loss": 0.025553
+        },
+        "minimum_iou": {
+          "jade": 0.9754524,
+          "rose": 0.974447
+        },
+        "opencv": "4.13.0",
+        "overlap_at_least_1000_px": 165,
+        "peak_frame": 154,
+        "peak_overlap_px": 29930,
+        "projections": 600,
+        "worst_frames": {
+          "cutout_px": 115,
+          "lamp_px": 105,
+          "overlap_xor_px": 144,
+          "remote_pixels": 0,
+          "shape_loss": 120
+        }
+      },
+      "media_sha256": "f94ea199678f215e2f19866436f72fff7e9cee5c3d2772b4fd6e9dc54068163c",
+      "nearest": 84,
+      "negative_control": {
+        "mutation": "reverse shadow chroma at F148-152",
+        "reason": "shape_loss F148: 0.67382 > 0.035",
+        "rejected": true
+      },
+      "rejected_under_original": "lamp_px F0: 680.25631 > 0.9",
+      "travel": 80
+    }
+  ],
+  "limits": "Parallel-plane illustration with two coloured point sources and a fixed, fully visible cutout. Not a test of optics, physical lights, animal motion, films with arbitrary palettes, soft shadows or unseen shapes.",
+  "observation": "The smaller gold-trimmed hare stays clear of the two larger shadows. As the lamps approach, a violet intersection grows from the paws into the bodies. The swapped version puts green on the left under a rose lamp. The second fault cuts a small square notch out of the upper rose ear.",
+  "paired_sha256": "9ee773c3655f89cda929601fdfba3cd218444f1725f5b4b7be9fbbad7fa4052b",
+  "proof_sha256": "d34b4d37bc76eeed86aca94776b720215c23bc9c523c947c6c9703d14af46be4",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-16",
+  "review_type": "Agent inspection of the decoded contact sheet, a montage of four alternate sheets, 30 ordered samples at ten-frame intervals, adjacent shadow details F146\u2013154 and the decoded F150 comparisons. Full automated frame checks; not real-time playback or an audience test.",
+  "reviewed_sheets": true,
+  "stress_test": "With the lights 168 px apart at their nearest, a three-pixel inset mixed edge chroma into the violet check at F68 and F80 in two alternate encodes. Use a five-pixel inset for the colour of the core only. Continue to score the complete boundary, including the mixed pixels. All four travel and light-separation endpoints were rechecked."
+}

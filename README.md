@@ -2,7 +2,7 @@
 
 **A video skill earns its place by rendering a scene and catching a deliberately bad version.**
 
-Twenty-one original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
+Twenty-two original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
 
 | Study | What happens | What the test caught |
 |---|---|---|
@@ -27,6 +27,7 @@ Twenty-one original, editable studies. No borrowed footage, font downloads, samp
 | [Highwire](skills/highwire/SKILL.md) · [proof](evidence/highwire/proof.json) | A circus cat jumps from one supporting paw to the other as a ball rolls across a rail. 5 s · landscape · silent. | [The wrong end of the rail](evidence/highwire/comparison.jpg) failed on nine frames despite identical shoes and an upright torso. |
 | [Inkfold](skills/inkfold/SKILL.md) · [proof](evidence/inkfold/proof.json) | Two carp face each other as a printed curtain folds in a lantern shop. 5 s · landscape · silent. | [The prints slipped apart](evidence/inkfold/comparison.jpg) for five frames. Their average position stayed exactly the same. |
 | [Crosslight](skills/crosslight/SKILL.md) · [proof](evidence/crosslight/proof.json) | Focus passes from a coral cable car to a jade one at sunset. 5 s · landscape · silent. | [The sharp glass goes to the wrong cabin](evidence/crosslight/comparison.jpg) for five frames. Their combined window detail stays the same. |
+| [Umbra](skills/umbra/SKILL.md) · [proof](evidence/umbra/proof.json) | Two lamps draw a moon hare’s shadows together, then apart. 5 s · landscape · silent. | [Swapping the colours](evidence/umbra/comparison.jpg) left every luma sample unchanged. A separate notch in one ear passed both whole-shape checks. |
 
 <table><tr>
 <td width="25%"><a href="evidence/seedling/sheet.jpg"><img src="evidence/seedling/sheet.jpg" alt="Droplet misses a sad planter, then a second drop makes the flower bloom"></a></td>
@@ -77,7 +78,9 @@ Twenty-one original, editable studies. No borrowed footage, font downloads, samp
 
 **Crosslight: [decoded frames](evidence/crosslight/sheet.jpg) · [paired controls](evidence/crosslight/paired.json) · [measuring the focus handoff](docs/complex-motion.md#crosslight-which-cabin-is-in-focus).** Run `python -m lab run crosslight` and `python -m tools.crosslight_pair`. Find the stars in the two windows at F50. At F150 both cabins should be soft. The lamps locate the cars, but only the window edges decide whether the right glass came into focus.
 
-These are contact sheets from **decoded delivery files**, not storyboard sketches. The twenty-one studies cover 7,192 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
+**Umbra: [decoded frames](evidence/umbra/sheet.jpg) · [paired controls](evidence/umbra/paired.json) · [checking each shadow](docs/complex-motion.md#umbra-one-hare-two-shadows).** Run `python -m lab run umbra` and `python -m tools.umbra_pair`. At F150, trace a line from the rose lamp through the hare. The shadow beyond it should be jade because that is the light still reaching the paper. Look closely at the ear in the second pair.
+
+These are contact sheets from **decoded delivery files**, not storyboard sketches. The twenty-two studies cover 7,492 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
 
 ## Run a study
 
@@ -92,7 +95,7 @@ python -m lab run resonance
 python -m lab audit resonance --local
 ```
 
-The second requirements file pins OpenCV for Bloomwork, Stillwater, Sidekick, Highwire, Inkfold, Crosslight and the full test suite. It is not needed to audit existing receipts or run the other fifteen studies. Keep the optional human-footage environment separate.
+The second requirements file pins OpenCV for Bloomwork, Stillwater, Sidekick, Highwire, Inkfold, Crosslight, Umbra and the full test suite. It is not needed to audit existing receipts or run the other fifteen studies. Keep the optional human-footage environment separate.
 
 Open **`build/resonance/resonance.mp4`**. The same folder contains `sheet.jpg` and `proof.json`. A rerun replaces that case's local outputs only after its checks pass. It does not update the repository's reviewed evidence.
 
@@ -108,7 +111,7 @@ Change `open_at` in [the camera brief](briefs/aperture.json) from 57 to 73. Now 
 
 ## What is verified?
 
-Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these twenty-one studies. The two musical studies used separate visual and audio authoring passes. **Python, Pillow, NumPy, OpenCV and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The twenty-one renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
+Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these twenty-two studies. The two musical studies used separate visual and audio authoring passes. **Python, Pillow, NumPy, OpenCV and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The twenty-two renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
 
 The runner checks rational presentation times, dimensions, stream origins, duration, colour tags and a full RGB decode. Each profile adds its own physical observation. For example, Resonance checks 2,880 flower states against 21 audio attacks, with zero measured sample lag on this build. No adjacent decoded RGB checksums matched. That is not proof of perfect motion or audience comprehension. Different encoders can produce different file hashes.
 

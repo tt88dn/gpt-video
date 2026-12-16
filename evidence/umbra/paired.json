@@ -1,0 +1,156 @@
+{
+  "comparison_sha256": "f531172de0ef7384e4edc86e40d97073ea2e4b3eb1851566c9e5ed91b2908ff6",
+  "cutout": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      150
+    ],
+    "frames": 300,
+    "media_sha256": "eadcf988d154c8a2c17db0d915d9e6cddc503cc336ec13c84b4bbbbc0901b27e",
+    "reason": "unknown: cutout missing or ambiguous F150",
+    "status": "unknown",
+    "unknown_frames": [
+      150
+    ]
+  },
+  "frame_index_origin": 0,
+  "lamp": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      150
+    ],
+    "frames": 300,
+    "media_sha256": "185030f9257a9855cbbe73b5be9fdaa372209d041f0bf7cb6025f35cf4a21649",
+    "reason": "unknown: rose light missing or ambiguous F150",
+    "status": "unknown",
+    "unknown_frames": [
+      150
+    ]
+  },
+  "lamp_order": [
+    "rose",
+    "jade"
+  ],
+  "limits": {
+    "cutout_px": 0.5,
+    "lamp_px": 0.9,
+    "overlap_xor_px": 1400,
+    "remote_pixels": 8,
+    "shape_loss": 0.035
+  },
+  "neutral": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      150
+    ],
+    "frames": 300,
+    "media_sha256": "bcc587e4285680df1c615506b9e6c7611371b4ee9ad9b80518d21e9d16149d5c",
+    "reason": "unknown: shadow identities not separable F150",
+    "status": "unknown",
+    "unknown_frames": [
+      150
+    ]
+  },
+  "original": {
+    "adjacent_matches": 0,
+    "frames": 300,
+    "iou_f150": [
+      0.9756335,
+      0.9791667
+    ],
+    "media_sha256": "078ad450aea824e15e13716d9363637853033311a6888dd1d608e710ef5d82ff",
+    "misses": {
+      "cutout_px": [],
+      "lamp_px": [],
+      "overlap_xor_px": [],
+      "remote_pixels": [],
+      "shape_loss": []
+    },
+    "remote_f150": [
+      0,
+      0
+    ],
+    "status": "pass"
+  },
+  "swap": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      148,
+      149,
+      150,
+      151,
+      152
+    ],
+    "frames": 300,
+    "identical_luma_samples": 10368000,
+    "iou_f150": [
+      0.307315,
+      0.3014523
+    ],
+    "luma_sha256": "a5d6dad9e25f23b0e47342283d330b5d4247aa44c9ed772e11cd204487dc6f86",
+    "max_iou_affected": 0.3077368,
+    "media_sha256": "35a0b187cd01b81f9d6e7f76dfe88ed56bc48c0e969039ebfa3123f0dd2ac917",
+    "misses": {
+      "cutout_px": [],
+      "lamp_px": [],
+      "overlap_xor_px": [],
+      "remote_pixels": [
+        148,
+        149,
+        150,
+        151,
+        152
+      ],
+      "shape_loss": [
+        148,
+        149,
+        150,
+        151,
+        152
+      ]
+    },
+    "reason": "shape_loss F148: 0.70001 > 0.035",
+    "remote_f150": [
+      57966,
+      59112
+    ],
+    "status": "reject",
+    "unchanged_anchors": 900,
+    "union_pixels": [
+      92186,
+      92130,
+      92070,
+      92050,
+      92020
+    ],
+    "union_xor_pixels": 0
+  },
+  "tip": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      150
+    ],
+    "frames": 300,
+    "iou_f150": [
+      0.9756335,
+      0.974872
+    ],
+    "media_sha256": "8f3ed49441c2e49e2ca7108cf458851a89364ff1be74362da35ea12fc4d2e9bf",
+    "misses": {
+      "cutout_px": [],
+      "lamp_px": [],
+      "overlap_xor_px": [],
+      "remote_pixels": [
+        150
+      ],
+      "shape_loss": []
+    },
+    "reason": "remote_pixels F150: 138.00000 > 8",
+    "remote_f150": [
+      0,
+      138
+    ],
+    "status": "reject",
+    "unchanged_anchors": 900
+  }
+}
