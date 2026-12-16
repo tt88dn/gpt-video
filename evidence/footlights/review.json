@@ -1,0 +1,16 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "footlights",
+  "controls": "Opposite 32 px offsets at F65 through F69 and opposite 24 px offsets at F189 change each route while preserving the sum, all 480 hems, all 480 travellers, the other 960 spans and both endpoint pictures. The tour layout passes its own contract and fails the house layout at F0. Eight visibility or ambiguity controls at F120 produce unknown, including a clipped turn with its hub intact. A reflected upper copper wheel face fails at F67 alone.",
+  "correction": "The first pilot passed every length and hem check but spun its printed wheels the wrong way. On replay the added phase test rejected 234 frames, F3 through F236. Both layouts were re-rendered with the corrected direction. Of 960 wheel readings each, the largest residuals were 0.9424 degrees for the copper guide at F172 in the house and 0.9151 degrees for the jade guide at F207 on tour. Lowest harmonic magnitudes: 6.241 and 6.127, against a minimum of 5.",
+  "cross_check": "On the house, tour and both opposite-offset files, a separate native Y-plane reader measured each travelling wheel from the lowest bright point on the lower arc and each pendant from the end of its outside band. All 1,920 pairs matched the RGB observations. The two altered delivery files matched the exact translated RGB crops on each changed frame, with matching whole-frame digests elsewhere.",
+  "limits": "Fixed paper theatre with marked vertical spans and calibrated visible semicircles. The gate checks the printed spoke phase modulo 45 degrees, not the identity of a spoke, revolution count, hidden paths, precise easing, strength, load or actual equipment operation.",
+  "observation": "The harbour and sailboat appear below the raised curtains. At the top of the rise, the hems stay still while the boat crosses the sunset. The observed upper plateau is F93 through F146 after pixel rounding. At F67 the copper pendant normally sits above the jade one; in the faulty house layout it sits below it. The tour also reverses their order but visibly changes the sizes of the two upper wheels.",
+  "paired_sha256": "1b0777d690ca337da2b3ff3b6e4c45c15d07737ccacea4419c3094153dc5db1d",
+  "proof_sha256": "d621e73d2926a123e1a8d067db1471a6cfbc34ae7deff1bc3a48dd98de9c13fc",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-17",
+  "review_type": "Agent inspection of both eight-frame decoded contact sheets and the labelled F67 and F189 decoded comparisons. Silent laboratory renders, not a human real-time playback review.",
+  "reviewed_sheets": true,
+  "transfer_check": "Re-encoded the house and its five-frame negative control separately with libx264 fast, CRF 24, two threads, 4:2:0, original dimensions and cadence. The first incomplete observation in each was the copper turn at F5. The reader returned unknown with 45 and 18 unreadable frames respectively. Neither transcode is an approved copy."
+}

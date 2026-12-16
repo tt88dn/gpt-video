@@ -2,7 +2,7 @@
 
 **A video skill earns its place by rendering a scene and catching a deliberately bad version.**
 
-Thirty-nine original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
+Forty original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
 
 | Study | What happens | What the test caught |
 |---|---|---|
@@ -45,6 +45,7 @@ Thirty-nine original, editable studies. No borrowed footage, font downloads, sam
 | [Twinrise](skills/twinrise/SKILL.md) · [proof](evidence/twinrise/proof.json) | Two paper balloons pass above a valley in a brass stereoscope. 5 s · landscape · silent. | [The star balloon switches sides](evidence/twinrise/comparison.jpg) for five frames. Its midpoint, size and unsigned separation stay exactly right. |
 | [Slipstream](skills/slipstream/SKILL.md) · [proof](evidence/slipstream/proof.json) | Two express trains cross a seaside station in opposite directions. 5 s · landscape · silent. | [One light panel scans backwards](evidence/slipstream/comparison.jpg) at F148–152. Every row stays 32 px wide. The two trains keep their speed and position. |
 | [Starwake](skills/starwake/SKILL.md) · [proof](evidence/starwake/proof.json) | Two comets leave fading hourglasses on a printed sky chart. 4 s · landscape · silent. | [The oldest echo shines brightest](evidence/starwake/comparison.jpg) for five frames. The head tracks, all 1,296 echo positions and the sum of each frame’s luma stay the same. |
+| [Footlights](skills/footlights/SKILL.md) · [proof](evidence/footlights/proof.json) | Two velvet curtains rise, pause and fall over a paper harbour. 4 s · landscape · silent. | [The pendants shift in opposite directions](evidence/footlights/comparison.jpg). The curtain hems stay aligned and the total cord length never changes, but each cord is wrong by 32 px. |
 
 <table><tr>
 <td width="25%"><a href="evidence/seedling/sheet.jpg"><img src="evidence/seedling/sheet.jpg" alt="Droplet misses a sad planter, then a second drop makes the flower bloom"></a></td>
@@ -131,7 +132,9 @@ Thirty-nine original, editable studies. No borrowed footage, font downloads, sam
 
 **Starwake: [short trail](evidence/starwake/sheet.jpg) · [long trail](evidence/starwake/alternate.jpg) · [paired results](evidence/starwake/paired.json) · [how to read the light](docs/complex-motion.md#starwake-how-old-is-the-light).** Run `python -m lab run starwake` and `python -m tools.starwake_pair`. At F120, find the white comet above the sun. Follow its trail backwards. In the faulty version, the hourglasses get brighter rather than dimmer.
 
-These are contact sheets from **decoded delivery files**, not storyboard sketches. The thirty-nine studies cover 12,592 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
+**Footlights: [house](evidence/footlights/sheet.jpg) · [tour](evidence/footlights/alternate.jpg) · [paired results](evidence/footlights/paired.json) · [measuring a route](docs/complex-motion.md#footlights-two-curtains-two-cords).** Run `python -m lab run footlights` and `python -m tools.footlights_pair`. At F67 compare the copper and jade pendants. In the faulty house version, the copper pendant is now the lower one. The tour changes the upper wheels as well as the pendant heights.
+
+These are contact sheets from **decoded delivery files**, not storyboard sketches. The forty studies cover 12,832 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
 
 ## Run a study
 
@@ -146,7 +149,7 @@ python -m lab run resonance
 python -m lab audit resonance --local
 ```
 
-The second requirements file pins OpenCV for Bloomwork, Stillwater, Sidekick, Highwire, Inkfold, Crosslight, Umbra, Wayfinder, Upstage, Hedgerow, Heartline, Skybraid, Seaglass, Overtone, Inkfall, Fanlight, Daybeam, Windrose, Nightleaf, Turnover, Tintango, Twinrise, Slipstream, Starwake and the full test suite. It is not needed to audit existing receipts or run the other fifteen studies. Keep the optional human-footage environment separate.
+The second requirements file pins OpenCV for Bloomwork, Stillwater, Sidekick, Highwire, Inkfold, Crosslight, Umbra, Wayfinder, Upstage, Hedgerow, Heartline, Skybraid, Seaglass, Overtone, Inkfall, Fanlight, Daybeam, Windrose, Nightleaf, Turnover, Tintango, Twinrise, Slipstream, Starwake, Footlights and the full test suite. It is not needed to audit existing receipts or run the other fifteen studies. Keep the optional human-footage environment separate.
 
 Open **`build/resonance/resonance.mp4`**. The same folder contains `sheet.jpg` and `proof.json`. A rerun replaces that case's local outputs only after its checks pass. It does not update the repository's reviewed evidence.
 
@@ -162,7 +165,7 @@ Change `open_at` in [the camera brief](briefs/aperture.json) from 57 to 73. Now 
 
 ## What is verified?
 
-Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these thirty-nine studies. The two musical studies used separate visual and audio authoring passes. **Python, Pillow, NumPy, OpenCV and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The thirty-nine renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
+Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these forty studies. The two musical studies used separate visual and audio authoring passes. **Python, Pillow, NumPy, OpenCV and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The forty renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
 
 The runner checks rational presentation times, dimensions, stream origins, duration, colour tags and a full RGB decode. Each profile adds its own physical observation. For example, Resonance checks 2,880 flower states against 21 audio attacks, with zero measured sample lag on this build. No adjacent decoded RGB checksums matched. That is not proof of perfect motion or audience comprehension. Different encoders can produce different file hashes.
 
