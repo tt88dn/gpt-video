@@ -1,0 +1,29 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "calibration": "The clean H.264 decode peaked at 2.52 RGB levels in a 20 px tile and 0.9861 globally. The 10 and 2.5 limits allow codec variation. For the altered eye the global error was only 1.087, but a local tile reached 74.04. Every one of the 990 circle observations still matched the intended centre and numeral.",
+  "case": "glasshouse",
+  "controls": "At F330 a leftward move of 80 px placed the sixth ring over a painted leaf, not the letter. The art check passed even with that ring out of place. The same master also failed a first-ring deadline one frame later, at F180.",
+  "edit_control": {
+    "change": "In an isolated copy delay the first ring by one frame, then restore the original cue.",
+    "new_control_rejected": "Changed eye detected at F331.",
+    "new_first_visible": [
+      181,
+      211,
+      241,
+      271,
+      301,
+      331
+    ],
+    "new_media_sha256": "b14c314121b859f10a9b20fadda01f9a7ee1a25c0967d15552db2a86a2de0482",
+    "original_rejected": "wrong reveal time at F180: Kite",
+    "stale_before_and_after": true
+  },
+  "limitation": "This is a seven-second diagnostic, not a play test. Exact equality applies to unmasked source RGB pixels only. The encoded test pools pixels, ignores a narrow guard around visible ink and uses fixture-specific swatches, contours and numeral templates. It cannot certify general object identity or every sub-cell change.",
+  "observation": "The six picture-key silhouettes correspond to the kite above the cat, snail by the lower right pot, key on the left frame, purple cup, butterfly and sealed letter. The raspberry rings stay off the prop centres. The sidebar remains outside the art. The first ring appears at three seconds and a new number follows every half second. All six remain visible for the final 90 frames.",
+  "paired_sha256": "7b89c13a7da9d77d38c4b01e2b622634063887b6def22c0481dbc7b20a4a7558",
+  "proof_sha256": "b4011abaeba2067bb018f0c0a9391b5278484553d92e91fecd8bd1a871c00ef9",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-16",
+  "review_type": "Agent inspection of eight decoded contact frames, 42 ordered samples across the reveal boundaries, the matched F179 and F330 plates and paired decoded details from both control files. Automated tests decoded all frames. No continuous playback claim.",
+  "reviewed_sheets": true
+}

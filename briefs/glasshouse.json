@@ -1,0 +1,18 @@
+{
+  "id": "glasshouse",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "frames": 420,
+  "audio": false,
+  "first_ring": 180,
+  "spacing": 30,
+  "targets": [
+    {"name": "Kite",      "x": 996,  "y": 186},
+    {"name": "Snail",     "x": 1238, "y": 951},
+    {"name": "Key",       "x": 295,  "y": 393},
+    {"name": "Cup",       "x": 518,  "y": 713},
+    {"name": "Butterfly", "x": 647,  "y": 300},
+    {"name": "Letter",    "x": 795,  "y": 922}
+  ]
+}

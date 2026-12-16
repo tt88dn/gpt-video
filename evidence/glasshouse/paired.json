@@ -1,0 +1,63 @@
+{
+  "comparison_sha256": "2955b923d1e182e1802c03e4d48f9f3e1762d85ff0ae8a8d9e47bcc257396fa0",
+  "miss": {
+    "frames": 420,
+    "passed": {
+      "artwork": {
+        "cell_px": 4,
+        "global_limit": 2.5,
+        "max_global_mae": 0.982,
+        "max_tile_mae": 2.52,
+        "tile_limit": 10,
+        "tile_px": 20,
+        "unmasked_cells": 38514300,
+        "worst_tile_frame": 250
+      }
+    },
+    "rejected": "ring displacement at F330: Letter 80.50 px, encloses 0 targets",
+    "sha256": "7fb5d57a97c6c06020f71b6910a8fadc588f9c853f8d099d14d4ed7203e74609"
+  },
+  "original_sha256": "8f6251a4588b26c38ca50d4cedf5226a8034d8cd06986ac0d9b362351125daa3",
+  "panel": {
+    "badge_checks": 2520,
+    "forward_intervals": 419,
+    "max_playhead_error_px": 0.8718
+  },
+  "shifted_source": {
+    "changed_pixels": 0,
+    "frames": 420,
+    "plate_rgb_sha256": "486b4c6e62d8a3204bc6df74a13bdf9d43a2bd164682fd044a302035e4da5cc8",
+    "unmasked_rgb_pixels": 619796880
+  },
+  "source": {
+    "changed_pixels": 0,
+    "frames": 420,
+    "plate_rgb_sha256": "486b4c6e62d8a3204bc6df74a13bdf9d43a2bd164682fd044a302035e4da5cc8",
+    "unmasked_rgb_pixels": 619796880
+  },
+  "timing": {
+    "first_disagreement": 180,
+    "new_start": 181,
+    "rejected": "wrong reveal time at F180: Kite"
+  },
+  "wink": {
+    "frames": 420,
+    "passed": {
+      "registration": {
+        "allowed_centre_error_px": 2,
+        "first_visible": [
+          180,
+          210,
+          240,
+          270,
+          300,
+          330
+        ],
+        "max_centre_error_px": 0.707,
+        "numbered_rims": 990
+      }
+    },
+    "rejected": "plate changed at F330: tile (780,500), RGB MAE 74.040, global 1.087",
+    "sha256": "74a51b66a9bcc78b3e913ea2c7354b5ad20ceb6b609d1c45a42ef2b54e3b3d11"
+  }
+}
