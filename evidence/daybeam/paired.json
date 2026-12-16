@@ -1,0 +1,398 @@
+{
+  "alternate": {
+    "measurements": {
+      "axis_steps": 600,
+      "elbow": "below",
+      "lengths": 600,
+      "library": "opencv-python-headless 4.13.0.92",
+      "limits": {
+        "axis_deg": 0.2,
+        "axis_px": 1.25,
+        "axis_step_deg": 0.26,
+        "base_px": 0.95,
+        "elbow_px": 1.15,
+        "length_px": 1.1,
+        "pivot_step_px": 1.25,
+        "shade_px": 0.95,
+        "stripe_mid_px": 1.05,
+        "wrong_side": 0
+      },
+      "link_axes": 600,
+      "loop_step": true,
+      "maxima": {
+        "axis_deg": 0.146146,
+        "axis_px": 0.932029,
+        "axis_step_deg": 0.164806,
+        "base_px": 0.383933,
+        "elbow_px": 0.569432,
+        "length_px": 0.658885,
+        "pivot_step_px": 0.777608,
+        "shade_px": 0.423367,
+        "stripe_mid_px": 0.634447,
+        "wrong_side": 0.0
+      },
+      "opencv": "4.13.0",
+      "per_link_length_range_px": [
+        [
+          479.50317,
+          480.55708
+        ],
+        [
+          479.50445,
+          480.65889
+        ]
+      ],
+      "pivot_steps": 900,
+      "pivots": 900,
+      "signed_bends": 300,
+      "signed_height_range_px": [
+        140.50389,
+        357.0875
+      ],
+      "worst_frames": {
+        "axis_deg": 37,
+        "axis_px": 265,
+        "axis_step_deg": 38,
+        "base_px": 193,
+        "elbow_px": 239,
+        "length_px": 278,
+        "pivot_step_px": 278,
+        "shade_px": 12,
+        "stripe_mid_px": 101,
+        "wrong_side": 0
+      }
+    },
+    "media_sha256": "cf3485c9180a735fba8588abc860a50b7ae441063e4e0676d569ee311a3ffd7d",
+    "negative_control": {
+      "mutation": "reflect the elbow and both stripes at F148-152; keep the ends fixed",
+      "reason": "wrong_side F148: 1.00000 > 0",
+      "rejected": true
+    },
+    "rejected_under_original": "wrong_side F0: 1.00000 > 0"
+  },
+  "alternate_sheet_sha256": "271e8072253bb24deb750b22b742d1d53031dd4eadd00d649ec635596496f315",
+  "comparison_sha256": "6db481ee435d9af3d0ed1cb820213cc0cedba6a8ab6b142f69c826d21478f11d",
+  "elbow": {
+    "changed_frames": [
+      150
+    ],
+    "media_sha256": "faf38d9a435a6245db459290c0523edd77485c3316de3504caa9c55a549d085a",
+    "reason": "unknown: elbow hidden, cropped or ambiguous F150",
+    "status": "unknown",
+    "unique_rgb_frames": 300,
+    "unknown_frames": [
+      150
+    ]
+  },
+  "frame_index_origin": 0,
+  "limits": {
+    "axis_deg": 0.2,
+    "axis_px": 1.25,
+    "axis_step_deg": 0.26,
+    "base_px": 0.95,
+    "elbow_px": 1.15,
+    "length_px": 1.1,
+    "pivot_step_px": 1.25,
+    "shade_px": 0.95,
+    "stripe_mid_px": 1.05,
+    "wrong_side": 0
+  },
+  "mint": {
+    "changed_frames": [
+      150
+    ],
+    "media_sha256": "08fb1aba1878979a125ef7dd26e513ce3f01be890d99a0fcea5dc7179e3800c0",
+    "reason": "unknown: mint hidden, cropped or ambiguous F150",
+    "status": "unknown",
+    "unique_rgb_frames": 300,
+    "unknown_frames": [
+      150
+    ]
+  },
+  "orange": {
+    "changed_frames": [
+      150
+    ],
+    "media_sha256": "6cdb7bff0c3c6b46c08a820caac2a0fcfbc8b966db65513ec3b848dd0cff43fa",
+    "reason": "unknown: orange hidden, cropped or ambiguous F150",
+    "status": "unknown",
+    "unique_rgb_frames": 300,
+    "unknown_frames": [
+      150
+    ]
+  },
+  "original": {
+    "both_lengths_px": [
+      [
+        479.77778,
+        479.97318
+      ],
+      [
+        479.95176,
+        479.97715
+      ],
+      [
+        479.85321,
+        480.24245
+      ],
+      [
+        479.95176,
+        480.01317
+      ],
+      [
+        479.9857,
+        479.96044
+      ],
+      [
+        479.94713,
+        479.80097
+      ],
+      [
+        480.01721,
+        480.03916
+      ]
+    ],
+    "maxima": {
+      "axis_deg": 0.14385,
+      "axis_px": 0.844644,
+      "axis_step_deg": 0.217099,
+      "base_px": 0.402638,
+      "elbow_px": 0.516396,
+      "length_px": 0.698161,
+      "pivot_step_px": 0.820503,
+      "shade_px": 0.48526,
+      "stripe_mid_px": 0.698787,
+      "wrong_side": 0.0
+    },
+    "media_sha256": "2f076b3700ed0bf60e0ea3b2ba5f280ef3599e2af215fbbc898aa3c05ec725c5",
+    "misses": {
+      "axis_deg": [],
+      "axis_px": [],
+      "axis_step_deg": [],
+      "base_px": [],
+      "elbow_px": [],
+      "length_px": [],
+      "pivot_step_px": [],
+      "shade_px": [],
+      "stripe_mid_px": [],
+      "wrong_side": []
+    },
+    "signed_height_px": [
+      -141.01097,
+      -140.67302,
+      -140.51238,
+      -140.67839,
+      -140.49123,
+      -140.69532,
+      -141.04101
+    ],
+    "status": "pass",
+    "unique_rgb_frames": 300
+  },
+  "reflect": {
+    "both_lengths_px": [
+      [
+        479.77778,
+        479.97318
+      ],
+      [
+        479.94769,
+        479.99865
+      ],
+      [
+        479.8377,
+        480.23856
+      ],
+      [
+        479.94769,
+        480.02838
+      ],
+      [
+        479.99405,
+        479.9828
+      ],
+      [
+        479.94306,
+        479.81021
+      ],
+      [
+        480.01721,
+        480.03916
+      ]
+    ],
+    "changed_frames": [
+      148,
+      149,
+      150,
+      151,
+      152
+    ],
+    "changed_pixels_outside_panel": 0,
+    "identical_endpoint_pairs": 300,
+    "max_link_change_px": 0.022361,
+    "maxima": {
+      "axis_deg": 34.07211,
+      "axis_px": 0.844644,
+      "axis_step_deg": 34.085324,
+      "base_px": 0.402638,
+      "elbow_px": 281.321821,
+      "length_px": 0.698161,
+      "pivot_step_px": 281.486003,
+      "shade_px": 0.48526,
+      "stripe_mid_px": 0.698787,
+      "wrong_side": 1.0
+    },
+    "media_sha256": "6a93465b4b1f89d65f547c7868053bc88fa696646272023e28c1506c31dacc85",
+    "misses": {
+      "axis_deg": [
+        148,
+        149,
+        150,
+        151,
+        152
+      ],
+      "axis_px": [],
+      "axis_step_deg": [
+        148,
+        153
+      ],
+      "base_px": [],
+      "elbow_px": [
+        148,
+        149,
+        150,
+        151,
+        152
+      ],
+      "length_px": [],
+      "pivot_step_px": [
+        148,
+        153
+      ],
+      "shade_px": [],
+      "stripe_mid_px": [],
+      "wrong_side": [
+        148,
+        149,
+        150,
+        151,
+        152
+      ]
+    },
+    "reason": "wrong_side F148: 1.00000 > 0",
+    "reflected_panels": 5,
+    "signed_height_px": [
+      -141.01097,
+      140.70276,
+      140.47923,
+      140.69738,
+      140.54369,
+      140.70412,
+      -141.04101
+    ],
+    "status": "reject",
+    "unique_rgb_frames": 300
+  },
+  "straight": {
+    "changed_frames": [
+      150
+    ],
+    "media_sha256": "66b61a8a16d282d94256c0ec44721038a81dfda59eb68a5ce9105736ed561bab",
+    "reason": "unknown: near-straight arm F150",
+    "status": "unknown",
+    "unique_rgb_frames": 300,
+    "unknown_frames": [
+      150
+    ]
+  },
+  "stripe": {
+    "both_lengths_px": [
+      [
+        479.77778,
+        479.97318
+      ],
+      [
+        479.95176,
+        479.97715
+      ],
+      [
+        479.85321,
+        480.24245
+      ],
+      [
+        479.95176,
+        480.01317
+      ],
+      [
+        479.9857,
+        479.96044
+      ],
+      [
+        479.94713,
+        479.80097
+      ],
+      [
+        480.01721,
+        480.03916
+      ]
+    ],
+    "changed_frames": [
+      150
+    ],
+    "identical_pivots": 900,
+    "maxima": {
+      "axis_deg": 0.14385,
+      "axis_px": 4.474955,
+      "axis_step_deg": 0.217099,
+      "base_px": 0.402638,
+      "elbow_px": 0.516396,
+      "length_px": 0.698161,
+      "pivot_step_px": 0.820503,
+      "shade_px": 0.48526,
+      "stripe_mid_px": 4.470771,
+      "wrong_side": 0.0
+    },
+    "media_sha256": "254fc5cc1b20b3301508abc080aac0524b27b084a4bafad2262ae8d785b41132",
+    "mint_offset_px": [
+      0,
+      4
+    ],
+    "misses": {
+      "axis_deg": [],
+      "axis_px": [
+        150
+      ],
+      "axis_step_deg": [],
+      "base_px": [],
+      "elbow_px": [],
+      "length_px": [],
+      "pivot_step_px": [],
+      "shade_px": [],
+      "stripe_mid_px": [
+        150
+      ],
+      "wrong_side": []
+    },
+    "reason": "axis_px F150: 4.47495 > 1.25",
+    "signed_height_px": [
+      -141.01097,
+      -140.67302,
+      -140.51238,
+      -140.67839,
+      -140.49123,
+      -140.69532,
+      -141.04101
+    ],
+    "status": "reject",
+    "unique_rgb_frames": 300
+  },
+  "window": [
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153
+  ]
+}

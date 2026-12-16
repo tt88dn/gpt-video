@@ -1,0 +1,16 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "calibration": "A colour-area centroid biased the midpoint estimate by up to 2.12 px on compressed diagonals. Measuring the two projected ends instead reduced the worst error to 0.699 px or less in both valid assemblies. The fit gives each interior column equal weight. The measured signed axis-step residual reaches 0.218 degrees rounded up; its limit is 0.26 degrees. Separate regressions reject an isolated 0.24 degree axis error and a 0.28 degree seam step.",
+  "case": "daybeam",
+  "controls": "The reflected panel changes five frames, no pixels outside it and neither endpoint centre. The largest link length change is 0.022361 px. Four further controls block as unknown at F150. A single displaced bar patch fails despite 900 matching pivot centres. All six damaged files were also rejected individually by the verify CLI. The alternate passes only on the other side and still rejects its own reflection.",
+  "independent_decode": "A second OpenCV VideoCapture pass using HSV contour bounding boxes rather than RGB centroids measured F150 at -140.5, +140.5 and +140.5 px respectively in the original, reflected and lower assemblies. The three exact files each yielded 300 distinct BGR hashes and timestamps within 0.0001 ms; the altered side changed only into F148 and F153.",
+  "limits": "Only this illustrated arm and these views. No inference about unseen geometry, motion between frames, physical equipment, lighting accuracy or whether a viewer will notice the change.",
+  "observation": "The flower opens as the light arrives. The base has started moving back before the arm reaches its widest pose. At the reversal the pink enamel stays above the blue-to-green line in the original and below in the alternate. In the five wrong pictures it jumps to the lower side and snaps back at F153.",
+  "paired_sha256": "aadfb1a1e65b5df3537dddd294501f16255d4707b17e1b7402c3059c869a0276",
+  "proof_sha256": "1c838ed4a7695eca5d9a31662ca823829f710ec9d25117fb039eef8908da8881",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-17",
+  "review_type": "Agent inspection of both decoded sheets, both assemblies sampled every 12 frames, the F296 to F3 seam, F146 to F154 at the reach reversal, the matched F147 to F153 fault strip and six individual control crops. Silent; no real-time human playback or audience test.",
+  "reviewed_sheets": true,
+  "sensitivity": "In a separate numeric sweep, replacing one observation at a time with its counterpart from the other decoded assembly triggered all 600 expected side failures and both boundary step errors each time. The smallest elbow miss was 280.97 px. No new renders were counted. The regression also exercises the same sweep on ideal geometry."
+}
