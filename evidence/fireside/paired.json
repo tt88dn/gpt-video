@@ -1,0 +1,48 @@
+{
+  "comparison_sha256": "7bb64985411cd279c9c585e020bf44f0c6ef77ed43ae6ce39e96b459567905be",
+  "earlier_release": "unplanned giver contact at F176",
+  "later_take": "unplanned receiver contact at F124",
+  "lift": {
+    "affected_hand_frames": 16,
+    "frames": [
+      146,
+      153
+    ],
+    "matching_arm_tracks": 600,
+    "measured_gap_range_px": [
+      40.0,
+      40.0
+    ],
+    "measured_slip_range_px": [
+      -0.5,
+      0.0
+    ],
+    "media_sha256": "f5232dec2db245b2307270601d8b5bdb44f185ccd3f78da12dd7d468562f039e",
+    "passing_link_checks": 1200,
+    "rejection": "giver gap at F146: 40.0 px",
+    "translated_yuv_samples": 2075520,
+    "unchanged_yuv_samples_outside_patch": 930864000
+  },
+  "original_sha256": "12d1d89fa5813e1ea92608331a4958faca032626295caa5d6ea60bc26ffde38e",
+  "slide": {
+    "affected_hand_frames": 16,
+    "frames": [
+      146,
+      153
+    ],
+    "matching_arm_tracks": 600,
+    "measured_gap_range_px": [
+      0.0,
+      0.0
+    ],
+    "measured_slip_range_px": [
+      19.5,
+      20.0
+    ],
+    "media_sha256": "f65efccd1fdcf3ba6d2755df8430573f818fa0fedcce7017a85e398883dbb80c",
+    "passing_link_checks": 1200,
+    "rejection": "giver slip at F146: 20.0 px",
+    "translated_yuv_samples": 2136000,
+    "unchanged_yuv_samples_outside_patch": 930864000
+  }
+}

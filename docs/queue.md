@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| Two-person handoff | Follow a carried prop from one wrist to another through the shared grip. | Both individual poses look plausible while the prop floats between hands. |
+| Loop seam | Decode two copies back to back. Compare the moving subject’s signed velocity through the join with the surrounding steps. | The last pose meets the first but the motion briefly reverses or stalls at the join. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.

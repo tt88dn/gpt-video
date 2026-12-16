@@ -1,0 +1,42 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "calibration": "On this encode the maximum palm-to-lip gap estimate was 2 px across 14,473 sampled sections, including the antialiased edge and 4:2:0 colour bleed. Lateral anchor error peaked at 0.5 px. Sleeve link estimates missed the 237 px rig length by at most 1.827 px. These support a 2 px vertical, 1.5 px horizontal and 3 px link tolerance on this shot only.",
+  "case": "fireside",
+  "controls": "At F146-153 both arms retained their original measurements in both damaged movies. Lifting the tray gave a 40 px gap on both sides. Sliding it right preserved zero median vertical gap, but produced 19.5-20 px of sideways error. For each edit, all 930,864,000 decoded YUV samples outside its space-time patch matched the original. Requiring the giver to release one frame sooner also failed on the unmodified movie.",
+  "edit_control": {
+    "change": "Move the receiver's first contact from F124 to F125 in a separate checkout of the input files.",
+    "new_media_sha256": "460c8aec00fd06111536540268611fa006fa07b3f2e1b6166c1b07a63e2f578f",
+    "new_shared_frames": 52,
+    "new_under_original": "receiver gap at F124: 4.0 px",
+    "original_under_new": "unplanned receiver contact at F124",
+    "restoring_original_brief_invalidated_new_proof": true
+  },
+  "limitation": "The visible near arms, glove silhouettes, mug decoration and tray are shot-specific 2-D observations. A wrist is estimated from a mitten, not a tracked anatomical landmark. This does not test hidden fingers, the far arms, lower bodies, balance, depth, load or general human posture. No pose detector was run.",
+  "observation": "The yellow mitten carries the cup first. A gap under the right lip closes at F124. The lilac mitten travels with the yellow one for 53 frames over 108 horizontal pixels. F176 still shows both supporting it. At F177 the left palm starts to drop. The receiver smiles, a heart appears above the cocoa and the giver withdraws.",
+  "paired_sha256": "db89424610a9b57d68792d83f1736780ecc5669e8a0e64669954348f037caa94",
+  "proof_sha256": "c4b46598966d06325c0b3d1f9140fcdb925606d7855f9646447c3128b730ecce",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-16",
+  "review_type": "Agent inspection of eight decoded sheet frames, 31 ordered overview samples, 14 full-resolution hand crops spanning F121-127 and F173-179, plus the matched F150 crops for all three versions. Automated measurements cover all decoded frames. No continuous playback claim.",
+  "reviewed_sheets": true,
+  "timing_extremes": [
+    {
+      "lift_rejected": "giver gap at F146: 40.0 px",
+      "media_sha256": "9bff3206f9b23a2c0ccbd4d74dc4889029d9e015f18e7a6f4431c8328bb9f84b",
+      "shared_frames": 75,
+      "shared_range": [
+        113,
+        187
+      ]
+    },
+    {
+      "lift_rejected": "giver gap at F146: 40.0 px",
+      "media_sha256": "f95ae15a24b410f71a961eabe688c7d63d437ba8abd25c52b210332066d4d15f",
+      "shared_frames": 41,
+      "shared_range": [
+        130,
+        170
+      ]
+    }
+  ]
+}

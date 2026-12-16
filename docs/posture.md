@@ -106,3 +106,20 @@ Use the **same isolated MediaPipe environment and local model** as [the continui
 Pick these arguments **before** checking the shot. The new `hold` section and existing `continuity` section report independently. A missing person, multiple candidates, any absent or low-confidence shoulder or hip, or a degenerate trunk yields an unknown observation. A hold cannot override a continuity flag. Exit 0 requires both a complete match and no continuity flags; exit 1 means review or insufficient evidence; exit 2 means unavailable or invalid input. Never interpret a missing report as a pass.
 
 [Adapter smoke evidence](../evidence/encore/human-smoke.json) uses the exact 24-frame repeated still and blanked copy [above](#reproduce-the-detector-smoke-test), **not moving-person validation**. Repeat with `--phase 0 23 --angle 0 --tolerance 3` on the intact sample (24 matches), then change only `--angle` to 15 (24 misses despite no continuity flags). Back at 0°, append `--hidden 9 10` (two unknowns), or use the blanked file without that option (seven unknowns at F8–14). Omitting the model file on disk returns unavailable. The test suite also exercises a synthetic 0.5°-per-frame landmark sequence. No detector is used to approve the illustration.
+
+## Fireside: a pose is not a grip
+
+[Handoff skill](../skills/fireside/SKILL.md) · [Decoded sequence](../evidence/fireside/sheet.jpg) · [Paired results](../evidence/fireside/paired.json)
+
+Keep three questions separate. Do both drawn arms keep their shape? Does each visible mitten meet its own side of the tray? Is it supposed to be touching **now**? A pose screen cannot answer the last two.
+
+In this illustration the near shoulder and elbow each have an embroidered patch. The near wrist sits at a fixed offset from the measured palm. Those points define two projected sleeve lengths per character. A separate test reads the snowflake on the cup, the red tray lip and the two mitten silhouettes. It compares each active palm with the lip at 41 adjacent columns, then checks its lateral offset from the tray centre. The yellow palm supports the tray at F0–176 and the lilac one at F124–299. They carry it **108 px together**, not just for an instant at rest.
+
+| F146–153 control | Arm samples matching the original across the film | Median gap per palm | Lateral offset error | Verdict |
+|---|---:|---:|---:|---|
+| Lift the cup and tray | 600/600 | 40 px | ≤0.5 px | Reject the gap |
+| Slide them to the right | 600/600 | 0 px | 19.5–20 px | Reject the slip |
+
+Run `python -m lab run fireside`, then `python -m tools.fireside_pair`. The matched F150 crops appear in `build/fireside/comparison.jpg`. Both control files preserve all decoded YUV samples outside the moving patch. A separate one-frame timing edit fails even with the original picture: if the receiver must wait until F125, the visible contact at F124 is early.
+
+This is not a two-person extension of the single-person detector. The illustrated palms stay visible throughout the shared carry. If a hand disappears behind a real prop, mark the interval unobserved or inspect another view. A clean sleeve track cannot supply the missing evidence.
