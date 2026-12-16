@@ -525,3 +525,26 @@ At F75 the two paddles line up horizontally. A coral patch over a blue one shoul
 The current checker uses [opencv-python-headless 4.13.0.92](https://pypi.org/project/opencv-python-headless/4.13.0.92/) from the motion requirements. The package scripts are MIT; OpenCV 4.13.0 is [Apache-2.0](https://github.com/opencv/opencv/blob/4.13.0/LICENSE). No model or third-party imagery is involved. Component geometry and calibrated colours resolve this flat set more directly than generic motion tracking, which could agree even if the blend order changed.
 
 This does not certify every pixel between samples, the excluded seams, unseen parts, physical filters, linear-light compositing, arbitrary transparency or other codecs. Recalibrate after a palette or pipeline change. A low-quality transcode may lose the rim or a colour reference; that is a loss of evidence, not a licence to widen the tolerance.
+
+## Twinrise: which side of the frame?
+
+[Skill](../skills/twinrise/SKILL.md) · [Decoded measurement](../lab/cases/twinrise.py) · [Matched crops](../evidence/twinrise/comparison.jpg) · [Control traces](../evidence/twinrise/paired.json)
+
+The star passes directly above the ring at F150. Read the raw star centres in each 960 × 1080 panel and the left one is 8 px **left** of the right one. But the left brass frame is displaced 32 px farther left. Subtract the frames first: the star is actually **24 px right** of its partner. The wrong sign from raw coordinates persists for all 300 frames.
+
+1. **Find the frame in each picture.** Use OpenCV 4.13.0 [HSV and inRange](https://docs.opencv.org/4.13.0/df/d9d/tutorial_py_colorspaces.html) with saturation at most 50 and value at least 180. Use [eight-connected components](https://docs.opencv.org/4.13.0/d3/dc0/group__imgproc__shape.html) to find bright square-bounded marks of at least 60 pixels. All four 15 × 15 screw heads must agree on one integer translation from the nominal corners at x = 49 or 911 and y = 50 or 1030. Allow up to 24 px horizontally and 12 vertically. Never use the other eye to replace a missing screw.
+2. **Establish identity before comparing positions.** Require one solid-centred four-point star and one open ring per view. Check the span, area and central ink, then compare each 57 × 57 mask to an independent analytic shape. Allow at most 65 disagreeing pixels for the star and 35 for the ring. Their bounding-box centres anchor four separate white studs on each balloon. Side studs must be 200 px apart, crown and basket 273 px apart, all in their prescribed locations. This measures marked size, not every edge of the envelope.
+3. **Check both coordinates.** For each ID measure the midpoint of its registered pair, vertical mismatch and [left-minus-right disparity](https://docs.opencv.org/4.13.0/dd/d53/tutorial_py_depthmap.html). A positive offset is called near in this illustration. Enforce the exact integer tracks, zero vertical mismatch and the declared signed offsets on every frame. Missing or conflicting evidence is **unknown**, not a pass.
+4. **Exchange only one subject.** Use FFmpeg [swaprect](https://ffmpeg.org/ffmpeg-filters.html#swaprect) on two 440 × 384 registered windows whose upper-left corners are (244, 100) and (1236, 92). The windows contain the same sky and no other moving subject at these times. The [regression](../tests/test_twinrise.py) checks that this swap in the original artwork gives exactly the other brief. On the encoded controls, the [paired test](../tools/twinrise_pair.py) proves exact RGB permutation of those windows and equality everywhere else, including the entire ring balloon.
+
+| Decoded test | Star, registered | Verdict |
+|---|---|---|
+| Near brief, 300 frames | +24 px | Pass |
+| Far brief, 300 frames | −24 px | Pass as far; rejected as near at F0 |
+| Near, exchanged F148–152 | −24 px for five frames only | Reject at F148 |
+| Near, exchanged F185 | −24 px for one frame only | Reject at F185 |
+| Cover a star, duplicate a ring or hide a screw, separately | No reliable result at F150 | All three unknown |
+
+The ring remained at −16 px in both approved clips and both exchanges. Midpoints, unsigned disparities, stud spans and vertical alignment were unchanged. An independent [luma check](../evidence/twinrise/review.json) used the crowns instead of emblems and reproduced both intervals. The two briefs and both faults are different tests: a legitimate far rendering must not be rejected simply because it is far.
+
+**Choice and limits.** [StereoSGBM](https://docs.opencv.org/4.13.0/d2/d85/classcv_1_1StereoSGBM.html) estimates dense disparity by matching image blocks. Smooth sky and repeated decoration are poor substitutes for knowing which emblem was actually present. This profile instead checks sparse, explicit matches with [opencv-python-headless 4.13.0.92](https://pypi.org/project/opencv-python-headless/4.13.0.92/) ([OpenCV Apache-2.0](https://github.com/opencv/opencv/blob/4.13.0/LICENSE), packaging scripts MIT; no learned weights). It does not calibrate a camera, rectify arbitrary geometry, certify the rest of the scene, infer metric depth or test binocular comfort. The two panels are intentionally misregistered to exercise the gate.

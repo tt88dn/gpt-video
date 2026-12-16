@@ -1,0 +1,15 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "twinrise",
+  "controls": "The star jumps left in the left view at F148 and returns at F153. The second interruption lasts only F185. A black square, a second ring and a missing white corner screw separately prevent approval at F150.",
+  "cross_check": "On the Y plane alone, independently locate the brightest 15 by 15 square in the upper left 100 by 100 pixels of each panel. Subtract its centre from the brightest 9 by 9 square in the crown band of each balloon (x 100 to 859, y from the brief centre minus 124 through minus 95). Without using the RGB emblem detector, the star offsets were +24 for all 300 near frames and -24 for all 300 far frames. The two edits changed this sign only at F148 to F152 and F185 respectively. The ring stayed at -16 px and both registered vertical offsets were zero across all 1,200 frames.",
+  "limits": "Translation-only registration relative to the drawn frame. Measures emblem centres and stud geometry, not the entire contour, unmarked scenery, metric depth, viewer comfort or sub-frame motion.",
+  "observation": "The warm star balloon travels right, crossing above the turquoise ring balloon. At F150 the white star sits on opposite sides of the registered centre line in the two views. Their baskets stay attached and the brass frame stays put in the sampled pictures.",
+  "paired_sha256": "1b9833dbb9acc16b92b898876486faca51b2edcb9bcc62152f60f46d8be1266d",
+  "proof_sha256": "54e15ec59100c5f2c150b910220408e94611960ca0f836e9e0a5e6b3c8d8b3b7",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-17",
+  "review_type": "Agent inspection of both decoded sheets, annotated comparison, left view every 20 frames plus F299, and consecutive crops F147 to F153 and F182 to F188 of the altered files. Silent. No human real-time playback or binocular viewing test.",
+  "reviewed_sheets": true,
+  "transfer_check": "On a second libx264 encode (fast, CRF 24, two threads, yuv420p), 21 frames in the near clip and 20 in the five-frame control lost sufficient mark evidence. Both transcodes are unknown starting at F24, not passes. The exact pixel thresholds apply to the supplied export."
+}
