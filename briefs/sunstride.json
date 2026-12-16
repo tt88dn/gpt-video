@@ -1,0 +1,11 @@
+{
+  "id": "sunstride",
+  "width": 1920,
+  "height": 1080,
+  "frames": 360,
+  "fps": 60,
+  "audio": false,
+  "step_px": 384,
+  "framing_px": 246,
+  "roll_deg": 40
+}

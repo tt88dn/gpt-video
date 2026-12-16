@@ -1,0 +1,17 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "sunstride",
+  "edit_control": {
+    "change": "In an isolated copy, reduce roll_deg from 40 to 36 while keeping the lane and framing unchanged.",
+    "edited_media_sha256": "c7602f3e787abf2e0548b555b424e7cacda7711043f795c0bf74a0383114ed4d",
+    "reproduce": "Audit the prior evidence, verify the original sunstride.mp4 against the changed brief, then run and audit the edited study locally.",
+    "result": "The old proof was stale. The old video failed the roll check at F13. The edited video passed all 360 frames, and its control still caught the nine-frame slide with a 20.08 px peak."
+  },
+  "limitation": "This tests visible marks on rigid drawn soles above a flat track. It does not grade other joints or the entire silhouette, assess real running technique or predict viewer response.",
+  "observation": "The two shoes trade support every 24 frames. The lime pad moves up to 8.741 px off the diamond as the heel lifts; projecting back to the toe pivot reduces the largest support error to 0.667 px. At F150 the original pivot was 0.04 px from its marker, versus 19.97 px in the sliding copy. The two decoded marker centres differed by less than 0.02 px. At F145 and F155 the injected error was under 0.1 px, so checking only the bookends would miss it.",
+  "proof_sha256": "0829f98c4a73dac38b007bfd85c8e32b9c6a6d100db2599371d9965ad09bb0a7",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-16",
+  "review_type": "agent inspection of the decoded sheet, one 48-frame cycle in sequence, paired F150 crops, F144-160 traces, full-file measurements and an isolated roll edit",
+  "reviewed_sheets": true
+}

@@ -1,0 +1,79 @@
+{
+  "audio": null,
+  "case": "sunstride",
+  "inputs_sha256": {
+    "briefs/sunstride.json": "f797927cad4ec58999401b50b634af4df985f4d101833fb897ae384c805402e5",
+    "lab/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/__main__.py": "f5466946225d82bd4511482f36c2cf5ff5e7477949fac3b08909d8295d3dbce4",
+    "lab/cases/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/cases/sunstride.py": "beb4d4eeb3c7a646c1c9ad5b24491a287db02a690f016a8ffdae789cad92081c",
+    "lab/challenges.py": "985fe77ef3ca979aeb08181f5ad352df546f78c0befaf29b950ad13a9ad5b9ed",
+    "lab/core.py": "946692604735fc843d9a9d4ef86005c25e4cc61deaf7e3f5521c2580437672c6",
+    "lab/paint.py": "f2c45e1970571857e0aa7b0b77c6b492c9885ef2f18094b42b7c1a9a82faa11b",
+    "lab/quality.py": "cb90a19f1ccb067e00f3b43626dae296c54f15e43873354936f0969866468462",
+    "lab/scenes/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/scenes/sunstride.py": "163cfdb2855bfd6dcd48dfa242ff13dab15b1d28f0e52d49021ee78a1e8ea44d",
+    "requirements.txt": "a509c49afed3ace9d354d2661e03c151c762d6c300da77c3c3b354be6a364615",
+    "skills/sunstride/SKILL.md": "0039c7e67f49730e892693d6995cbc2d213f49d454cf8d3d15f85ac7668f0965"
+  },
+  "media_bytes": 3095254,
+  "media_sha256": "518319ed08922d2b77dd9c36473a555747fbbe9c3264eb4b6ce47ab6f077733b",
+  "negative_control": {
+    "mutation": "slide planted shoe out and back at F146\u2013154",
+    "reason": "isolated stance slide: frames=[146, 147, 148, 149, 150, 151, 152, 153, 154]; peak=19.97 px at F150; 359 lane intervals intact",
+    "rejected": true
+  },
+  "picture": {
+    "adjacent_crc_matches": 0,
+    "contact_sheet_frames": [
+      0,
+      8,
+      16,
+      20,
+      32,
+      150,
+      160,
+      359
+    ],
+    "frames_tested": 360,
+    "measurements": {
+      "contact_limit_px": 1.6,
+      "flight_frames": 105,
+      "flight_shoes_checked": 210,
+      "lane_intervals": 359,
+      "lane_speed_range_px_per_frame": [
+        14.781,
+        15.701
+      ],
+      "max_angle_error_deg": 0.389,
+      "max_line_error_px": 0.355,
+      "max_support_slide_px": 0.667,
+      "max_uncorrected_toe_offset_px": 8.741,
+      "min_air_gap_px": 1.978,
+      "rolling_frames": 90,
+      "steps": 15,
+      "support_frames": 255
+    }
+  },
+  "schema": 1,
+  "sheet_sha256": "27f36ab307772dcc6249a5f25d17016e89cbb49d83b8bd093527924260c05856",
+  "streams": {
+    "audio": null,
+    "color": "BT.709 limited",
+    "exact_pts": 360,
+    "fps": 60,
+    "frames": 360,
+    "height": 1080,
+    "sar": "1:1",
+    "seconds": 6.0,
+    "start_pts": 0,
+    "video": "H.264 yuv420p",
+    "width": 1920
+  },
+  "toolchain": {
+    "ffmpeg": "7.1.6-0+deb13u1",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "python": "3.12.16"
+  }
+}
