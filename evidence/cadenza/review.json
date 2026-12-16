@@ -1,0 +1,82 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "cadenza",
+  "controls": "At F120 the two 24 by 24 crossing blocks trade places exactly in decoded RGB. Same 240 arm, grip, tilt, origin and ferrule readings, same colour histogram. Only the string order fails. The other fault pulls the elbow 8, 18, 26, 18 and 8 px left at F58 through F62 while all other readings stay identical. At F60 upper arm and forearm errors are 20.9462 and 24.3465 px against 1.25 px each. Seven separate covers and two contradictory crossings give nine unknowns at F120.",
+  "cross_check": "Native Y cores compared to RGB order on 1,920 crossings across the two scores, the patch trade and the elbow displacement. The lowest hair sample was 222 and the highest wire sample 169. A fresh index export rebuilt the standard MP4, sheet and proof byte for byte.",
+  "early_score_check": {
+    "change": 60,
+    "frames_verified": 240,
+    "measurements": {
+      "arm_joints": 720,
+      "bend_degrees": [
+        87.367,
+        140.275
+      ],
+      "crossings": 480,
+      "ferrules": 480,
+      "grip_rings": 240,
+      "inlays": 720,
+      "left_visible_hair": 60,
+      "library": "opencv-python-headless 4.13.0.92",
+      "limits": {
+        "bow": 2.4,
+        "endpin": 1.7,
+        "forearm": 1.25,
+        "grip": 1.15,
+        "lean": 0.22,
+        "shoulder": 1.1,
+        "travel": 1.5,
+        "upper arm": 1.25,
+        "wrist": 1.15
+      },
+      "opencv": "4.13.0",
+      "peak_errors": {
+        "bow": 1.306636,
+        "endpin": 0.959163,
+        "forearm": 0.642437,
+        "grip": 0.634211,
+        "lean": 0.121396,
+        "shoulder": 0.775514,
+        "travel": 0.546022,
+        "upper arm": 0.590947,
+        "wrist": 0.662653
+      },
+      "right_visible_hair": 180,
+      "six_frame_displacements_px": [
+        [
+          60,
+          5.7649,
+          -5.6985
+        ],
+        [
+          120,
+          -5.5685,
+          4.8772
+        ],
+        [
+          180,
+          5.0295,
+          -5.0845
+        ]
+      ],
+      "string_rows": 11520,
+      "unknown_frames": 0
+    },
+    "media_sha256": "9c58c38b952d7c2dd3c724b4275e8376860657f6d33fbe3b8dd2d2c01aab6655",
+    "negative_control": {
+      "mutation": "exchange the two crossing patches on the upright reversal",
+      "reason": "string F120",
+      "rejected": true
+    }
+  },
+  "limits": "Illustrated near arm and graphic over-under order only. No claim about hidden contact, far hand, lower body, real human pose, playing technique, audio or a real-time human viewing test.",
+  "observation": "The instrument leans left then right about the stationary foot. At the upright turn the left blue line emerges in front and the right line disappears behind the cream band. In the late score the band still covers the left line there. The rose elbow gem sits left of its guide in the warped sleeve at F60.",
+  "paired_sha256": "89343108de79d63c99818e0b64a6ab842d7e6abd4b4cac97c2c45302bd5a70e3",
+  "pose_cross_check": "Separate check against the score on the 240 decoded trace rows. Compute the elbow bearing as the direction from shoulder to wrist plus acos((181^2 + d^2 - 152^2)/(362*d)), with d the shoulder-to-wrist distance. Compare the shoulder, elbow, wrist, ring and two bow ends with their unrounded projected positions. Peak Euclidean error across 1,440 points was 0.78338 px, at the elbow on F140. This is a check of the drawing against its own blocking, not motion capture.",
+  "proof_sha256": "c444462f47918c076c77d17eff0d6b699e89faa8a5b079a45e4a378bcca4a76d",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-17",
+  "review_type": "Agent inspection of both decoded eight-view sheets, comparison crops and 18 additional decoded samples of the bowing arm and string order around F60, F120 and F180. Programmatic checks on all frames.",
+  "reviewed_sheets": true,
+  "transfer_check": "Separate libx264 fast CRF 24 transfers of the standard and wrong-string files both lose inlay confidence at F1, F5, F10, F111 and F239. Neither qualifies. The full diagnostic scan still sees the wrong string at F120 in the second file."
+}

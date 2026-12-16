@@ -2,7 +2,7 @@
 
 **A video skill earns its place by rendering a scene and catching a deliberately bad version.**
 
-Forty-one original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
+Forty-two original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
 
 | Study | What happens | What the test caught |
 |---|---|---|
@@ -47,6 +47,7 @@ Forty-one original, editable studies. No borrowed footage, font downloads, sampl
 | [Starwake](skills/starwake/SKILL.md) · [proof](evidence/starwake/proof.json) | Two comets leave fading hourglasses on a printed sky chart. 4 s · landscape · silent. | [The oldest echo shines brightest](evidence/starwake/comparison.jpg) for five frames. The head tracks, all 1,296 echo positions and the sum of each frame’s luma stay the same. |
 | [Footlights](skills/footlights/SKILL.md) · [proof](evidence/footlights/proof.json) | Two velvet curtains rise, pause and fall over a paper harbour. 4 s · landscape · silent. | [The pendants shift in opposite directions](evidence/footlights/comparison.jpg). The curtain hems stay aligned and the total cord length never changes, but each cord is wrong by 32 px. |
 | [Larkspur](skills/larkspur/SKILL.md) · [proof](evidence/larkspur/proof.json) | A broad gold nib loops a signature, lifts and crosses it twice. 5 s · landscape · silent. | [Ink appears ahead of the pen](evidence/larkspur/comparison.jpg) for five frames. The tip, pressure cue, visible ink area on every frame and final drawing are identical. |
+| [Cadenza](skills/cadenza/SKILL.md) · [proof](evidence/cadenza/proof.json) | A seated cellist changes strings as the bow reverses. 4 s · landscape · silent. | [One wrong crossing](evidence/cadenza/comparison.jpg) leaves the arm and bow on cue. Pulling the elbow out of place leaves both strings correct. |
 
 <table><tr>
 <td width="25%"><a href="evidence/seedling/sheet.jpg"><img src="evidence/seedling/sheet.jpg" alt="Droplet misses a sad planter, then a second drop makes the flower bloom"></a></td>
@@ -137,7 +138,9 @@ Forty-one original, editable studies. No borrowed footage, font downloads, sampl
 
 **Larkspur: [high bar](evidence/larkspur/sheet.jpg) · [low bar](evidence/larkspur/alternate.jpg) · [paired results](evidence/larkspur/paired.json) · [first visible ink](docs/complex-motion.md#larkspur-first-visible-ink).** Run `python -m lab run larkspur` and `python -m tools.larkspur_pair`. Follow the nib to the left at F247. The top of the bar is only now emerging from under the pen. At F254 part of the bar was already dark before this stroke began.
 
-These are contact sheets from **decoded delivery files**, not storyboard sketches. The forty-one studies cover 13,132 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
+**Cadenza: [standard score](evidence/cadenza/sheet.jpg) · [late change](evidence/cadenza/alternate.jpg) · [paired results](evidence/cadenza/paired.json) · [following the hand and bow](docs/complex-motion.md#cadenza-one-stroke-two-strings).** Run `python -m lab run cadenza` and `python -m tools.cadenza_pair`. Pause at F120. The white ribbon should run across the right blue string. To check the pose separately, watch the rose stone on the elbow at F60.
+
+These are contact sheets from **decoded delivery files**, not storyboard sketches. The forty-two studies cover 13,372 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
 
 ## Run a study
 
@@ -152,7 +155,7 @@ python -m lab run resonance
 python -m lab audit resonance --local
 ```
 
-The second requirements file pins OpenCV for Bloomwork, Stillwater, Sidekick, Highwire, Inkfold, Crosslight, Umbra, Wayfinder, Upstage, Hedgerow, Heartline, Skybraid, Seaglass, Overtone, Inkfall, Fanlight, Daybeam, Windrose, Nightleaf, Turnover, Tintango, Twinrise, Slipstream, Starwake, Footlights, Larkspur and the full test suite. It is not needed to audit existing receipts or run the other fifteen studies. Keep the optional human-footage environment separate.
+The second requirements file pins OpenCV for Bloomwork, Stillwater, Sidekick, Highwire, Inkfold, Crosslight, Umbra, Wayfinder, Upstage, Hedgerow, Heartline, Skybraid, Seaglass, Overtone, Inkfall, Fanlight, Daybeam, Windrose, Nightleaf, Turnover, Tintango, Twinrise, Slipstream, Starwake, Footlights, Larkspur, Cadenza and the full test suite. It is not needed to audit existing receipts or run the other fifteen studies. Keep the optional human-footage environment separate.
 
 Open **`build/resonance/resonance.mp4`**. The same folder contains `sheet.jpg` and `proof.json`. A rerun replaces that case's local outputs only after its checks pass. It does not update the repository's reviewed evidence.
 
@@ -168,7 +171,7 @@ Change `open_at` in [the camera brief](briefs/aperture.json) from 57 to 73. Now 
 
 ## What is verified?
 
-Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these forty-one studies. The two musical studies used separate visual and audio authoring passes. **Python, Pillow, NumPy, OpenCV and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The forty-one renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
+Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these forty-two studies. The two musical studies used separate visual and audio authoring passes. **Python, Pillow, NumPy, OpenCV and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The forty-two renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
 
 The runner checks rational presentation times, dimensions, stream origins, duration, colour tags and a full RGB decode. Each profile adds its own physical observation. For example, Resonance checks 2,880 flower states against 21 audio attacks, with zero measured sample lag on this build. No adjacent decoded RGB checksums matched. That is not proof of perfect motion or audience comprehension. Different encoders can produce different file hashes.
 

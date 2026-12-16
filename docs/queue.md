@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| A cellist reverses the bow as the instrument tilts | Track the shoulder, elbow, wrist, grip and both ends of the bow. Locate its visible hair against the marked string in instrument coordinates. Include a legitimate change of string. | Slide the hair off the intended string for one frame without changing either bow end or the hand. A hidden wrist, an ambiguous string or a gap behind the instrument cannot prove contact. |
+| Two tiny skaters cross a frozen pond without touching | Track two disk-shaped footprints in a marked overhead view. Under an explicit linear-between-frames blocking rule, find their closest relative approach inside each frame interval. Include an intentional stagger that clears. | A fast crossing can swap the disks between frames with no overlap at either sampled endpoint. Without known timing, footprint identity or an interpolation rule, the interval stays unverified. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.
