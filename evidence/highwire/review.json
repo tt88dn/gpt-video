@@ -1,0 +1,74 @@
+{
+  "alternate_render": {
+    "ball_offset_px": 212,
+    "jump_px": 96,
+    "measurements": {
+      "airborne_frames": 59,
+      "held_frames": 168,
+      "held_intervals_inclusive": [
+        [
+          0,
+          83
+        ],
+        [
+          216,
+          299
+        ]
+      ],
+      "inset_px": 12,
+      "jewel_observations": 900,
+      "left_contacts": 121,
+      "library": "opencv-python-headless 4.13.0.92",
+      "limits": {
+        "axis_px": 1.2,
+        "contact_error": 0,
+        "foot_px": 1.8,
+        "outside_inset_px": 0,
+        "seat_px": 2.0,
+        "transfer_px": 2.0,
+        "upright_px": 1.5
+      },
+      "maxima": {
+        "axis_px": 0.82613,
+        "contact_error": 0.0,
+        "foot_px": 0.95221,
+        "outside_inset_px": 0.0,
+        "seat_px": 0.88911,
+        "transfer_px": 0.64589,
+        "upright_px": 0.37814
+      },
+      "minimum_held_margin_px": 37.622,
+      "opencv": "4.13.0",
+      "right_contacts": 120,
+      "sole_observations": 600,
+      "worst_frames": {
+        "axis_px": 137,
+        "contact_error": 0,
+        "foot_px": 140,
+        "outside_inset_px": 0,
+        "seat_px": 292,
+        "transfer_px": 137,
+        "upright_px": 137
+      }
+    },
+    "media_sha256": "69012e6ae1c1b0002444870bbc8d1433c8b2b3f7c3aba2409a64bf97ffedeb3e",
+    "negative_control": {
+      "mutation": "roll the ball to the wrong end at F54-62",
+      "reason": "outside_inset_px F54: 138.375 > 0",
+      "rejected": true
+    },
+    "rejected_under_original": "foot_px F123: 3.019 > 1.8"
+  },
+  "authoring_model": "gpt-6.3-astra",
+  "calibration": "A shot-specific visual balance rule weights the nose, buckle and rosette 1:2:2. The nearest measured edge in a hold is 48.825 px away in the reference and 37.622 px in the edit; require at least 12 px. The held rule is separate from the arc and contact schedule.",
+  "case": "highwire",
+  "controls": "Mirroring the ball lane leaves decoded rows 316 through 1079 identical on all 300 frames, but nine frames of the hold fail. Raising the right boot at F180 leaves the upper 812 rows identical. Obscuring the nose and splitting the sole separately block verification at F237.",
+  "limits": "Fixed-view illustration with two distinct visible soles, a flat gold reference and three colour landmarks. Measures a designed compositional proxy, not the actual mass, friction, three-dimensional motion, joint forces or full anatomy of a body. No hidden contact inferred.",
+  "observation": "The ball rolls to the right as the cat springs across. At F150 both mint soles clear the stage; the right returns first at F180. The dashed guide in the F58 control falls under the raised shoe instead of the one touching the floor.",
+  "paired_sha256": "a5db14c9f8211cf43718fd964b35b2c1c21e8dd95f9bad907be8f9529c89c247",
+  "proof_sha256": "9223742034d0151076b82614e1167cff6189ed15b2a082a49799fc9a29810e79",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-16",
+  "review_type": "Agent inspection of both eight-frame decoded sheets, 30 ordered crops at ten-frame intervals, consecutive shoe crops F173-184 and the matched F58 and F180 comparisons. Full automatic measurement of every frame. Not a continuous playback or audience review.",
+  "reviewed_sheets": true
+}

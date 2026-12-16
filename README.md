@@ -2,7 +2,7 @@
 
 **A video skill earns its place by rendering a scene and catching a deliberately bad version.**
 
-Eighteen original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
+Nineteen original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
 
 | Study | What happens | What the test caught |
 |---|---|---|
@@ -24,6 +24,7 @@ Eighteen original, editable studies. No borrowed footage, font downloads, sample
 | [Bloomwork](skills/bloomwork/SKILL.md) · [proof](evidence/bloomwork/proof.json) | Two enamel flowers wind and reverse together. 6 s · landscape · silent. | A half-tooth slip passed every speed check but failed the mesh test in all 360 frames. |
 | [Stillwater](skills/stillwater/SKILL.md) · [proof](evidence/stillwater/proof.json) | A sunbird hovers between two flights over a mirror lake. 5 s · landscape · silent. | [A two-frame echo](evidence/stillwater/comparison.jpg) failed in motion. During the hover an old reflected wing failed for one frame even with the eyes in sync. |
 | [Sidekick](skills/sidekick/SKILL.md) · [proof](evidence/sidekick/proof.json) | Two illustrated records part, spin independently and rejoin. 5 s · landscape · silent. | A fixed phase rule would reject the entire return. The new gate caught [one late contact and six slipping rim frames](evidence/sidekick/comparison.jpg). |
+| [Highwire](skills/highwire/SKILL.md) · [proof](evidence/highwire/proof.json) | A circus cat jumps from one supporting paw to the other as a ball rolls across a rail. 5 s · landscape · silent. | [The wrong end of the rail](evidence/highwire/comparison.jpg) failed on nine frames despite identical shoes and an upright torso. |
 
 <table><tr>
 <td width="25%"><a href="evidence/seedling/sheet.jpg"><img src="evidence/seedling/sheet.jpg" alt="Droplet misses a sad planter, then a second drop makes the flower bloom"></a></td>
@@ -68,7 +69,9 @@ Eighteen original, editable studies. No borrowed footage, font downloads, sample
 
 **Sidekick: [decoded frames](evidence/sidekick/sheet.jpg) · [paired controls](evidence/sidekick/paired.json) · [when to test a phase lock](docs/complex-motion.md#sidekick-two-locks-and-a-solo).** Run `python -m lab run sidekick` and `python -m tools.sidekick_pair`. At F228 look for a gap between the two discs. At F245 check that the two green dots on the moon line up. The centre label alone cannot prove the outer band kept up.
 
-These are contact sheets from **decoded delivery files**, not storyboard sketches. The eighteen studies cover 6,292 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
+**Highwire: [decoded frames](evidence/highwire/sheet.jpg) · [paired controls](evidence/highwire/paired.json) · [one shoe at a time](docs/complex-motion.md#highwire-one-shoe-at-a-time).** Run `python -m lab run highwire` and `python -m tools.highwire_pair`. Follow the dashed line at F58. Only the left shoe is on the floor, so the right shoe cannot count toward the support area. This is a designed visual balance rule, not a physical measurement.
+
+These are contact sheets from **decoded delivery files**, not storyboard sketches. The nineteen studies cover 6,592 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
 
 ## Run a study
 
@@ -83,7 +86,7 @@ python -m lab run resonance
 python -m lab audit resonance --local
 ```
 
-The second requirements file pins OpenCV for Bloomwork, Stillwater, Sidekick and the full test suite. It is not needed to audit existing receipts or run the other fifteen studies. Keep the optional human-footage environment separate.
+The second requirements file pins OpenCV for Bloomwork, Stillwater, Sidekick, Highwire and the full test suite. It is not needed to audit existing receipts or run the other fifteen studies. Keep the optional human-footage environment separate.
 
 Open **`build/resonance/resonance.mp4`**. The same folder contains `sheet.jpg` and `proof.json`. A rerun replaces that case's local outputs only after its checks pass. It does not update the repository's reviewed evidence.
 
@@ -99,7 +102,7 @@ Change `open_at` in [the camera brief](briefs/aperture.json) from 57 to 73. Now 
 
 ## What is verified?
 
-Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these eighteen studies. The two musical studies used separate visual and audio authoring passes. **Python, Pillow, NumPy, OpenCV and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The eighteen renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
+Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these nineteen studies. The two musical studies used separate visual and audio authoring passes. **Python, Pillow, NumPy, OpenCV and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The nineteen renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
 
 The runner checks rational presentation times, dimensions, stream origins, duration, colour tags and a full RGB decode. Each profile adds its own physical observation. For example, Resonance checks 2,880 flower states against 21 audio attacks, with zero measured sample lag on this build. No adjacent decoded RGB checksums matched. That is not proof of perfect motion or audience comprehension. Different encoders can produce different file hashes.
 

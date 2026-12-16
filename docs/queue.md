@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| Transferring weight | Compare the visible support footprint and projected mass estimate through a near-static step. Explicitly separate a moving leap from a hold. | Feet stay planted while the torso settles outside the intended support region. |
+| Folded textile registration | Track independent seams and stitches on two flat cloth facets. Rectify each facet with an OpenCV homography and check held-out landmarks before measuring the printed shapes. | Opposite print slips can leave the global centroid unchanged. An intentional fold should pass; a hidden glyph should return unknown. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.

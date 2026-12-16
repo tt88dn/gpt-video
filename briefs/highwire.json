@@ -1,0 +1,10 @@
+{
+  "id": "highwire",
+  "width": 1920,
+  "height": 1080,
+  "frames": 300,
+  "fps": 60,
+  "audio": false,
+  "ball_offset_px": 240,
+  "jump_px": 112
+}
