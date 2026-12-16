@@ -1,0 +1,9 @@
+{
+  "id": "wayfinder",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "frames": 300,
+  "audio": false,
+  "power": 2.0
+}

@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| A moving magnifier over a drifting map | Track the lens rim independently of the map. Recover the map motion outside the glass, then measure several visible features inside against a declared enlargement about the moving optical centre. | An old view inside the moving lens can preserve scale and show the right landmarks at the wrong positions. A covered rim or too few features must block approval. |
+| A miniature theatre platform on crossed moving struts | Read the two sliding shoes, two fixed pivots, centre rivet and stage edges independently during a lift and reversal. Check each strut length and solve for the intersection of their observed axes. | The stage reaches the right height and both struts keep their lengths, but the rivet follows the wrong intersection for a few frames. A hidden slider makes the linkage unverified. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.

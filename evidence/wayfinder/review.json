@@ -1,0 +1,20 @@
+{
+  "alternate_media_sha256": "ec0fd45117137ee1684e0e46ddd948394a1e5f37efb25ad19842999c6caeea5a",
+  "alternate_negative_control": {
+    "mutation": "carry the eight-frame-old lens view at F148-152",
+    "reason": "position_px F148: 42.21696 > 0.95",
+    "rejected": true
+  },
+  "authoring_model": "gpt-6.3-astra",
+  "calibration": "A bounding-box fill threshold of 60% rejected the valid diamond at F28 during development. The revised 55% floor is paired with a separate ring coverage check, not a substitute for it.",
+  "case": "wayfinder",
+  "controls": "All three distances remain correct for the older 2\u00d7 insert but the view is misplaced at F148\u2013152. The three separate covers each make precisely one frame unobservable. A re-render of the 1.6\u00d7 chart matched both the original alternate media and sheet hashes, then failed the delayed-view challenge under its own brief.",
+  "limits": "A translating flat print and concentric circular magnifier with three visible colour-coded stops. Does not assess general camera motion, the grip, hidden print, every coastline, the interior symbols independently of their coloured grounds, or real-world optics.",
+  "observation": "As the compass slides in and out at left, the instrument passes the lighthouse, pines and small sailboat. At 1.6\u00d7 there is more water around the route. At F150 the faulty pink star sits down and to the right of the four ticks; the yellow beacon and pine grove shift with it.",
+  "paired_sha256": "c10fd80aa84f6d1f40d76c0a1a5861586120a162c357260baffb0f088f45c096",
+  "proof_sha256": "a52715a595ea7fb32e2385581f35dd68639c3e56691b5dadba79af8584e43bea",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-16",
+  "review_type": "Agent inspection of both decoded sheets, 30 ordered samples at ten-frame intervals, nine consecutive detail frames F146\u2013154 and the matched F150 crops. Automated checks cover all frames. Not real-time playback or an audience test.",
+  "reviewed_sheets": true
+}

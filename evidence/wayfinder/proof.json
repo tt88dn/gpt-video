@@ -1,0 +1,98 @@
+{
+  "audio": null,
+  "case": "wayfinder",
+  "inputs_sha256": {
+    "briefs/wayfinder.json": "406d5a69abb389f2f346131c5dc78e11c4661e5d1f75633f0217353d479e0983",
+    "lab/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/__main__.py": "f5466946225d82bd4511482f36c2cf5ff5e7477949fac3b08909d8295d3dbce4",
+    "lab/cases/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/cases/wayfinder.py": "95aee26c9a113c2784fcd5ca3d60527d8c0a6109be2197a565e6638d88172f21",
+    "lab/challenges.py": "985fe77ef3ca979aeb08181f5ad352df546f78c0befaf29b950ad13a9ad5b9ed",
+    "lab/core.py": "946692604735fc843d9a9d4ef86005c25e4cc61deaf7e3f5521c2580437672c6",
+    "lab/motion/requirements.txt": "ac5965b24e190ce78acb925a8a0aebbe0ea29fc038c5abe33bc49c4370ed08fe",
+    "lab/paint.py": "f2c45e1970571857e0aa7b0b77c6b492c9885ef2f18094b42b7c1a9a82faa11b",
+    "lab/quality.py": "cb90a19f1ccb067e00f3b43626dae296c54f15e43873354936f0969866468462",
+    "lab/scenes/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/scenes/wayfinder.py": "2bb156cbd966b351fc5528880130d0a507a24997a91d28a58d8b6821460a6ae5",
+    "requirements.txt": "a509c49afed3ace9d354d2661e03c151c762d6c300da77c3c3b354be6a364615",
+    "skills/wayfinder/SKILL.md": "9b3e0e42c0cd10872eff628cf91b374c804af3d465138c0178efeee919c139cc",
+    "tools/wayfinder_pair.py": "e0235aeef46ed51fadfcfd4b2a9578fd1ecbbe8d0b35c9551dbae53fcf3f4843"
+  },
+  "media_bytes": 4784824,
+  "media_sha256": "dc474312b46ddef96ddfba7b217ba2c0d3438baaffd59133923713c4db306179",
+  "negative_control": {
+    "mutation": "carry the eight-frame-old lens view at F148-152",
+    "reason": "position_px F148: 52.31969 > 0.95",
+    "rejected": true
+  },
+  "picture": {
+    "adjacent_crc_matches": 0,
+    "contact_sheet_frames": [
+      0,
+      38,
+      75,
+      112,
+      150,
+      188,
+      225,
+      299
+    ],
+    "frames_tested": 300,
+    "measurements": {
+      "bezel_fits": 300,
+      "library": "opencv-python-headless 4.13.0.92",
+      "limits": {
+        "map_px": 0.55,
+        "position_px": 0.95,
+        "power_error": 0.0075,
+        "rim_px": 0.25
+      },
+      "map_jewels": 1200,
+      "maxima": {
+        "map_px": 0.3341144,
+        "position_px": 0.6475898,
+        "power_error": 0.0041335,
+        "rim_px": 0.0979876
+      },
+      "opencv": "4.13.0",
+      "ports": 900,
+      "power": 2.0,
+      "power_range": [
+        1.9965498,
+        2.0041335
+      ],
+      "relative_travel_xy_px": [
+        116.10421,
+        74.0772
+      ],
+      "triangle_sides": 900,
+      "worst_frames": {
+        "map_px": 289,
+        "position_px": 87,
+        "power_error": 297,
+        "rim_px": 187
+      }
+    }
+  },
+  "schema": 1,
+  "sheet_sha256": "dfd858427ea49b31ecab8ae5a729e0e5a14164ba5c5fffc3513bd94579fc388a",
+  "streams": {
+    "audio": null,
+    "color": "BT.709 limited",
+    "exact_pts": 300,
+    "fps": 60,
+    "frames": 300,
+    "height": 1080,
+    "sar": "1:1",
+    "seconds": 5.0,
+    "start_pts": 0,
+    "video": "H.264 yuv420p",
+    "width": 1920
+  },
+  "toolchain": {
+    "ffmpeg": "7.1.6-0+deb13u1",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "python": "3.12.16"
+  }
+}
