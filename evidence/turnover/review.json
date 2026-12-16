@@ -1,0 +1,16 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "turnover",
+  "controls": "At F69 the early hundreds shows a 1 next to two 9s. The pin stays in the same place. At F225 the altered units seam sits lower and repeats on F226. The wrong print is recognisable; the black patch is not a reading.",
+  "cross_check": "Independent OpenCV VideoCapture pass: use only the left stamp centre column, R-G or G-R above 92, runs of 12 to 15 pixels away from the border. All 900 displacements in each of four files are within 1 px of the observed index, not always exact. Paired differences still measure 228 px at F69 and 22 px at F225.",
+  "limits": "The gate checks visible templates, dashes, lamps and crank centres. It does not certify hidden gears, true drum rotation, clipped unidentifiable fragments, anti-aliased edges, stadium decorations or continuous motion between frames.",
+  "observation": "The red dashes leave together and the green ones arrive under the gold pointers. The pin travels clockwise, fireworks appear over 100, the minus sign lights and the score rolls back to 099. In the staggered study the rightmost 9 starts leaving first.",
+  "paired_sha256": "167693ba634ae6ee90f0dc1ff2c40876e1143090450370eca38e9b9332b72e96",
+  "proof_sha256": "3e2377a6958032995433ec80dbd5d0705cd6434e523edfd9e1599adc613f902a",
+  "reasoning_effort": "persistent",
+  "regression": "A grey cover on an unlit minus sign escaped a red-only threshold. The revised verifier checks the sign cores and dark gaps in colour. The encoded grey patch is now unknown at F0; neither sign is inferred from the crank.",
+  "review_date": "2026-12-17",
+  "review_type": "Agent inspection of decoded sheets and comparison, the original every 15 frames plus F149, F151, F298 and F299, carry strips F53 to F85 for both files and the intentional cascade, and units crops F222 to F227 for both reverse cases. Silent. No human real-time playback or audience test. Separate decoded crops of the grey sign, hidden pin, hidden index and one-frame crank shift.",
+  "reviewed_sheets": true,
+  "transfer_check": "A second libx264 encode (fast, two threads, CRF 24, yuv420p) makes the index unreliable at F75 and F225 in the original and F64 and F225 in the early-hundreds file. Neither copy passes. The latter still has 30 observable wheel mismatches."
+}
