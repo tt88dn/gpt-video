@@ -682,3 +682,37 @@ Both secondary CRF 24 encodes lose reliable blue inlays at F1, F5, F10, F111 and
 **Method choice.** [MediaPipe Pose Landmarker](https://developers.google.com/edge/mediapipe/solutions/vision/pose_landmarker?tab=Python) estimates human landmarks ([source license](https://github.com/google-ai-edge/mediapipe/blob/master/LICENSE), Apache-2.0; model terms separate). It has no bow or string landmarks and was not run on the cutout. OpenCV can inspect both the garment details and the tiny intersections. The required [headless wheel 4.13.0.92](https://pypi.org/project/opencv-python-headless/4.13.0.92/) supplies [components and centroids](https://docs.opencv.org/4.13.0/d3/dc0/group__imgproc__shape.html) and [geometric resampling](https://docs.opencv.org/4.13.0/da/d54/group__imgproc__transform.html) in the normal render and verify path. [OpenCV 4.13.0](https://github.com/opencv/opencv/blob/4.13.0/LICENSE) is Apache-2.0; the packaging scripts are MIT, bundled libraries have separate terms. No weights, wheels or third-party art are distributed.
 
 These are local tests of a **visible bowing arm** and a two-string diagram. They do not check the far hand, seated lower body, hidden depth, bow pressure, real playing technique or sound. A gap behind the instrument is not observable. The palette and sampling tolerances are not portable to footage.
+
+## Frostline: between two frames
+
+[Skill](../skills/frostline/SKILL.md) · [Decoded comparison and calculated positions](../evidence/frostline/comparison.jpg) · [Profile](../lab/cases/frostline.py) · [Measurements](../evidence/frostline/paired.json)
+
+Two luminous tracks cross on the ice. That alone is not a collision: the skaters could have reached the same place at different times. Conversely, even 240 perfectly separated pictures can hide a conflict in the blocking.
+
+**Require a source rule.** The [brief](../briefs/frostline.json) defines a single overhead shot with no cuts, two 35 px radius disks and linear travel of their centres on the same clock between each pair of displayed samples. The integer samples are the keys. The curves used to arrange the keys and the decorative sparks behind the skaters do not set the motion between them. Do not apply this rule to arbitrary recordings, splines, jumps in depth, uncertain identities or a cut. Without a reliable declaration the interval is unverified. The MP4 itself cannot establish the rule.
+
+**Recover the keys.** Check FFprobe timestamps against each exact fraction `f/60`. OpenCV searches a quarter-size copy for four amethyst diamonds and one candidate in each ring colour. At full resolution, require the four inlays on their fixed centres (under 0.55 px offset). Pair a gold hat with the coral ring and a violet hat with the mint ring. The hat centroid must be within 0.38 px of one integer position. Require the corresponding ring centroid within 0.78 px of that position, its entire 30.8–32.2 px core band present, and its 95th percentile radius in each octant within 33.3–36.5 px. See the profile for component and colour limits. This checks the visible artwork against the **declared** blocking radius, not the exact outline of every mitten. Losing one key invalidates both adjacent intervals. Coral goes from left to right between F119 and F120. The vertical stagger is scored at F119, not imposed on the F120 passing height.
+
+**Check the whole interval.** Subtract mint from coral at the two ends to get relative vectors `r0` and `r1`. Set `v = r1 - r0`. The squared distance is a quadratic. Its minimum on the interval is at `t = clamp(-dot(r0,v) / dot(v,v), 0, 1)`; if v is zero, either endpoint suffices. Use the length of `r0 + t*v` before rounding. Below 69 px fails, above 71 px clears, and the entire band from 69 to 71 px is unverified. The 1 px guard is a conservative allowance for this whole-pixel artwork, not a physical accuracy claim. The [companion](../tools/frostline_pair.py) separately finds the roots at the nominal 70 px distance. It also checks which decoded pictures changed. Only F120 changes in each controlled edit.
+
+| H.264 version | Nearest displayed centres | Halfway from F119 to F120 | Closest under the rule | Decision |
+|---|---:|---:|---:|---|
+| Original | 100.24 px | 88 px | 88 px | Clear by 18 px |
+| Wider stagger, scored separately | 121.85 px | 112 px | 112 px | Clear by 42 px |
+| Mirror the central crop at F120 | 100.24 px | 0 px | 0 px at F119.5 | Reject despite all 240 original sample distances |
+| Move each skater 13 px inward at F120 | 78.41 px | 75 px | 72.39 px | Clear |
+| Move each 15 px inward | 75.29 px | 73 px | 69.68 px | Unverified |
+| Move each 16 px inward | 73.76 px | 72 px | 68.31 px at F119.725 | Reject; checking halfway would miss it |
+
+Run `python -m lab run frostline`, then `python -m tools.frostline_pair`. A missing inlay, covered hat, broken ring, covered skater, wrong hat and duplicate skater each make F119–120 and F120–121 unknown. The CRF 24 copies of both the original and the mirror lose 167 readings each and are not approved. Re-render from the source; do not fill from the other track.
+
+To challenge the clock while retaining the encoded pictures, run the following from the repository after rendering. The master has a 60,000 Hz track clock. The copy keeps the 60 fps average, duration and frame count but the second command must stop at F120:
+
+```sh
+ffmpeg -i build/frostline/frostline.mp4 -c:v copy \
+  -bsf:v "setts=pts='if(eq(PTS,120000),PTS+10,PTS)'" \
+  -video_track_timescale 60000 -movie_timescale 60000 build/frostline/shifted.mp4
+python -m lab verify frostline --file build/frostline/shifted.mp4
+```
+
+**Method choice.** [SciPy label](https://docs.scipy.org/doc/scipy-1.17.0/reference/generated/scipy.ndimage.label.html) ([BSD-3-Clause](https://github.com/scipy/scipy/blob/v1.17.0/LICENSE.txt)) could group the masks. The existing [pinned headless wheel](https://pypi.org/project/opencv-python-headless/4.13.0.92/) provides both [colour selection](https://docs.opencv.org/4.13.0/d2/de8/group__core__array.html) and [component areas and centroids](https://docs.opencv.org/4.13.0/d3/dc0/group__imgproc__shape.html) through the real run and verify path. Tested with OpenCV 4.13.0 ([Apache-2.0](https://github.com/opencv/opencv/blob/4.13.0/LICENSE)); the packaging scripts use MIT and bundled components have separate terms. The interval calculation is local to this study. Compare the shared-time principle in [PostGIS closest approach](https://postgis.net/docs/ST_ClosestPointOfApproach.html); no database, extra library, weights or borrowed visual assets are used.

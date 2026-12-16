@@ -1,0 +1,14 @@
+{
+  "id": "frostline",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "frames": 240,
+  "audio": false,
+  "plane": "one fixed overhead rink",
+  "identity": ["coral-gold", "mint-iris"],
+  "radius_px": 35,
+  "interpolation": "linear in each displayed interval",
+  "cuts": [],
+  "stagger_px": 88
+}

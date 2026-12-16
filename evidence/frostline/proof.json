@@ -1,0 +1,92 @@
+{
+  "audio": null,
+  "case": "frostline",
+  "inputs_sha256": {
+    "briefs/frostline.json": "7cfb8789ce7734d79505fec91c2f1ac71f1ee6d06147e446bf31283201ffd33d",
+    "lab/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/__main__.py": "f5466946225d82bd4511482f36c2cf5ff5e7477949fac3b08909d8295d3dbce4",
+    "lab/cases/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/cases/frostline.py": "169a500125f1aced9b45fd5cba8933c890ce97a8a00cea5c2c81c835be267392",
+    "lab/challenges.py": "985fe77ef3ca979aeb08181f5ad352df546f78c0befaf29b950ad13a9ad5b9ed",
+    "lab/core.py": "946692604735fc843d9a9d4ef86005c25e4cc61deaf7e3f5521c2580437672c6",
+    "lab/motion/requirements.txt": "ac5965b24e190ce78acb925a8a0aebbe0ea29fc038c5abe33bc49c4370ed08fe",
+    "lab/paint.py": "f2c45e1970571857e0aa7b0b77c6b492c9885ef2f18094b42b7c1a9a82faa11b",
+    "lab/quality.py": "cb90a19f1ccb067e00f3b43626dae296c54f15e43873354936f0969866468462",
+    "lab/scenes/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/scenes/frostline.py": "25b07a8d8b0e69c5aa223a30744878cabf4d263092049e9582ec89361d3e0413",
+    "requirements.txt": "a509c49afed3ace9d354d2661e03c151c762d6c300da77c3c3b354be6a364615",
+    "skills/frostline/SKILL.md": "7502d61c81ffaf1c9a302370e05cbccb966239a285b6f1b1741f79f4ff569deb",
+    "tools/frostline_pair.py": "847da928097a82ff0440471cbb8727d65a3543a612ccdb299fda658c4e191131"
+  },
+  "media_bytes": 1249183,
+  "media_sha256": "5fd5689b25dc09bb96631423b80dea296655932f2a03c9dcf0d1b9ad35273861",
+  "negative_control": {
+    "mutation": "flip the crossing vertically at F120, preserving every sampled distance",
+    "reason": "swept overlap F119 to F120",
+    "rejected": true
+  },
+  "picture": {
+    "adjacent_crc_matches": 0,
+    "contact_sheet_frames": [
+      0,
+      58,
+      100,
+      119,
+      120,
+      142,
+      189,
+      239
+    ],
+    "frames_tested": 240,
+    "measurements": {
+      "diamonds": 960,
+      "every_sample_clear": true,
+      "fraction": 0.5,
+      "gap_px": 18.0,
+      "hats": 480,
+      "interpolation": "linear in each displayed interval",
+      "interval": [
+        119,
+        120
+      ],
+      "library": "opencv-python-headless 4.13.0.92",
+      "measured_intervals": 239,
+      "minimum_px": 88.0,
+      "nearest_sample_frame": 119,
+      "nearest_sample_px": 100.239713,
+      "observed_frames": 240,
+      "opencv": "4.13.0",
+      "overlapping_intervals": [],
+      "radius_px": 35,
+      "rings": 480,
+      "score_errors": [],
+      "seconds": 1.991666667,
+      "uncertainty_band_px": [
+        69,
+        71
+      ],
+      "unknown_intervals": []
+    }
+  },
+  "schema": 1,
+  "sheet_sha256": "33cfdd6d53b85e45d9460c396dc604f4fe82402806e42dd1523ac941339933b4",
+  "streams": {
+    "audio": null,
+    "color": "BT.709 limited",
+    "exact_pts": 240,
+    "fps": 60,
+    "frames": 240,
+    "height": 1080,
+    "sar": "1:1",
+    "seconds": 4.0,
+    "start_pts": 0,
+    "video": "H.264 yuv420p",
+    "width": 1920
+  },
+  "toolchain": {
+    "ffmpeg": "7.1.6-0+deb13u1",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "python": "3.12.16"
+  }
+}

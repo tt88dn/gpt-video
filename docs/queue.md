@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| Two tiny skaters cross a frozen pond without touching | Track two disk-shaped footprints in a marked overhead view. Under an explicit linear-between-frames blocking rule, find their closest relative approach inside each frame interval. Include an intentional stagger that clears. | A fast crossing can swap the disks between frames with no overlap at either sampled endpoint. Without known timing, footprint identity or an interpolation rule, the interval stays unverified. |
+| A shadow puppet waves through a moving fan of light | Read the lamp, the wrist, two fingertips and their projected shadow tips on a ruled screen. Change the lamp distance in the alternate. | Interchange two fingertip projections for one beat. The wrist and total shadow area remain right. If a tip is hidden, the screen is not registered or the light is not a single source, leave that part unverified. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.

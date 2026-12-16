@@ -1,0 +1,18 @@
+{
+  "case": "frostline",
+  "review_date": "2026-12-17",
+  "authoring_model": "gpt-6.3-astra",
+  "reasoning_effort": "persistent",
+  "reviewed_sheets": true,
+  "proof_sha256": "9ad0c971f4328131193ec8a1492c03e4553ecfd6ed8a0f07dfb5ed1cd5d8b811",
+  "paired_sha256": "c26f3b71ee6997f4d2fea19b5a871f5a96662609ebbdaf52353d91b5e31fb05a",
+  "review_type": "Agent inspection of both eight-view decoded sheets and the F119/F120 crops from the original, mirror and graze files. All 240 decoded pictures and 239 adjacent intervals checked programmatically. No claim of a real-time human playback.",
+  "observation": "The warm and cool trails cross the etched flower. The gold hat stays above the violet hat during the original pass. It falls below in the mirrored sample. In the near graze, both hats retain their order; the two rings still look separate on each decoded frame. The third column is an illustration of the calculation, not a decoded sample.",
+  "method": "Fixed 35 px blocking disks on a calibrated overhead plane. Each adjacent pair defines straight, simultaneous centre paths by source contract only. A 1 px guard band around the 70 px sum of radii is unverified. The false positive and negative boundaries are not population estimates.",
+  "checks": "Each of ten lossless edits changed only F120. The exact RGB reflection preserved all 240 sampled separations, but its modelled distance became zero at F119.5. In the 16 px inward edit the nearest displayed distance was 73.756356 px, the midpoint distance was 72 px and the minimum was 68.305197 px at F119.725. Both fail. The 13 px inward version clears; the 15 px version is unverified. Six missing or contradictory observations each blocked two intervals. Nominal overlap windows were separately checked using the quadratic roots. The wider blocking also passed its own challenge.",
+  "timing_control": "Stream copy with just the PTS at F120 shifted by 10 ticks of 1/60000 s. Still 240 frames, 60/1 nominal and average rates and 4 s. The verify command stopped at cadence error at F120. The complete 240 decoded YUV420p frames in order, without timestamps, had the same SHA-256 in both files: 762db12a01d1a7b5ef82fa6d26d9b85606ebe5f1b7fc20c5928f7462631fd839.",
+  "transfer": "The two CRF 24 transfers both lost 167 frame readings and retained only 14 complete intervals. Neither was approved.",
+  "limits": "Not evidence of unobserved human motion, collisions in depth, sub-frame easing, hidden limbs, weight transfer or a trail's physical width. No continuation is inferred across a cut or a missing observation.",
+  "independent_check": "The 480 detected integer centres matched the 240 keyed pairs. On native limited-range Y at the recovered centres, sample the hat within radius 6 and ring from radius 31 to 32 inclusive. Over the 240 pictures the per-frame median ranges were 177-181 and 101-102 for coral, 95-98 and 194-195 for mint. This checks the opposite hat-to-ring contrast, not a second track estimate. Also tested 2,401 relative segments against a triangle-area distance calculation.",
+  "rebuild": "A clean index export reproduced the standard MP4, decoded sheet and proof byte for byte."
+}

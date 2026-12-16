@@ -1,0 +1,3893 @@
+{
+  "alternate": {
+    "crossing": [
+      [
+        [
+          936,
+          474
+        ],
+        [
+          984,
+          586
+        ]
+      ],
+      [
+        [
+          984,
+          494
+        ],
+        [
+          936,
+          606
+        ]
+      ]
+    ],
+    "exact_pts": 240,
+    "measurements": {
+      "every_sample_clear": true,
+      "fraction": 0.5,
+      "gap_px": 42.0,
+      "interval": [
+        119,
+        120
+      ],
+      "measured_intervals": 239,
+      "minimum_px": 112.0,
+      "nearest_sample_frame": 119,
+      "nearest_sample_px": 121.85237,
+      "observed_frames": 240,
+      "overlapping_intervals": [],
+      "score_errors": [],
+      "seconds": 1.991666667,
+      "unknown_intervals": []
+    },
+    "media_sha256": "15a4b3307e62904ed02df531c7551ba402e606572fc950be369230f3cc69abcb",
+    "midpoint_px": 112.0,
+    "missing": {},
+    "negative_control": {
+      "mutation": "flip the crossing vertically at F120, preserving every sampled distance",
+      "reason": "swept overlap F119 to F120",
+      "rejected": true
+    },
+    "nominal_overlap_windows": [],
+    "status": "clear",
+    "unique_rgb_frames": 240,
+    "verified": {
+      "diamonds": 960,
+      "every_sample_clear": true,
+      "fraction": 0.5,
+      "gap_px": 42.0,
+      "hats": 480,
+      "interpolation": "linear in each displayed interval",
+      "interval": [
+        119,
+        120
+      ],
+      "library": "opencv-python-headless 4.13.0.92",
+      "measured_intervals": 239,
+      "minimum_px": 112.0,
+      "nearest_sample_frame": 119,
+      "nearest_sample_px": 121.85237,
+      "observed_frames": 240,
+      "opencv": "4.13.0",
+      "overlapping_intervals": [],
+      "radius_px": 35,
+      "rings": 480,
+      "score_errors": [],
+      "seconds": 1.991666667,
+      "uncertainty_band_px": [
+        69,
+        71
+      ],
+      "unknown_intervals": []
+    },
+    "wrong_brief_frames": [
+      119
+    ]
+  },
+  "alternate_sheet_sha256": "d7752bec6aaf5263296b85cd65e37d70a21552725f8b01015792f7ee9b756ac4",
+  "border": {
+    "changed_frames": [
+      120
+    ],
+    "crossing": [
+      [
+        [
+          936,
+          486
+        ],
+        [
+          984,
+          574
+        ]
+      ],
+      [
+        [
+          984,
+          521
+        ],
+        [
+          936,
+          579
+        ]
+      ]
+    ],
+    "exact_pts": 240,
+    "measurements": {
+      "every_sample_clear": true,
+      "fraction": 0.716488731,
+      "gap_px": -0.322962,
+      "interval": [
+        119,
+        120
+      ],
+      "measured_intervals": 239,
+      "minimum_px": 69.677038,
+      "nearest_sample_frame": 120,
+      "nearest_sample_px": 75.286121,
+      "observed_frames": 240,
+      "overlapping_intervals": [],
+      "score_errors": [],
+      "seconds": 1.995274812,
+      "unknown_intervals": [
+        119
+      ]
+    },
+    "media_sha256": "812fc7ff2b85073db40da3bcf1b529811cf54767f5b1ba2b75a8f21f1a273fe8",
+    "midpoint_px": 73.0,
+    "missing": {},
+    "nominal_overlap_windows": [
+      [
+        119,
+        0.64971071,
+        0.783266752
+      ]
+    ],
+    "reason": "unknown: interval F119 to F120",
+    "status": "unknown",
+    "unique_rgb_frames": 240
+  },
+  "close": {
+    "changed_frames": [
+      120
+    ],
+    "crossing": [
+      [
+        [
+          936,
+          486
+        ],
+        [
+          984,
+          574
+        ]
+      ],
+      [
+        [
+          984,
+          519
+        ],
+        [
+          936,
+          581
+        ]
+      ]
+    ],
+    "exact_pts": 240,
+    "measurements": {
+      "every_sample_clear": true,
+      "fraction": 0.697128993,
+      "gap_px": 2.391978,
+      "interval": [
+        119,
+        120
+      ],
+      "measured_intervals": 239,
+      "minimum_px": 72.391978,
+      "nearest_sample_frame": 120,
+      "nearest_sample_px": 78.409183,
+      "observed_frames": 240,
+      "overlapping_intervals": [],
+      "score_errors": [],
+      "seconds": 1.99495215,
+      "unknown_intervals": []
+    },
+    "media_sha256": "7e1269bb7a3460f0eafcc603eec51bf7319ef571a3246b0301b9525a7f40797c",
+    "midpoint_px": 75.0,
+    "missing": {},
+    "nominal_overlap_windows": [],
+    "status": "clear",
+    "unique_rgb_frames": 240,
+    "verified": {
+      "diamonds": 960,
+      "every_sample_clear": true,
+      "fraction": 0.697128993,
+      "gap_px": 2.391978,
+      "hats": 480,
+      "interpolation": "linear in each displayed interval",
+      "interval": [
+        119,
+        120
+      ],
+      "library": "opencv-python-headless 4.13.0.92",
+      "measured_intervals": 239,
+      "minimum_px": 72.391978,
+      "nearest_sample_frame": 120,
+      "nearest_sample_px": 78.409183,
+      "observed_frames": 240,
+      "opencv": "4.13.0",
+      "overlapping_intervals": [],
+      "radius_px": 35,
+      "rings": 480,
+      "score_errors": [],
+      "seconds": 1.99495215,
+      "uncertainty_band_px": [
+        69,
+        71
+      ],
+      "unknown_intervals": []
+    }
+  },
+  "comparison_sha256": "6f4d707fef87e8e41f8fc46a0f47e927c73d2da9b187e7d14a96750dfb3ac8f6",
+  "covered": {
+    "changed_frames": [
+      120
+    ],
+    "exact_pts": 240,
+    "measurements": {
+      "every_sample_clear": false,
+      "fraction": 1.0,
+      "gap_px": 30.239713,
+      "interval": [
+        118,
+        119
+      ],
+      "measured_intervals": 237,
+      "minimum_px": 100.239713,
+      "nearest_sample_frame": 119,
+      "nearest_sample_px": 100.239713,
+      "observed_frames": 239,
+      "overlapping_intervals": [],
+      "score_errors": [],
+      "seconds": 1.983333333,
+      "unknown_intervals": [
+        119,
+        120
+      ]
+    },
+    "media_sha256": "752f857d5293cc2371a9bbb1c0a30787dcd30b0be4f41103127fca567f9cfafd",
+    "missing": {
+      "120": "unknown: mint ring F120"
+    },
+    "nominal_overlap_windows": [],
+    "reason": "unknown: interval F119 to F120",
+    "status": "unknown",
+    "unique_rgb_frames": 240
+  },
+  "diamond": {
+    "changed_frames": [
+      120
+    ],
+    "exact_pts": 240,
+    "measurements": {
+      "every_sample_clear": false,
+      "fraction": 1.0,
+      "gap_px": 30.239713,
+      "interval": [
+        118,
+        119
+      ],
+      "measured_intervals": 237,
+      "minimum_px": 100.239713,
+      "nearest_sample_frame": 119,
+      "nearest_sample_px": 100.239713,
+      "observed_frames": 239,
+      "overlapping_intervals": [],
+      "score_errors": [],
+      "seconds": 1.983333333,
+      "unknown_intervals": [
+        119,
+        120
+      ]
+    },
+    "media_sha256": "393db74fbefc46f7949895a4ba50ae0b8c608ac64e89a338428934c7b5250de2",
+    "missing": {
+      "120": "unknown: rink F120"
+    },
+    "nominal_overlap_windows": [],
+    "reason": "unknown: interval F119 to F120",
+    "status": "unknown",
+    "unique_rgb_frames": 240
+  },
+  "duplicate": {
+    "changed_frames": [
+      120
+    ],
+    "exact_pts": 240,
+    "measurements": {
+      "every_sample_clear": false,
+      "fraction": 1.0,
+      "gap_px": 30.239713,
+      "interval": [
+        118,
+        119
+      ],
+      "measured_intervals": 237,
+      "minimum_px": 100.239713,
+      "nearest_sample_frame": 119,
+      "nearest_sample_px": 100.239713,
+      "observed_frames": 239,
+      "overlapping_intervals": [],
+      "score_errors": [],
+      "seconds": 1.983333333,
+      "unknown_intervals": [
+        119,
+        120
+      ]
+    },
+    "media_sha256": "a67f48c3b3223f76f8edd028d3ba39340ca2d862f2ef9004e18b764a4dfc8c4d",
+    "missing": {
+      "120": "unknown: coral ring F120"
+    },
+    "nominal_overlap_windows": [],
+    "reason": "unknown: interval F119 to F120",
+    "status": "unknown",
+    "unique_rgb_frames": 240
+  },
+  "frame_origin": 0,
+  "graze": {
+    "changed_frames": [
+      120
+    ],
+    "crossing": [
+      [
+        [
+          936,
+          486
+        ],
+        [
+          984,
+          574
+        ]
+      ],
+      [
+        [
+          984,
+          522
+        ],
+        [
+          936,
+          578
+        ]
+      ]
+    ],
+    "exact_pts": 240,
+    "measurements": {
+      "every_sample_clear": true,
+      "fraction": 0.725,
+      "gap_px": -1.694803,
+      "interval": [
+        119,
+        120
+      ],
+      "measured_intervals": 239,
+      "minimum_px": 68.305197,
+      "nearest_sample_frame": 120,
+      "nearest_sample_px": 73.756356,
+      "observed_frames": 240,
+      "overlapping_intervals": [
+        119
+      ],
+      "score_errors": [],
+      "seconds": 1.995416667,
+      "unknown_intervals": []
+    },
+    "media_sha256": "a012f0ec7b70a0e40408465a0890b5a50dd55433eb408859024c8fb8f009b69e",
+    "midpoint_px": 72.0,
+    "missing": {},
+    "nominal_overlap_windows": [
+      [
+        119,
+        0.57370352,
+        0.87629648
+      ]
+    ],
+    "reason": "swept overlap F119 to F120",
+    "status": "reject",
+    "unique_rgb_frames": 240
+  },
+  "hat": {
+    "changed_frames": [
+      120
+    ],
+    "exact_pts": 240,
+    "measurements": {
+      "every_sample_clear": false,
+      "fraction": 1.0,
+      "gap_px": 30.239713,
+      "interval": [
+        118,
+        119
+      ],
+      "measured_intervals": 237,
+      "minimum_px": 100.239713,
+      "nearest_sample_frame": 119,
+      "nearest_sample_px": 100.239713,
+      "observed_frames": 239,
+      "overlapping_intervals": [],
+      "score_errors": [],
+      "seconds": 1.983333333,
+      "unknown_intervals": [
+        119,
+        120
+      ]
+    },
+    "media_sha256": "940934f490205b8f7d37de0a4f6baa8f6b7a21b17b8e6262890a2ad91e114dd6",
+    "missing": {
+      "120": "unknown: mint hat F120"
+    },
+    "nominal_overlap_windows": [],
+    "reason": "unknown: interval F119 to F120",
+    "status": "unknown",
+    "unique_rgb_frames": 240
+  },
+  "mirror": {
+    "changed_frames": [
+      120
+    ],
+    "crossing": [
+      [
+        [
+          936,
+          486
+        ],
+        [
+          984,
+          574
+        ]
+      ],
+      [
+        [
+          984,
+          594
+        ],
+        [
+          936,
+          506
+        ]
+      ]
+    ],
+    "exact_pts": 240,
+    "exact_rgb_mirror": true,
+    "measurements": {
+      "every_sample_clear": true,
+      "fraction": 0.5,
+      "gap_px": -70.0,
+      "interval": [
+        119,
+        120
+      ],
+      "measured_intervals": 239,
+      "minimum_px": 0.0,
+      "nearest_sample_frame": 119,
+      "nearest_sample_px": 100.239713,
+      "observed_frames": 240,
+      "overlapping_intervals": [
+        119
+      ],
+      "score_errors": [],
+      "seconds": 1.991666667,
+      "unknown_intervals": []
+    },
+    "media_sha256": "47d852a6c6620111625836b143585d7da3d25d2f083e1be8bcfa34d252ed5dd0",
+    "midpoint_px": 0.0,
+    "missing": {},
+    "nominal_overlap_windows": [
+      [
+        119,
+        0.150836988,
+        0.849163012
+      ]
+    ],
+    "reason": "swept overlap F119 to F120",
+    "sample_distances_unchanged": 240,
+    "status": "reject",
+    "transfer": {
+      "exact_pts": 240,
+      "measurements": {
+        "every_sample_clear": false,
+        "fraction": 0.0,
+        "gap_px": 604.056377,
+        "interval": [
+          0,
+          1
+        ],
+        "measured_intervals": 14,
+        "minimum_px": 674.056377,
+        "nearest_sample_frame": 120,
+        "nearest_sample_px": 100.239713,
+        "observed_frames": 73,
+        "overlapping_intervals": [],
+        "score_errors": [],
+        "seconds": 0.0,
+        "unknown_intervals": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          171,
+          172,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186,
+          187,
+          188,
+          189,
+          190,
+          191,
+          192,
+          193,
+          194,
+          195,
+          196,
+          197,
+          198,
+          199,
+          200,
+          201,
+          202,
+          203,
+          204,
+          205,
+          206,
+          207,
+          208,
+          209,
+          210,
+          211,
+          212,
+          213,
+          214,
+          215,
+          216,
+          217,
+          218,
+          219,
+          220,
+          221,
+          226,
+          227,
+          228,
+          229,
+          230,
+          231,
+          232,
+          234,
+          235,
+          236,
+          237,
+          238
+        ]
+      },
+      "media_sha256": "0a3ee556b6acd6cd0eb0a3551555f464209ff9c9517190ad28d843ef1cd41184",
+      "missing": {
+        "2": "unknown: coral ring F2",
+        "3": "unknown: coral ring F3",
+        "5": "unknown: coral ring F5",
+        "6": "unknown: coral ring F6",
+        "7": "unknown: coral ring F7",
+        "8": "unknown: coral ring F8",
+        "10": "unknown: coral ring F10",
+        "11": "unknown: coral ring F11",
+        "12": "unknown: coral ring F12",
+        "13": "unknown: coral ring F13",
+        "14": "unknown: coral ring F14",
+        "15": "unknown: coral ring F15",
+        "16": "unknown: coral ring F16",
+        "17": "unknown: coral ring F17",
+        "18": "unknown: coral ring F18",
+        "19": "unknown: coral ring F19",
+        "21": "unknown: coral ring F21",
+        "23": "unknown: coral ring F23",
+        "24": "unknown: coral ring F24",
+        "25": "unknown: coral ring F25",
+        "26": "unknown: coral ring F26",
+        "27": "unknown: coral ring F27",
+        "28": "unknown: coral ring F28",
+        "29": "unknown: coral ring F29",
+        "30": "unknown: coral ring F30",
+        "31": "unknown: coral ring F31",
+        "33": "unknown: coral ring F33",
+        "37": "unknown: coral ring F37",
+        "38": "unknown: coral ring F38",
+        "40": "unknown: coral ring F40",
+        "41": "unknown: coral ring F41",
+        "43": "unknown: coral ring F43",
+        "44": "unknown: coral ring F44",
+        "45": "unknown: coral ring F45",
+        "47": "unknown: coral ring F47",
+        "49": "unknown: coral ring F49",
+        "51": "unknown: coral ring F51",
+        "52": "unknown: coral ring F52",
+        "53": "unknown: coral ring F53",
+        "55": "unknown: coral ring F55",
+        "56": "unknown: coral ring F56",
+        "57": "unknown: coral ring F57",
+        "61": "unknown: coral ring F61",
+        "63": "unknown: coral ring F63",
+        "64": "unknown: coral ring F64",
+        "65": "unknown: coral ring F65",
+        "67": "unknown: coral ring F67",
+        "68": "unknown: coral ring F68",
+        "69": "unknown: coral ring F69",
+        "71": "unknown: coral ring F71",
+        "73": "unknown: coral ring F73",
+        "75": "unknown: coral ring F75",
+        "76": "unknown: coral ring F76",
+        "77": "unknown: coral ring F77",
+        "79": "unknown: coral ring F79",
+        "80": "unknown: coral ring F80",
+        "81": "unknown: coral ring F81",
+        "83": "unknown: coral ring F83",
+        "85": "unknown: coral ring F85",
+        "87": "unknown: coral ring F87",
+        "88": "unknown: coral ring F88",
+        "89": "unknown: coral ring F89",
+        "91": "unknown: coral ring F91",
+        "92": "unknown: coral ring F92",
+        "93": "unknown: coral ring F93",
+        "95": "unknown: coral ring F95",
+        "96": "unknown: coral ring F96",
+        "97": "unknown: coral ring F97",
+        "98": "unknown: coral ring F98",
+        "99": "unknown: coral ring F99",
+        "100": "unknown: coral ring F100",
+        "101": "unknown: coral ring F101",
+        "102": "unknown: coral ring F102",
+        "103": "unknown: coral ring F103",
+        "104": "unknown: coral ring F104",
+        "105": "unknown: coral ring F105",
+        "106": "unknown: coral ring F106",
+        "107": "unknown: coral ring F107",
+        "108": "unknown: coral hat F108",
+        "109": "unknown: coral ring F109",
+        "110": "unknown: coral ring F110",
+        "112": "unknown: coral ring F112",
+        "114": "unknown: coral ring F114",
+        "116": "unknown: coral ring F116",
+        "118": "unknown: coral ring F118",
+        "119": "unknown: mint ring F119",
+        "121": "unknown: coral ring F121",
+        "122": "unknown: coral ring F122",
+        "123": "unknown: coral ring F123",
+        "124": "unknown: coral ring F124",
+        "126": "unknown: coral ring F126",
+        "127": "unknown: coral ring F127",
+        "128": "unknown: coral ring F128",
+        "129": "unknown: coral ring F129",
+        "130": "unknown: coral ring F130",
+        "131": "unknown: coral ring F131",
+        "132": "unknown: coral ring F132",
+        "133": "unknown: coral ring F133",
+        "134": "unknown: coral ring F134",
+        "135": "unknown: coral ring F135",
+        "136": "unknown: coral ring F136",
+        "137": "unknown: coral ring F137",
+        "138": "unknown: coral ring F138",
+        "139": "unknown: coral ring F139",
+        "140": "unknown: coral ring F140",
+        "141": "unknown: coral ring F141",
+        "142": "unknown: coral ring F142",
+        "143": "unknown: coral hat F143",
+        "144": "unknown: coral ring F144",
+        "145": "unknown: coral ring F145",
+        "147": "unknown: coral ring F147",
+        "149": "unknown: coral ring F149",
+        "150": "unknown: coral ring F150",
+        "151": "unknown: coral ring F151",
+        "153": "unknown: coral ring F153",
+        "155": "unknown: coral ring F155",
+        "156": "unknown: coral ring F156",
+        "157": "unknown: coral ring F157",
+        "158": "unknown: coral ring F158",
+        "159": "unknown: coral ring F159",
+        "160": "unknown: coral ring F160",
+        "163": "unknown: coral ring F163",
+        "164": "unknown: coral ring F164",
+        "165": "unknown: coral ring F165",
+        "167": "unknown: coral hat F167",
+        "168": "unknown: coral ring F168",
+        "172": "unknown: coral ring F172",
+        "175": "unknown: coral ring F175",
+        "177": "unknown: coral ring F177",
+        "179": "unknown: coral ring F179",
+        "181": "unknown: coral ring F181",
+        "183": "unknown: coral ring F183",
+        "184": "unknown: coral ring F184",
+        "185": "unknown: coral ring F185",
+        "187": "unknown: coral ring F187",
+        "188": "unknown: coral ring F188",
+        "189": "unknown: coral ring F189",
+        "191": "unknown: coral hat F191",
+        "192": "unknown: coral ring F192",
+        "193": "unknown: coral hat F193",
+        "195": "unknown: coral ring F195",
+        "196": "unknown: coral ring F196",
+        "197": "unknown: coral ring F197",
+        "199": "unknown: coral ring F199",
+        "201": "unknown: coral ring F201",
+        "203": "unknown: coral ring F203",
+        "204": "unknown: coral hat F204",
+        "205": "unknown: coral ring F205",
+        "207": "unknown: coral ring F207",
+        "209": "unknown: coral ring F209",
+        "211": "unknown: coral ring F211",
+        "212": "unknown: coral ring F212",
+        "213": "unknown: coral ring F213",
+        "215": "unknown: coral ring F215",
+        "216": "unknown: coral ring F216",
+        "217": "unknown: coral ring F217",
+        "219": "unknown: coral ring F219",
+        "221": "unknown: coral ring F221",
+        "227": "unknown: coral ring F227",
+        "228": "unknown: coral ring F228",
+        "230": "unknown: coral ring F230",
+        "231": "unknown: coral ring F231",
+        "232": "unknown: coral ring F232",
+        "235": "unknown: coral ring F235",
+        "237": "unknown: coral ring F237",
+        "238": "unknown: coral ring F238",
+        "239": "unknown: coral ring F239"
+      },
+      "nominal_overlap_windows": [],
+      "reason": "unknown: interval F1 to F2",
+      "status": "unknown",
+      "unique_rgb_frames": 240
+    },
+    "unique_rgb_frames": 240
+  },
+  "nominal_overlap_windows": "[frame, enter fraction, exit fraction], before uncertainty margin",
+  "original": {
+    "crossing": [
+      [
+        [
+          936,
+          486
+        ],
+        [
+          984,
+          574
+        ]
+      ],
+      [
+        [
+          984,
+          506
+        ],
+        [
+          936,
+          594
+        ]
+      ]
+    ],
+    "exact_pts": 240,
+    "measurements": {
+      "every_sample_clear": true,
+      "fraction": 0.5,
+      "gap_px": 18.0,
+      "interval": [
+        119,
+        120
+      ],
+      "measured_intervals": 239,
+      "minimum_px": 88.0,
+      "nearest_sample_frame": 119,
+      "nearest_sample_px": 100.239713,
+      "observed_frames": 240,
+      "overlapping_intervals": [],
+      "score_errors": [],
+      "seconds": 1.991666667,
+      "unknown_intervals": []
+    },
+    "media_sha256": "5fd5689b25dc09bb96631423b80dea296655932f2a03c9dcf0d1b9ad35273861",
+    "midpoint_px": 88.0,
+    "missing": {},
+    "nominal_overlap_windows": [],
+    "status": "clear",
+    "transfer": {
+      "exact_pts": 240,
+      "measurements": {
+        "every_sample_clear": false,
+        "fraction": 0.0,
+        "gap_px": 604.056377,
+        "interval": [
+          0,
+          1
+        ],
+        "measured_intervals": 14,
+        "minimum_px": 674.056377,
+        "nearest_sample_frame": 117,
+        "nearest_sample_px": 255.162693,
+        "observed_frames": 73,
+        "overlapping_intervals": [],
+        "score_errors": [],
+        "seconds": 0.0,
+        "unknown_intervals": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186,
+          187,
+          188,
+          189,
+          190,
+          191,
+          192,
+          193,
+          196,
+          197,
+          198,
+          199,
+          200,
+          201,
+          202,
+          203,
+          204,
+          205,
+          206,
+          207,
+          208,
+          209,
+          210,
+          211,
+          212,
+          213,
+          214,
+          215,
+          216,
+          217,
+          218,
+          219,
+          226,
+          227,
+          228,
+          229,
+          230,
+          231,
+          232,
+          233,
+          234,
+          235,
+          236,
+          237,
+          238
+        ]
+      },
+      "media_sha256": "4b0a2bbd07bca8f9cbf62c27af58cc0696461cbb1bba9c7eb1f9ab2c3a04bc09",
+      "missing": {
+        "2": "unknown: coral ring F2",
+        "3": "unknown: coral ring F3",
+        "5": "unknown: coral ring F5",
+        "6": "unknown: coral ring F6",
+        "7": "unknown: coral ring F7",
+        "8": "unknown: coral ring F8",
+        "10": "unknown: coral ring F10",
+        "11": "unknown: coral ring F11",
+        "12": "unknown: coral ring F12",
+        "13": "unknown: coral ring F13",
+        "14": "unknown: coral ring F14",
+        "15": "unknown: coral ring F15",
+        "16": "unknown: coral ring F16",
+        "17": "unknown: coral ring F17",
+        "18": "unknown: coral ring F18",
+        "19": "unknown: coral ring F19",
+        "21": "unknown: coral ring F21",
+        "23": "unknown: coral ring F23",
+        "24": "unknown: coral ring F24",
+        "25": "unknown: coral ring F25",
+        "26": "unknown: coral ring F26",
+        "27": "unknown: coral ring F27",
+        "28": "unknown: coral ring F28",
+        "29": "unknown: coral ring F29",
+        "30": "unknown: coral ring F30",
+        "31": "unknown: coral ring F31",
+        "33": "unknown: coral ring F33",
+        "37": "unknown: coral ring F37",
+        "38": "unknown: coral ring F38",
+        "40": "unknown: coral ring F40",
+        "41": "unknown: coral ring F41",
+        "43": "unknown: coral ring F43",
+        "44": "unknown: coral ring F44",
+        "45": "unknown: coral ring F45",
+        "47": "unknown: coral ring F47",
+        "49": "unknown: coral ring F49",
+        "51": "unknown: coral ring F51",
+        "52": "unknown: coral ring F52",
+        "53": "unknown: coral ring F53",
+        "55": "unknown: coral ring F55",
+        "56": "unknown: coral ring F56",
+        "57": "unknown: coral ring F57",
+        "61": "unknown: coral ring F61",
+        "63": "unknown: coral ring F63",
+        "64": "unknown: coral ring F64",
+        "65": "unknown: coral ring F65",
+        "67": "unknown: coral ring F67",
+        "68": "unknown: coral ring F68",
+        "69": "unknown: coral ring F69",
+        "71": "unknown: coral ring F71",
+        "73": "unknown: coral ring F73",
+        "75": "unknown: coral ring F75",
+        "76": "unknown: coral ring F76",
+        "77": "unknown: coral ring F77",
+        "79": "unknown: coral ring F79",
+        "80": "unknown: coral ring F80",
+        "81": "unknown: coral ring F81",
+        "83": "unknown: coral ring F83",
+        "85": "unknown: coral ring F85",
+        "87": "unknown: coral ring F87",
+        "88": "unknown: coral ring F88",
+        "89": "unknown: coral ring F89",
+        "91": "unknown: coral ring F91",
+        "92": "unknown: coral ring F92",
+        "93": "unknown: coral ring F93",
+        "95": "unknown: coral ring F95",
+        "96": "unknown: coral ring F96",
+        "97": "unknown: coral ring F97",
+        "98": "unknown: coral ring F98",
+        "99": "unknown: coral ring F99",
+        "100": "unknown: coral ring F100",
+        "101": "unknown: coral ring F101",
+        "102": "unknown: coral ring F102",
+        "103": "unknown: coral ring F103",
+        "104": "unknown: coral ring F104",
+        "105": "unknown: coral ring F105",
+        "106": "unknown: coral ring F106",
+        "107": "unknown: coral ring F107",
+        "108": "unknown: coral hat F108",
+        "109": "unknown: coral ring F109",
+        "110": "unknown: coral ring F110",
+        "112": "unknown: coral ring F112",
+        "114": "unknown: coral ring F114",
+        "116": "unknown: coral ring F116",
+        "118": "unknown: coral ring F118",
+        "119": "unknown: mint ring F119",
+        "120": "unknown: coral ring F120",
+        "121": "unknown: coral ring F121",
+        "122": "unknown: coral ring F122",
+        "123": "unknown: coral ring F123",
+        "124": "unknown: coral ring F124",
+        "126": "unknown: coral ring F126",
+        "127": "unknown: coral ring F127",
+        "128": "unknown: coral ring F128",
+        "129": "unknown: coral ring F129",
+        "130": "unknown: coral ring F130",
+        "131": "unknown: coral ring F131",
+        "132": "unknown: coral ring F132",
+        "133": "unknown: coral ring F133",
+        "134": "unknown: coral ring F134",
+        "135": "unknown: coral ring F135",
+        "136": "unknown: coral ring F136",
+        "138": "unknown: coral ring F138",
+        "139": "unknown: coral ring F139",
+        "140": "unknown: coral ring F140",
+        "142": "unknown: coral ring F142",
+        "143": "unknown: coral ring F143",
+        "144": "unknown: coral ring F144",
+        "145": "unknown: coral ring F145",
+        "147": "unknown: coral ring F147",
+        "149": "unknown: coral ring F149",
+        "151": "unknown: coral ring F151",
+        "153": "unknown: coral ring F153",
+        "155": "unknown: coral ring F155",
+        "157": "unknown: coral ring F157",
+        "158": "unknown: coral ring F158",
+        "159": "unknown: coral ring F159",
+        "160": "unknown: coral ring F160",
+        "161": "unknown: coral ring F161",
+        "163": "unknown: coral ring F163",
+        "164": "unknown: coral ring F164",
+        "165": "unknown: coral ring F165",
+        "167": "unknown: coral ring F167",
+        "168": "unknown: coral ring F168",
+        "169": "unknown: coral ring F169",
+        "171": "unknown: coral ring F171",
+        "172": "unknown: coral ring F172",
+        "175": "unknown: coral ring F175",
+        "177": "unknown: coral ring F177",
+        "178": "unknown: coral ring F178",
+        "179": "unknown: coral ring F179",
+        "181": "unknown: coral ring F181",
+        "183": "unknown: coral ring F183",
+        "184": "unknown: coral ring F184",
+        "185": "unknown: coral ring F185",
+        "187": "unknown: coral ring F187",
+        "188": "unknown: coral ring F188",
+        "189": "unknown: coral ring F189",
+        "191": "unknown: coral ring F191",
+        "192": "unknown: coral ring F192",
+        "193": "unknown: coral ring F193",
+        "197": "unknown: coral ring F197",
+        "199": "unknown: coral ring F199",
+        "200": "unknown: coral ring F200",
+        "201": "unknown: coral ring F201",
+        "203": "unknown: coral ring F203",
+        "204": "unknown: coral ring F204",
+        "205": "unknown: coral ring F205",
+        "207": "unknown: coral ring F207",
+        "209": "unknown: coral ring F209",
+        "211": "unknown: coral ring F211",
+        "212": "unknown: coral ring F212",
+        "213": "unknown: coral ring F213",
+        "215": "unknown: coral ring F215",
+        "216": "unknown: coral ring F216",
+        "217": "unknown: coral ring F217",
+        "219": "unknown: coral ring F219",
+        "227": "unknown: coral ring F227",
+        "228": "unknown: coral ring F228",
+        "230": "unknown: coral ring F230",
+        "231": "unknown: coral ring F231",
+        "232": "unknown: coral ring F232",
+        "234": "unknown: coral ring F234",
+        "235": "unknown: coral ring F235",
+        "237": "unknown: coral ring F237",
+        "238": "unknown: coral ring F238",
+        "239": "unknown: coral ring F239"
+      },
+      "nominal_overlap_windows": [],
+      "reason": "unknown: interval F1 to F2",
+      "status": "unknown",
+      "unique_rgb_frames": 240
+    },
+    "unique_rgb_frames": 240,
+    "verified": {
+      "diamonds": 960,
+      "every_sample_clear": true,
+      "fraction": 0.5,
+      "gap_px": 18.0,
+      "hats": 480,
+      "interpolation": "linear in each displayed interval",
+      "interval": [
+        119,
+        120
+      ],
+      "library": "opencv-python-headless 4.13.0.92",
+      "measured_intervals": 239,
+      "minimum_px": 88.0,
+      "nearest_sample_frame": 119,
+      "nearest_sample_px": 100.239713,
+      "observed_frames": 240,
+      "opencv": "4.13.0",
+      "overlapping_intervals": [],
+      "radius_px": 35,
+      "rings": 480,
+      "score_errors": [],
+      "seconds": 1.991666667,
+      "uncertainty_band_px": [
+        69,
+        71
+      ],
+      "unknown_intervals": []
+    }
+  },
+  "ring": {
+    "changed_frames": [
+      120
+    ],
+    "exact_pts": 240,
+    "measurements": {
+      "every_sample_clear": false,
+      "fraction": 1.0,
+      "gap_px": 30.239713,
+      "interval": [
+        118,
+        119
+      ],
+      "measured_intervals": 237,
+      "minimum_px": 100.239713,
+      "nearest_sample_frame": 119,
+      "nearest_sample_px": 100.239713,
+      "observed_frames": 239,
+      "overlapping_intervals": [],
+      "score_errors": [],
+      "seconds": 1.983333333,
+      "unknown_intervals": [
+        119,
+        120
+      ]
+    },
+    "media_sha256": "b2db30c24a2f0c11b413561a514a7548c884adb403d255025fb246c929ad63b7",
+    "missing": {
+      "120": "unknown: coral ring F120"
+    },
+    "nominal_overlap_windows": [],
+    "reason": "unknown: interval F119 to F120",
+    "status": "unknown",
+    "unique_rgb_frames": 240
+  },
+  "trace": [
+    [
+      [
+        698,
+        431
+      ],
+      [
+        1222,
+        855
+      ]
+    ],
+    [
+      [
+        688,
+        434
+      ],
+      [
+        1232,
+        858
+      ]
+    ],
+    [
+      [
+        679,
+        438
+      ],
+      [
+        1241,
+        860
+      ]
+    ],
+    [
+      [
+        670,
+        442
+      ],
+      [
+        1250,
+        862
+      ]
+    ],
+    [
+      [
+        660,
+        444
+      ],
+      [
+        1260,
+        864
+      ]
+    ],
+    [
+      [
+        651,
+        448
+      ],
+      [
+        1269,
+        866
+      ]
+    ],
+    [
+      [
+        642,
+        451
+      ],
+      [
+        1278,
+        867
+      ]
+    ],
+    [
+      [
+        633,
+        453
+      ],
+      [
+        1287,
+        869
+      ]
+    ],
+    [
+      [
+        624,
+        456
+      ],
+      [
+        1296,
+        870
+      ]
+    ],
+    [
+      [
+        615,
+        459
+      ],
+      [
+        1305,
+        871
+      ]
+    ],
+    [
+      [
+        606,
+        462
+      ],
+      [
+        1314,
+        872
+      ]
+    ],
+    [
+      [
+        598,
+        464
+      ],
+      [
+        1322,
+        874
+      ]
+    ],
+    [
+      [
+        589,
+        466
+      ],
+      [
+        1331,
+        874
+      ]
+    ],
+    [
+      [
+        580,
+        469
+      ],
+      [
+        1340,
+        875
+      ]
+    ],
+    [
+      [
+        572,
+        471
+      ],
+      [
+        1348,
+        875
+      ]
+    ],
+    [
+      [
+        564,
+        473
+      ],
+      [
+        1356,
+        875
+      ]
+    ],
+    [
+      [
+        555,
+        475
+      ],
+      [
+        1365,
+        875
+      ]
+    ],
+    [
+      [
+        547,
+        477
+      ],
+      [
+        1373,
+        875
+      ]
+    ],
+    [
+      [
+        539,
+        479
+      ],
+      [
+        1381,
+        875
+      ]
+    ],
+    [
+      [
+        531,
+        480
+      ],
+      [
+        1389,
+        874
+      ]
+    ],
+    [
+      [
+        524,
+        482
+      ],
+      [
+        1396,
+        874
+      ]
+    ],
+    [
+      [
+        516,
+        483
+      ],
+      [
+        1404,
+        873
+      ]
+    ],
+    [
+      [
+        509,
+        484
+      ],
+      [
+        1411,
+        872
+      ]
+    ],
+    [
+      [
+        501,
+        485
+      ],
+      [
+        1419,
+        871
+      ]
+    ],
+    [
+      [
+        494,
+        486
+      ],
+      [
+        1426,
+        870
+      ]
+    ],
+    [
+      [
+        487,
+        486
+      ],
+      [
+        1433,
+        868
+      ]
+    ],
+    [
+      [
+        480,
+        487
+      ],
+      [
+        1440,
+        867
+      ]
+    ],
+    [
+      [
+        473,
+        487
+      ],
+      [
+        1447,
+        865
+      ]
+    ],
+    [
+      [
+        466,
+        487
+      ],
+      [
+        1454,
+        863
+      ]
+    ],
+    [
+      [
+        459,
+        487
+      ],
+      [
+        1461,
+        861
+      ]
+    ],
+    [
+      [
+        453,
+        487
+      ],
+      [
+        1467,
+        859
+      ]
+    ],
+    [
+      [
+        446,
+        488
+      ],
+      [
+        1474,
+        856
+      ]
+    ],
+    [
+      [
+        440,
+        488
+      ],
+      [
+        1480,
+        854
+      ]
+    ],
+    [
+      [
+        434,
+        487
+      ],
+      [
+        1486,
+        851
+      ]
+    ],
+    [
+      [
+        428,
+        486
+      ],
+      [
+        1492,
+        848
+      ]
+    ],
+    [
+      [
+        422,
+        486
+      ],
+      [
+        1498,
+        846
+      ]
+    ],
+    [
+      [
+        416,
+        486
+      ],
+      [
+        1504,
+        842
+      ]
+    ],
+    [
+      [
+        411,
+        485
+      ],
+      [
+        1509,
+        839
+      ]
+    ],
+    [
+      [
+        405,
+        483
+      ],
+      [
+        1515,
+        835
+      ]
+    ],
+    [
+      [
+        400,
+        482
+      ],
+      [
+        1520,
+        832
+      ]
+    ],
+    [
+      [
+        395,
+        481
+      ],
+      [
+        1525,
+        827
+      ]
+    ],
+    [
+      [
+        390,
+        480
+      ],
+      [
+        1530,
+        824
+      ]
+    ],
+    [
+      [
+        385,
+        478
+      ],
+      [
+        1535,
+        820
+      ]
+    ],
+    [
+      [
+        380,
+        477
+      ],
+      [
+        1540,
+        815
+      ]
+    ],
+    [
+      [
+        376,
+        475
+      ],
+      [
+        1544,
+        811
+      ]
+    ],
+    [
+      [
+        372,
+        473
+      ],
+      [
+        1548,
+        807
+      ]
+    ],
+    [
+      [
+        367,
+        472
+      ],
+      [
+        1553,
+        802
+      ]
+    ],
+    [
+      [
+        363,
+        469
+      ],
+      [
+        1557,
+        797
+      ]
+    ],
+    [
+      [
+        360,
+        468
+      ],
+      [
+        1560,
+        792
+      ]
+    ],
+    [
+      [
+        356,
+        465
+      ],
+      [
+        1564,
+        787
+      ]
+    ],
+    [
+      [
+        352,
+        462
+      ],
+      [
+        1568,
+        782
+      ]
+    ],
+    [
+      [
+        349,
+        461
+      ],
+      [
+        1571,
+        777
+      ]
+    ],
+    [
+      [
+        346,
+        458
+      ],
+      [
+        1574,
+        772
+      ]
+    ],
+    [
+      [
+        343,
+        456
+      ],
+      [
+        1577,
+        766
+      ]
+    ],
+    [
+      [
+        340,
+        453
+      ],
+      [
+        1580,
+        761
+      ]
+    ],
+    [
+      [
+        338,
+        450
+      ],
+      [
+        1582,
+        754
+      ]
+    ],
+    [
+      [
+        335,
+        447
+      ],
+      [
+        1585,
+        749
+      ]
+    ],
+    [
+      [
+        333,
+        444
+      ],
+      [
+        1587,
+        744
+      ]
+    ],
+    [
+      [
+        331,
+        441
+      ],
+      [
+        1589,
+        737
+      ]
+    ],
+    [
+      [
+        329,
+        438
+      ],
+      [
+        1591,
+        732
+      ]
+    ],
+    [
+      [
+        327,
+        435
+      ],
+      [
+        1593,
+        725
+      ]
+    ],
+    [
+      [
+        325,
+        433
+      ],
+      [
+        1595,
+        719
+      ]
+    ],
+    [
+      [
+        324,
+        429
+      ],
+      [
+        1596,
+        713
+      ]
+    ],
+    [
+      [
+        323,
+        426
+      ],
+      [
+        1597,
+        706
+      ]
+    ],
+    [
+      [
+        322,
+        423
+      ],
+      [
+        1598,
+        701
+      ]
+    ],
+    [
+      [
+        321,
+        420
+      ],
+      [
+        1599,
+        694
+      ]
+    ],
+    [
+      [
+        321,
+        416
+      ],
+      [
+        1599,
+        688
+      ]
+    ],
+    [
+      [
+        320,
+        413
+      ],
+      [
+        1600,
+        681
+      ]
+    ],
+    [
+      [
+        320,
+        409
+      ],
+      [
+        1600,
+        675
+      ]
+    ],
+    [
+      [
+        320,
+        406
+      ],
+      [
+        1600,
+        668
+      ]
+    ],
+    [
+      [
+        320,
+        402
+      ],
+      [
+        1600,
+        662
+      ]
+    ],
+    [
+      [
+        321,
+        399
+      ],
+      [
+        1599,
+        655
+      ]
+    ],
+    [
+      [
+        321,
+        396
+      ],
+      [
+        1599,
+        648
+      ]
+    ],
+    [
+      [
+        322,
+        393
+      ],
+      [
+        1598,
+        643
+      ]
+    ],
+    [
+      [
+        323,
+        390
+      ],
+      [
+        1597,
+        636
+      ]
+    ],
+    [
+      [
+        324,
+        386
+      ],
+      [
+        1596,
+        630
+      ]
+    ],
+    [
+      [
+        326,
+        383
+      ],
+      [
+        1594,
+        623
+      ]
+    ],
+    [
+      [
+        328,
+        380
+      ],
+      [
+        1592,
+        616
+      ]
+    ],
+    [
+      [
+        330,
+        376
+      ],
+      [
+        1590,
+        610
+      ]
+    ],
+    [
+      [
+        332,
+        373
+      ],
+      [
+        1588,
+        603
+      ]
+    ],
+    [
+      [
+        334,
+        369
+      ],
+      [
+        1586,
+        597
+      ]
+    ],
+    [
+      [
+        337,
+        367
+      ],
+      [
+        1583,
+        591
+      ]
+    ],
+    [
+      [
+        340,
+        364
+      ],
+      [
+        1580,
+        584
+      ]
+    ],
+    [
+      [
+        343,
+        360
+      ],
+      [
+        1577,
+        578
+      ]
+    ],
+    [
+      [
+        346,
+        358
+      ],
+      [
+        1574,
+        572
+      ]
+    ],
+    [
+      [
+        350,
+        355
+      ],
+      [
+        1570,
+        565
+      ]
+    ],
+    [
+      [
+        354,
+        352
+      ],
+      [
+        1566,
+        560
+      ]
+    ],
+    [
+      [
+        358,
+        349
+      ],
+      [
+        1562,
+        553
+      ]
+    ],
+    [
+      [
+        363,
+        347
+      ],
+      [
+        1557,
+        547
+      ]
+    ],
+    [
+      [
+        368,
+        344
+      ],
+      [
+        1552,
+        542
+      ]
+    ],
+    [
+      [
+        373,
+        342
+      ],
+      [
+        1547,
+        536
+      ]
+    ],
+    [
+      [
+        379,
+        340
+      ],
+      [
+        1541,
+        530
+      ]
+    ],
+    [
+      [
+        385,
+        338
+      ],
+      [
+        1535,
+        524
+      ]
+    ],
+    [
+      [
+        391,
+        336
+      ],
+      [
+        1529,
+        520
+      ]
+    ],
+    [
+      [
+        398,
+        334
+      ],
+      [
+        1522,
+        514
+      ]
+    ],
+    [
+      [
+        405,
+        333
+      ],
+      [
+        1515,
+        509
+      ]
+    ],
+    [
+      [
+        412,
+        332
+      ],
+      [
+        1508,
+        504
+      ]
+    ],
+    [
+      [
+        421,
+        330
+      ],
+      [
+        1499,
+        500
+      ]
+    ],
+    [
+      [
+        429,
+        329
+      ],
+      [
+        1491,
+        495
+      ]
+    ],
+    [
+      [
+        438,
+        329
+      ],
+      [
+        1482,
+        491
+      ]
+    ],
+    [
+      [
+        448,
+        328
+      ],
+      [
+        1472,
+        486
+      ]
+    ],
+    [
+      [
+        459,
+        329
+      ],
+      [
+        1461,
+        483
+      ]
+    ],
+    [
+      [
+        470,
+        329
+      ],
+      [
+        1450,
+        479
+      ]
+    ],
+    [
+      [
+        482,
+        330
+      ],
+      [
+        1438,
+        476
+      ]
+    ],
+    [
+      [
+        496,
+        331
+      ],
+      [
+        1424,
+        473
+      ]
+    ],
+    [
+      [
+        510,
+        333
+      ],
+      [
+        1410,
+        471
+      ]
+    ],
+    [
+      [
+        525,
+        335
+      ],
+      [
+        1395,
+        469
+      ]
+    ],
+    [
+      [
+        542,
+        339
+      ],
+      [
+        1378,
+        469
+      ]
+    ],
+    [
+      [
+        561,
+        342
+      ],
+      [
+        1359,
+        468
+      ]
+    ],
+    [
+      [
+        581,
+        347
+      ],
+      [
+        1339,
+        469
+      ]
+    ],
+    [
+      [
+        604,
+        353
+      ],
+      [
+        1316,
+        471
+      ]
+    ],
+    [
+      [
+        628,
+        361
+      ],
+      [
+        1292,
+        475
+      ]
+    ],
+    [
+      [
+        656,
+        370
+      ],
+      [
+        1264,
+        480
+      ]
+    ],
+    [
+      [
+        686,
+        381
+      ],
+      [
+        1234,
+        485
+      ]
+    ],
+    [
+      [
+        720,
+        394
+      ],
+      [
+        1200,
+        494
+      ]
+    ],
+    [
+      [
+        757,
+        408
+      ],
+      [
+        1163,
+        506
+      ]
+    ],
+    [
+      [
+        798,
+        425
+      ],
+      [
+        1122,
+        519
+      ]
+    ],
+    [
+      [
+        841,
+        444
+      ],
+      [
+        1079,
+        536
+      ]
+    ],
+    [
+      [
+        888,
+        464
+      ],
+      [
+        1032,
+        554
+      ]
+    ],
+    [
+      [
+        936,
+        486
+      ],
+      [
+        984,
+        574
+      ]
+    ],
+    [
+      [
+        984,
+        506
+      ],
+      [
+        936,
+        594
+      ]
+    ],
+    [
+      [
+        1032,
+        526
+      ],
+      [
+        888,
+        616
+      ]
+    ],
+    [
+      [
+        1079,
+        544
+      ],
+      [
+        841,
+        636
+      ]
+    ],
+    [
+      [
+        1122,
+        561
+      ],
+      [
+        798,
+        655
+      ]
+    ],
+    [
+      [
+        1163,
+        574
+      ],
+      [
+        757,
+        672
+      ]
+    ],
+    [
+      [
+        1200,
+        586
+      ],
+      [
+        720,
+        686
+      ]
+    ],
+    [
+      [
+        1234,
+        595
+      ],
+      [
+        686,
+        699
+      ]
+    ],
+    [
+      [
+        1264,
+        600
+      ],
+      [
+        656,
+        710
+      ]
+    ],
+    [
+      [
+        1292,
+        605
+      ],
+      [
+        628,
+        719
+      ]
+    ],
+    [
+      [
+        1316,
+        609
+      ],
+      [
+        604,
+        727
+      ]
+    ],
+    [
+      [
+        1339,
+        611
+      ],
+      [
+        581,
+        733
+      ]
+    ],
+    [
+      [
+        1359,
+        612
+      ],
+      [
+        561,
+        738
+      ]
+    ],
+    [
+      [
+        1378,
+        611
+      ],
+      [
+        542,
+        741
+      ]
+    ],
+    [
+      [
+        1395,
+        611
+      ],
+      [
+        525,
+        745
+      ]
+    ],
+    [
+      [
+        1410,
+        609
+      ],
+      [
+        510,
+        747
+      ]
+    ],
+    [
+      [
+        1424,
+        607
+      ],
+      [
+        496,
+        749
+      ]
+    ],
+    [
+      [
+        1438,
+        604
+      ],
+      [
+        482,
+        750
+      ]
+    ],
+    [
+      [
+        1450,
+        601
+      ],
+      [
+        470,
+        751
+      ]
+    ],
+    [
+      [
+        1461,
+        597
+      ],
+      [
+        459,
+        751
+      ]
+    ],
+    [
+      [
+        1472,
+        594
+      ],
+      [
+        448,
+        752
+      ]
+    ],
+    [
+      [
+        1482,
+        589
+      ],
+      [
+        438,
+        751
+      ]
+    ],
+    [
+      [
+        1491,
+        585
+      ],
+      [
+        429,
+        751
+      ]
+    ],
+    [
+      [
+        1499,
+        580
+      ],
+      [
+        421,
+        750
+      ]
+    ],
+    [
+      [
+        1508,
+        576
+      ],
+      [
+        412,
+        748
+      ]
+    ],
+    [
+      [
+        1515,
+        571
+      ],
+      [
+        405,
+        747
+      ]
+    ],
+    [
+      [
+        1522,
+        566
+      ],
+      [
+        398,
+        746
+      ]
+    ],
+    [
+      [
+        1529,
+        560
+      ],
+      [
+        391,
+        744
+      ]
+    ],
+    [
+      [
+        1535,
+        556
+      ],
+      [
+        385,
+        742
+      ]
+    ],
+    [
+      [
+        1541,
+        550
+      ],
+      [
+        379,
+        740
+      ]
+    ],
+    [
+      [
+        1547,
+        544
+      ],
+      [
+        373,
+        738
+      ]
+    ],
+    [
+      [
+        1552,
+        538
+      ],
+      [
+        368,
+        736
+      ]
+    ],
+    [
+      [
+        1557,
+        533
+      ],
+      [
+        363,
+        733
+      ]
+    ],
+    [
+      [
+        1562,
+        527
+      ],
+      [
+        358,
+        731
+      ]
+    ],
+    [
+      [
+        1566,
+        520
+      ],
+      [
+        354,
+        728
+      ]
+    ],
+    [
+      [
+        1570,
+        515
+      ],
+      [
+        350,
+        725
+      ]
+    ],
+    [
+      [
+        1574,
+        508
+      ],
+      [
+        346,
+        722
+      ]
+    ],
+    [
+      [
+        1577,
+        502
+      ],
+      [
+        343,
+        720
+      ]
+    ],
+    [
+      [
+        1580,
+        496
+      ],
+      [
+        340,
+        716
+      ]
+    ],
+    [
+      [
+        1583,
+        489
+      ],
+      [
+        337,
+        713
+      ]
+    ],
+    [
+      [
+        1586,
+        483
+      ],
+      [
+        334,
+        711
+      ]
+    ],
+    [
+      [
+        1588,
+        477
+      ],
+      [
+        332,
+        707
+      ]
+    ],
+    [
+      [
+        1590,
+        470
+      ],
+      [
+        330,
+        704
+      ]
+    ],
+    [
+      [
+        1592,
+        464
+      ],
+      [
+        328,
+        700
+      ]
+    ],
+    [
+      [
+        1594,
+        457
+      ],
+      [
+        326,
+        697
+      ]
+    ],
+    [
+      [
+        1596,
+        450
+      ],
+      [
+        324,
+        694
+      ]
+    ],
+    [
+      [
+        1597,
+        444
+      ],
+      [
+        323,
+        690
+      ]
+    ],
+    [
+      [
+        1598,
+        437
+      ],
+      [
+        322,
+        687
+      ]
+    ],
+    [
+      [
+        1599,
+        432
+      ],
+      [
+        321,
+        684
+      ]
+    ],
+    [
+      [
+        1599,
+        425
+      ],
+      [
+        321,
+        681
+      ]
+    ],
+    [
+      [
+        1600,
+        418
+      ],
+      [
+        320,
+        678
+      ]
+    ],
+    [
+      [
+        1600,
+        412
+      ],
+      [
+        320,
+        674
+      ]
+    ],
+    [
+      [
+        1600,
+        405
+      ],
+      [
+        320,
+        671
+      ]
+    ],
+    [
+      [
+        1600,
+        399
+      ],
+      [
+        320,
+        667
+      ]
+    ],
+    [
+      [
+        1599,
+        392
+      ],
+      [
+        321,
+        664
+      ]
+    ],
+    [
+      [
+        1599,
+        386
+      ],
+      [
+        321,
+        660
+      ]
+    ],
+    [
+      [
+        1598,
+        379
+      ],
+      [
+        322,
+        657
+      ]
+    ],
+    [
+      [
+        1597,
+        374
+      ],
+      [
+        323,
+        654
+      ]
+    ],
+    [
+      [
+        1596,
+        367
+      ],
+      [
+        324,
+        651
+      ]
+    ],
+    [
+      [
+        1595,
+        361
+      ],
+      [
+        325,
+        647
+      ]
+    ],
+    [
+      [
+        1593,
+        355
+      ],
+      [
+        327,
+        645
+      ]
+    ],
+    [
+      [
+        1591,
+        348
+      ],
+      [
+        329,
+        642
+      ]
+    ],
+    [
+      [
+        1589,
+        343
+      ],
+      [
+        331,
+        639
+      ]
+    ],
+    [
+      [
+        1587,
+        336
+      ],
+      [
+        333,
+        636
+      ]
+    ],
+    [
+      [
+        1585,
+        331
+      ],
+      [
+        335,
+        633
+      ]
+    ],
+    [
+      [
+        1582,
+        326
+      ],
+      [
+        338,
+        630
+      ]
+    ],
+    [
+      [
+        1580,
+        319
+      ],
+      [
+        340,
+        627
+      ]
+    ],
+    [
+      [
+        1577,
+        314
+      ],
+      [
+        343,
+        624
+      ]
+    ],
+    [
+      [
+        1574,
+        308
+      ],
+      [
+        346,
+        622
+      ]
+    ],
+    [
+      [
+        1571,
+        303
+      ],
+      [
+        349,
+        619
+      ]
+    ],
+    [
+      [
+        1568,
+        298
+      ],
+      [
+        352,
+        618
+      ]
+    ],
+    [
+      [
+        1564,
+        293
+      ],
+      [
+        356,
+        615
+      ]
+    ],
+    [
+      [
+        1560,
+        288
+      ],
+      [
+        360,
+        612
+      ]
+    ],
+    [
+      [
+        1557,
+        283
+      ],
+      [
+        363,
+        611
+      ]
+    ],
+    [
+      [
+        1553,
+        278
+      ],
+      [
+        367,
+        608
+      ]
+    ],
+    [
+      [
+        1548,
+        273
+      ],
+      [
+        372,
+        607
+      ]
+    ],
+    [
+      [
+        1544,
+        269
+      ],
+      [
+        376,
+        605
+      ]
+    ],
+    [
+      [
+        1540,
+        265
+      ],
+      [
+        380,
+        603
+      ]
+    ],
+    [
+      [
+        1535,
+        260
+      ],
+      [
+        385,
+        602
+      ]
+    ],
+    [
+      [
+        1530,
+        256
+      ],
+      [
+        390,
+        600
+      ]
+    ],
+    [
+      [
+        1525,
+        253
+      ],
+      [
+        395,
+        599
+      ]
+    ],
+    [
+      [
+        1520,
+        248
+      ],
+      [
+        400,
+        598
+      ]
+    ],
+    [
+      [
+        1515,
+        245
+      ],
+      [
+        405,
+        597
+      ]
+    ],
+    [
+      [
+        1509,
+        241
+      ],
+      [
+        411,
+        595
+      ]
+    ],
+    [
+      [
+        1504,
+        238
+      ],
+      [
+        416,
+        594
+      ]
+    ],
+    [
+      [
+        1498,
+        234
+      ],
+      [
+        422,
+        594
+      ]
+    ],
+    [
+      [
+        1492,
+        232
+      ],
+      [
+        428,
+        594
+      ]
+    ],
+    [
+      [
+        1486,
+        229
+      ],
+      [
+        434,
+        593
+      ]
+    ],
+    [
+      [
+        1480,
+        226
+      ],
+      [
+        440,
+        592
+      ]
+    ],
+    [
+      [
+        1474,
+        224
+      ],
+      [
+        446,
+        592
+      ]
+    ],
+    [
+      [
+        1467,
+        221
+      ],
+      [
+        453,
+        593
+      ]
+    ],
+    [
+      [
+        1461,
+        219
+      ],
+      [
+        459,
+        593
+      ]
+    ],
+    [
+      [
+        1454,
+        217
+      ],
+      [
+        466,
+        593
+      ]
+    ],
+    [
+      [
+        1447,
+        215
+      ],
+      [
+        473,
+        593
+      ]
+    ],
+    [
+      [
+        1440,
+        213
+      ],
+      [
+        480,
+        593
+      ]
+    ],
+    [
+      [
+        1433,
+        212
+      ],
+      [
+        487,
+        594
+      ]
+    ],
+    [
+      [
+        1426,
+        210
+      ],
+      [
+        494,
+        594
+      ]
+    ],
+    [
+      [
+        1419,
+        209
+      ],
+      [
+        501,
+        595
+      ]
+    ],
+    [
+      [
+        1411,
+        208
+      ],
+      [
+        509,
+        596
+      ]
+    ],
+    [
+      [
+        1404,
+        207
+      ],
+      [
+        516,
+        597
+      ]
+    ],
+    [
+      [
+        1396,
+        206
+      ],
+      [
+        524,
+        598
+      ]
+    ],
+    [
+      [
+        1389,
+        206
+      ],
+      [
+        531,
+        600
+      ]
+    ],
+    [
+      [
+        1381,
+        205
+      ],
+      [
+        539,
+        601
+      ]
+    ],
+    [
+      [
+        1373,
+        205
+      ],
+      [
+        547,
+        603
+      ]
+    ],
+    [
+      [
+        1365,
+        205
+      ],
+      [
+        555,
+        605
+      ]
+    ],
+    [
+      [
+        1356,
+        205
+      ],
+      [
+        564,
+        607
+      ]
+    ],
+    [
+      [
+        1348,
+        205
+      ],
+      [
+        572,
+        609
+      ]
+    ],
+    [
+      [
+        1340,
+        205
+      ],
+      [
+        580,
+        611
+      ]
+    ],
+    [
+      [
+        1331,
+        206
+      ],
+      [
+        589,
+        614
+      ]
+    ],
+    [
+      [
+        1322,
+        206
+      ],
+      [
+        598,
+        616
+      ]
+    ],
+    [
+      [
+        1314,
+        208
+      ],
+      [
+        606,
+        618
+      ]
+    ],
+    [
+      [
+        1305,
+        209
+      ],
+      [
+        615,
+        621
+      ]
+    ],
+    [
+      [
+        1296,
+        210
+      ],
+      [
+        624,
+        624
+      ]
+    ],
+    [
+      [
+        1287,
+        211
+      ],
+      [
+        633,
+        627
+      ]
+    ],
+    [
+      [
+        1278,
+        213
+      ],
+      [
+        642,
+        629
+      ]
+    ],
+    [
+      [
+        1269,
+        214
+      ],
+      [
+        651,
+        632
+      ]
+    ],
+    [
+      [
+        1260,
+        216
+      ],
+      [
+        660,
+        636
+      ]
+    ],
+    [
+      [
+        1250,
+        218
+      ],
+      [
+        670,
+        638
+      ]
+    ],
+    [
+      [
+        1241,
+        220
+      ],
+      [
+        679,
+        642
+      ]
+    ],
+    [
+      [
+        1232,
+        222
+      ],
+      [
+        688,
+        646
+      ]
+    ],
+    [
+      [
+        1222,
+        225
+      ],
+      [
+        698,
+        649
+      ]
+    ]
+  ],
+  "trace_order": "[coral x,y], [mint x,y]",
+  "transfer": "libx264 fast CRF 24, two threads",
+  "units": "pixels, frame fractions",
+  "wrong_hat": {
+    "changed_frames": [
+      120
+    ],
+    "exact_pts": 240,
+    "measurements": {
+      "every_sample_clear": false,
+      "fraction": 1.0,
+      "gap_px": 30.239713,
+      "interval": [
+        118,
+        119
+      ],
+      "measured_intervals": 237,
+      "minimum_px": 100.239713,
+      "nearest_sample_frame": 119,
+      "nearest_sample_px": 100.239713,
+      "observed_frames": 239,
+      "overlapping_intervals": [],
+      "score_errors": [],
+      "seconds": 1.983333333,
+      "unknown_intervals": [
+        119,
+        120
+      ]
+    },
+    "media_sha256": "413e0eca252b5a00569b3fd97f7b64b0627f44d3f17849f04090c46116d9deee",
+    "missing": {
+      "120": "unknown: mint hat F120"
+    },
+    "nominal_overlap_windows": [],
+    "reason": "unknown: interval F119 to F120",
+    "status": "unknown",
+    "unique_rgb_frames": 240
+  }
+}
