@@ -1,0 +1,15 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "slipstream",
+  "controls": "The upper stripe reverses on F148 through F152 only. The isolated lower reversal is at F185. The alternate reverses both stripes and is valid only with the bottom-first brief. Removing light from a stripe, a carriage lamp or a station anchor blocks approval. Holding the upper train changes F133 through F136 and invalidates centred motion from F132 through F137.",
+  "cross_check": "An independent luma-only pass tracked each cab instead of its lamps. On the native Y plane, match the F0 cab crops (x=510 and 1288, width 122, y=342 and 710, height 94) across the same bands by normalized correlation. The minimum peak correlation exceeded 0.926. In the two briefs and both wrong-sign files, all 2,392 consecutive cab displacements were +4 or -4 px as appropriate. Within 47 px either side of the cab-derived centre, threshold Y > 150. All 307,200 sampled rows were 32 px wide. The last-minus-first row offsets were +32 and -32 px in the original, opposite in the alternate, and changed only on the six reported panels in the damaged copies.",
+  "limits": "Only the printed stripes on two independently translating light panels at a fixed station. The scan law is exaggerated, not a sensor calibration or a rolling shutter over the entire scene. Wheel rotation, natural train dynamics and arbitrary camera motion were not assessed.",
+  "observation": "The coral and teal cars pass directly over one another at F150. The upper white stripe leans to the right from top to bottom while the lower one leans left. In the upper-only intervention the two point the same way. The lamp pairs and both bridge edges remain visible in the sampled original frames.",
+  "paired_sha256": "4cd32ecdf0b6b2c70827ef92f9deb713c2c6dfd60af3006441439ffc36da8e42",
+  "proof_sha256": "8f0bb0303bef00530e78b4f113216d13db54577373ebbc6ac0eb0de8db9998ab",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-17",
+  "review_type": "Agent inspection of both decoded contact sheets, the labelled comparison and consecutive decoded luma crops of F147 to F153 and F182 to F188 of the two altered exports. Silent. No human real-time playback review.",
+  "reviewed_sheets": true,
+  "transfer_check": "Both the original and upper-row reversal were re-encoded with libx264 fast, CRF 24, two threads, 4:2:0. The first lost required visual evidence on 18 frames, the second on 20. Both are not verified starting at F1: lower lamp pair unresolved. The supplied delivery is the tested artifact, not a platform transcode."
+}
