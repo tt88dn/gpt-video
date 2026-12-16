@@ -1,0 +1,78 @@
+{
+  "bells_as_bells": {
+    "adjacent_crc_matches": 0,
+    "contact_sheet_frames": [
+      0,
+      60,
+      119,
+      180,
+      220,
+      280,
+      331,
+      359
+    ],
+    "frames_tested": 360,
+    "measurements": {
+      "buoy_frames": [
+        0.0,
+        59.854,
+        119.674,
+        179.16,
+        239.623,
+        299.148,
+        359.0
+      ],
+      "intended_buoy_frames": [
+        0.0,
+        59.833,
+        119.667,
+        179.5,
+        239.333,
+        299.167,
+        359.0
+      ],
+      "leg_lengths_px": [
+        130.641,
+        145.854,
+        168.403,
+        787.481,
+        255.055,
+        350.285
+      ],
+      "max_cross_track_px": 0.7782,
+      "max_pace_error_px_per_frame": 0.04892,
+      "max_phase_error_px": 0.7933,
+      "observed_frames": 360,
+      "observed_pace_px_per_frame": [
+        2.1345,
+        13.2101
+      ],
+      "pace_limit_px_per_frame": 0.14,
+      "pace_windows": 348,
+      "phase_limit_px": 1.2,
+      "route_px": 1837.7192,
+      "timing": "bells",
+      "window_frames": 12
+    }
+  },
+  "bells_as_distance": "route phase mismatch at F179: 443.70 vs 916.30 px along the chart",
+  "bells_sha256": "41e9e9dac20244e81080252521aaa1292d57aa2fe31f9b86f8d8dba2ed283764",
+  "comparison_frame": 180,
+  "comparison_gap_px": 470.1811,
+  "comparison_sha256": "76aaeedd56563a72c22f9ed60042dee4013539011dbaf8bb4692672391870672",
+  "lateral_control": {
+    "lateral_error_px": 8.578,
+    "phase_error_px": 0.1784,
+    "rejected": "off route at F180: 8.58 px",
+    "sha256": "906d27d3f97f52a4c6aa6755728d1eb320919ef4fe622afd1eda1d164c5bf770"
+  },
+  "max_gap_frame": 179,
+  "max_observed_gap_px": 471.9938,
+  "measured_bells_at_frame_px": 451.1646,
+  "measured_distance_at_frame_px": 921.3456,
+  "observed_endpoint_difference_px": [
+    0.025038550524014314,
+    0.058000583999721286
+  ],
+  "original_sha256": "81f8266e16d6d905983e48583878b9090cb4ea6b4a9821dee8a3233c101f6669"
+}

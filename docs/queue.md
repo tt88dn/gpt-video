@@ -5,6 +5,5 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
 | Percussion | Match repeated hits with short releases to independent sound and light traces. | A stale release extinguishes a valid second hit. |
-| Map journey | Compare visible route distance to actual path length instead of waypoint index. | Movement accelerates across widely spaced vertices. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.

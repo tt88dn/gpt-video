@@ -1,0 +1,20 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "gullpost",
+  "controls": "The equal-leg file failed the steady crossing but passed the bells brief. Swapping two images every second also failed phase. A one-frame diagonal slip at F180 preserved phase within 0.18 px but missed the channel by 8.58 px.",
+  "edit_control": {
+    "change": "In an isolated copy switch only timing to bells, render, then restore distance.",
+    "new_control_rejected": "The exchanged images failed the bells schedule at F210.",
+    "new_media_sha256": "41e9e9dac20244e81080252521aaa1292d57aa2fe31f9b86f8d8dba2ed283764",
+    "original_rejected": "The old crossing missed the bells schedule at F179.",
+    "stale_receipt_rejected": true
+  },
+  "limitation": "This is an invented fixed-view chart, not a geographic distance calculation. The verifier projects the decoded seal onto a specified centreline. It does not trace every painted dash, judge typography or certify other palettes or self-intersecting routes. Sampled review is not continuous playback.",
+  "observation": "The red courier stands apart from the dotted channel and the solid gold wake. The light at Wick Point opens on approach. At F180 the seal had travelled 921.35 px by distance and 451.16 px by equal leg time, a gap of 470.18 px along the curve. The measured endpoints agreed within 0.06 px. The 47 px seal radius cleared all four label boxes; the closest pass was about 3.6 px at Twin Reef.",
+  "paired_sha256": "18ee86bc35ab07a2f1f504dfc0142c05eb39072e1327a27db1728bc7de942fe8",
+  "proof_sha256": "569a35163533349660b28cfe552bcbd28b6faa5d2b666d4dc758adf54f9e465f",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-16",
+  "review_type": "Agent review of the eight decoded contact frames, 60 ordered samples at six-frame spacing, the two decoded F180 images and close label checks at F164 and F333. Software measured all 360 frames of both crossings.",
+  "reviewed_sheets": true
+}

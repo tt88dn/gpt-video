@@ -1,0 +1,10 @@
+{
+  "id": "gullpost",
+  "width": 1920,
+  "height": 1080,
+  "frames": 360,
+  "fps": 60,
+  "audio": false,
+  "timing": "distance",
+  "buoys_x": [210, 318, 431, 558, 1220, 1434, 1710]
+}

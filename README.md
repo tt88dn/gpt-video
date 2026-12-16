@@ -2,7 +2,7 @@
 
 **A video skill earns its place by rendering a scene and catching a deliberately bad version.**
 
-Ten original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
+Eleven original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
 
 | Study | What happens | What the test caught |
 |---|---|---|
@@ -16,6 +16,7 @@ Ten original, editable studies. No borrowed footage, font downloads, sample pack
 | [Shelfmark](skills/shelfmark/SKILL.md) · [proof](evidence/shelfmark/proof.json) | A pointer saves an animated cat print in a fictional catalogue. 6 s · landscape · silent. | The shelf count showed one at F108–119, before the first press at F120. The button, duration and final count were correct. |
 | [Encore](skills/encore/SKILL.md) · [proof](evidence/encore/proof.json) | A cut-paper dancer raises both arms as a star passes over the stage. 4 s · landscape · silent. | [A smooth lean](evidence/encore/comparison.jpg) missed the upright pose on all 30 held frames. The **same file** matched a deliberately tilted brief. |
 | [Portico](skills/portico/SKILL.md) · [proof](evidence/portico/proof.json) | A tiled pier passes in front of a harbour light. 5 s · landscape · silent. | A rigid pan kept every foreground step but erased depth. It passed as a mural. A separate one-frame leak exposed the light at F157. |
+| [Gullpost](skills/gullpost/SKILL.md) · [proof](evidence/gullpost/proof.json) | A letter crosses six uneven stretches of a fictional sea chart. 6 s · landscape · silent. | At three seconds, the seal had covered 50.1% of the route by distance but only 24.6% with equal time per leg. Both versions start and finish together. |
 
 <table><tr>
 <td width="25%"><a href="evidence/seedling/sheet.jpg"><img src="evidence/seedling/sheet.jpg" alt="Droplet misses a sad planter, then a second drop makes the flower bloom"></a></td>
@@ -37,7 +38,9 @@ Ten original, editable studies. No borrowed footage, font downloads, sample pack
 
 **Portico: [decoded frames](evidence/portico/sheet.jpg) · [paired measurements](evidence/portico/paired.json).** The pier moves four times as far as the clock. Run `python -m lab run portico` and `python -m tools.portico_pair` to compare the layered shot and a single-plane pan at the same instant.
 
-These are contact sheets from **decoded delivery files**, not storyboard sketches. The ten studies cover 3,600 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
+**Gullpost: [decoded frames](evidence/gullpost/sheet.jpg) · [two clocks](evidence/gullpost/paired.json).** Run `python -m lab run gullpost` and `python -m tools.gullpost_pair`. Compare the two envelopes at F180 in `build/gullpost/comparison.jpg`. One travels evenly along a curve; the other hits each buoy on a beat. The brief decides which clock is right.
+
+These are contact sheets from **decoded delivery files**, not storyboard sketches. The eleven studies cover 3,960 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
 
 ## Run a study
 
@@ -66,7 +69,7 @@ Change `open_at` in [the camera brief](briefs/aperture.json) from 57 to 73. Now 
 
 ## What is verified?
 
-Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these ten studies. The musical picture and score had separate authoring passes. **Python, Pillow, NumPy and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The ten renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
+Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these eleven studies. The musical picture and score had separate authoring passes. **Python, Pillow, NumPy and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The eleven renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
 
 The runner checks rational presentation times, dimensions, stream origins, duration, colour tags and a full RGB decode. Each profile adds its own physical observation. For example, Resonance checks 2,880 flower states against 21 audio attacks, with zero measured sample lag on this build. No adjacent decoded RGB checksums matched. That is not proof of perfect motion or audience comprehension. Different encoders can produce different file hashes.
 
