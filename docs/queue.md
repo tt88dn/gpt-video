@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| Two comets leave three fading echoes as they turn across a night sky | Track each bright head independently. Match the positions and brightness ranks of its echoes to that same head’s decoded history at three different ages. Allow a distinct, declared afterglow schedule. | Exchange two echo ages without moving any dots. The trail silhouette, dot count, total light, leading head and fading palette remain intact. Missing history at the start or an obscured echo is not evidence of a correct lag. |
+| Two theatre curtains rise on separate cords with moving pulleys | Track the visible counterweights, upper guides and travelling sheaves. Measure both free spans around each moving sheave and the independent return leg. Check each cord's total routed length across travel, pause and reversal. | Offset the two counterweights equally in opposite directions for a few frames. Combined cord length, curtain symmetry and endpoint positions all still pass, but each individual cord changes length. Hidden guides or ambiguous routing must block approval. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.

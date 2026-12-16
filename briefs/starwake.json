@@ -1,0 +1,9 @@
+{
+  "id": "starwake",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "frames": 240,
+  "audio": false,
+  "afterglow": "short"
+}

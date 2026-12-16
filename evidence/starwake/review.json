@@ -1,0 +1,15 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "starwake",
+  "controls": "The sun swap changes only F118 through F122. The moon swap changes F167 alone. Every change exactly exchanges two 32 by 32 crops of both RGB and native Y. At F120 the frame luma sum stays 97,130,889. Neither brightness error affects the opposite dial. All six visibility or count challenges are unverified, not successful age readings.",
+  "cross_check": "Independent check on the native limited-range Y plane of the short, long, sun-swap and moon-swap files. Threshold Y > 223 per dial. Require a unique component above 760 pixels, 36 by 36. Take the median of a 6 by 6 window at each recorded head position after the specified delay. Short: 456, 432 and 408 samples with Y ranges 193 to 195, 148 to 149 and 102 to 103. Long: 448, 416 and 384 samples at 194 to 195, 147 to 149 and 101 to 102. No reversals in either approved delivery. Only the five sun frames read 102, 149, 195 and the single moon frame 103, 148, 194 in the two controls.",
+  "limits": "Fixed printed twin dials. Only the measured head cores, collars and labelled echo stamps are checked. No inference before F0, no tracking through loss of visibility, no certification of continuous tail geometry, physical light output or arbitrary footage.",
+  "observation": "The sun and moon comets start without stamps. Each trail gains one hourglass at a time. At F120 both white heads reach the tops of their dials together; a longer trail spreads the stamps farther apart. The faulty sun trail has its brightest stamp at the back. The same reversal is visible on the moon trail at F167.",
+  "paired_sha256": "86885c54f774791c186897165f493948b48df7b1aec898de1eb9c73398e860b4",
+  "proof_sha256": "96e4e11f39f0f7f64865ca7fc25a512d4623fe1956cbcd39556a033b554bdabc",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-17",
+  "review_type": "Agent inspection of both eight-frame decoded sheets and the labelled F120 and F167 decoded crops. Silent test. No human real-time playback review.",
+  "reviewed_sheets": true,
+  "transfer_check": "Re-encoded the original and five-frame sun exchange with libx264 fast, two threads, CRF 24 and 4:2:0 at the original dimensions and cadence. The first unresolved head occurred at sun F1 in both. The paired reader returned unknown with 234 and 150 unreadable frames respectively. A second-generation encode is not covered by the approved master."
+}
