@@ -1,0 +1,125 @@
+{
+  "audio": null,
+  "case": "tintango",
+  "inputs_sha256": {
+    "briefs/tintango.json": "59013c78d882a8e982c40c82bd0be47009a9ab3afe8f602e46ccc1a9fc089566",
+    "lab/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/__main__.py": "f5466946225d82bd4511482f36c2cf5ff5e7477949fac3b08909d8295d3dbce4",
+    "lab/cases/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/cases/tintango.py": "a807574184bae684b2ac8ea85c7868025b9e083503a8ac90d90370de099f2f73",
+    "lab/challenges.py": "985fe77ef3ca979aeb08181f5ad352df546f78c0befaf29b950ad13a9ad5b9ed",
+    "lab/core.py": "946692604735fc843d9a9d4ef86005c25e4cc61deaf7e3f5521c2580437672c6",
+    "lab/motion/requirements.txt": "ac5965b24e190ce78acb925a8a0aebbe0ea29fc038c5abe33bc49c4370ed08fe",
+    "lab/paint.py": "f2c45e1970571857e0aa7b0b77c6b492c9885ef2f18094b42b7c1a9a82faa11b",
+    "lab/quality.py": "cb90a19f1ccb067e00f3b43626dae296c54f15e43873354936f0969866468462",
+    "lab/scenes/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/scenes/tintango.py": "1b5a9995b7e83c74cabd8dc33c298e6b4cc5ccaedc3673db78058ee07c8124de",
+    "requirements.txt": "a509c49afed3ace9d354d2661e03c151c762d6c300da77c3c3b354be6a364615",
+    "skills/tintango/SKILL.md": "7468fab7bfb6d20876c5c1cf61dfaf2961719231762bec20e1ee0a94d2ceb11a",
+    "tools/tintango_pair.py": "4c917c273d6dd04403b4f56fd24e5ab250a30cff3736fd36eb871fd42f750334"
+  },
+  "media_bytes": 1261156,
+  "media_sha256": "901cb5f1c27f58bcea6f252419ac4608d69eb64beb14daa8b32ef22577007f6d",
+  "negative_control": {
+    "mutation": "reverse only a moving 48 x 48 px interior patch on F73 to F77",
+    "reason": "wrong_order F73: 100",
+    "rejected": true
+  },
+  "picture": {
+    "adjacent_crc_matches": 0,
+    "contact_sheet_frames": [
+      0,
+      43,
+      75,
+      103,
+      150,
+      193,
+      225,
+      299
+    ],
+    "frames_tested": 300,
+    "measurements": {
+      "checker_strips": 600,
+      "frames": 300,
+      "front": "coral",
+      "group_order": [
+        "board",
+        "coral",
+        "lagoon",
+        "overlap"
+      ],
+      "library": "opencv-python-headless 4.13.0.92",
+      "max_board_or_single_error": 13.0,
+      "max_mean_overlap_error": 1.567,
+      "max_overlap_error": 6.52,
+      "max_phase_px": 0,
+      "max_rim_px": 0,
+      "min_order_separation": 77.76,
+      "minimum_dark_light": [
+        [
+          2176,
+          2176
+        ],
+        [
+          839,
+          823
+        ],
+        [
+          1003,
+          1019
+        ],
+        [
+          214,
+          214
+        ]
+      ],
+      "minimum_per_frame_per_tile_colour": 120,
+      "observed_rims": 600,
+      "opencv": "4.13.0",
+      "overlap_tolerance": 10,
+      "reversed_samples": 0,
+      "rgb_channel_tolerance": 15,
+      "sample_stride_px": 5,
+      "sampled_chips": 1200,
+      "samples_dark_light": [
+        [
+          874808,
+          875020
+        ],
+        [
+          461728,
+          462358
+        ],
+        [
+          512335,
+          511984
+        ],
+        [
+          189644,
+          189644
+        ]
+      ]
+    }
+  },
+  "schema": 1,
+  "sheet_sha256": "192cbec54f2bea673d64ee1d746fa264a61e07e2429ba1f987ac5af33d74f9a8",
+  "streams": {
+    "audio": null,
+    "color": "BT.709 limited",
+    "exact_pts": 300,
+    "fps": 60,
+    "frames": 300,
+    "height": 1080,
+    "sar": "1:1",
+    "seconds": 5.0,
+    "start_pts": 0,
+    "video": "H.264 yuv420p",
+    "width": 1920
+  },
+  "toolchain": {
+    "ffmpeg": "7.1.6-0+deb13u1",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "python": "3.12.16"
+  }
+}

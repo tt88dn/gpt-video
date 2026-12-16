@@ -2,7 +2,7 @@
 
 **A video skill earns its place by rendering a scene and catching a deliberately bad version.**
 
-Thirty-five original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
+Thirty-six original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
 
 | Study | What happens | What the test caught |
 |---|---|---|
@@ -41,6 +41,7 @@ Thirty-five original, editable studies. No borrowed footage, font downloads, sam
 | [Windrose](skills/windrose/SKILL.md) · [proof](evidence/windrose/proof.json) | A flower rides on a red paper kite above the tea terraces. 5 s · landscape · silent. | [The flower slid left](evidence/windrose/comparison.jpg) for five frames. It landed closer to the average of the four studs, but farther from the actual centre. |
 | [Nightleaf](skills/nightleaf/SKILL.md) · [proof](evidence/nightleaf/proof.json) | A paper forest slides across an owl in a pop-up book. 5 s · landscape · silent. | [An eye on the wrong side](evidence/nightleaf/comparison.jpg). The two windows, ink area, bounding box and centre still agree. |
 | [Turnover](skills/turnover/SKILL.md) · [proof](evidence/turnover/proof.json) | A stadium scoreboard rolls from 099 to 100 and back. 5 s · landscape · silent. | [The left digit changes early](evidence/turnover/comparison.jpg). The counter flashes 199 even though each wheel travels exactly 560 px and returns to the right stop. |
+| [Tintango](skills/tintango/SKILL.md) · [proof](evidence/tintango/proof.json) | Two translucent paddles trade places over a moving checkerboard. 5 s · landscape · silent. | [A square of the wrong mixture](evidence/tintango/comparison.jpg) moved through the crossing for five frames. Both rims and all uncovered colours were unchanged. |
 
 <table><tr>
 <td width="25%"><a href="evidence/seedling/sheet.jpg"><img src="evidence/seedling/sheet.jpg" alt="Droplet misses a sad planter, then a second drop makes the flower bloom"></a></td>
@@ -119,7 +120,9 @@ Thirty-five original, editable studies. No borrowed footage, font downloads, sam
 
 **Turnover: [locked wheels](evidence/turnover/sheet.jpg) · [staggered wheels](evidence/turnover/alternate.jpg) · [decoded trace](evidence/turnover/paired.json) · [carry and borrow](docs/complex-motion.md#turnover-when-does-the-score-change).** Run `python -m lab run turnover` and `python -m tools.turnover_pair`. At F69 the pink handle points in the same direction in both crops, but the hundreds wheel is 228 px ahead in one. The second pair shows a single bad frame on the way back. The staggered version moves the units first by design, under a different brief.
 
-These are contact sheets from **decoded delivery files**, not storyboard sketches. The thirty-five studies cover 11,452 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
+**Tintango: [coral in front](evidence/tintango/sheet.jpg) · [lagoon in front](evidence/tintango/alternate.jpg) · [paired results](evidence/tintango/paired.json) · [checking the mix](docs/complex-motion.md#tintango-which-gel-is-in-front).** Run `python -m lab run tintango` and `python -m tools.tintango_pair`. Look inside the pale square at F75. A patch of blue travels to the right even though the red gel is in front. The average colour in the overlap shifts by less than two levels per channel.
+
+These are contact sheets from **decoded delivery files**, not storyboard sketches. The thirty-six studies cover 11,752 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
 
 ## Run a study
 
@@ -134,7 +137,7 @@ python -m lab run resonance
 python -m lab audit resonance --local
 ```
 
-The second requirements file pins OpenCV for Bloomwork, Stillwater, Sidekick, Highwire, Inkfold, Crosslight, Umbra, Wayfinder, Upstage, Hedgerow, Heartline, Skybraid, Seaglass, Overtone, Inkfall, Fanlight, Daybeam, Windrose, Nightleaf, Turnover and the full test suite. It is not needed to audit existing receipts or run the other fifteen studies. Keep the optional human-footage environment separate.
+The second requirements file pins OpenCV for Bloomwork, Stillwater, Sidekick, Highwire, Inkfold, Crosslight, Umbra, Wayfinder, Upstage, Hedgerow, Heartline, Skybraid, Seaglass, Overtone, Inkfall, Fanlight, Daybeam, Windrose, Nightleaf, Turnover, Tintango and the full test suite. It is not needed to audit existing receipts or run the other fifteen studies. Keep the optional human-footage environment separate.
 
 Open **`build/resonance/resonance.mp4`**. The same folder contains `sheet.jpg` and `proof.json`. A rerun replaces that case's local outputs only after its checks pass. It does not update the repository's reviewed evidence.
 
@@ -150,7 +153,7 @@ Change `open_at` in [the camera brief](briefs/aperture.json) from 57 to 73. Now 
 
 ## What is verified?
 
-Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these thirty-five studies. The two musical studies used separate visual and audio authoring passes. **Python, Pillow, NumPy, OpenCV and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The thirty-five renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
+Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these thirty-six studies. The two musical studies used separate visual and audio authoring passes. **Python, Pillow, NumPy, OpenCV and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The thirty-six renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
 
 The runner checks rational presentation times, dimensions, stream origins, duration, colour tags and a full RGB decode. Each profile adds its own physical observation. For example, Resonance checks 2,880 flower states against 21 audio attacks, with zero measured sample lag on this build. No adjacent decoded RGB checksums matched. That is not proof of perfect motion or audience comprehension. Different encoders can produce different file hashes.
 

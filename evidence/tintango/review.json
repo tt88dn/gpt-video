@@ -1,0 +1,26 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "tintango",
+  "controls": "A turquoise square moves to the right only on F73 to F77. The dark tile on the way back shows one blue flash on F225. The half-strength patch looks grey, not like either approved mix. Separate black covers interrupt the upper left rim and the coral lamp for one frame.",
+  "cross_check": "Independent spot check on decoded YUV420 planes, not the RGB lattice. Average 8 by 8 luma pixels and corresponding chroma at x990, y550. Predict each order from 60 percent of the corresponding lamp and 40 percent of the rear-only reading 200 pixels above or below. With max-channel error below 6, each original matched all 300 frames, the two changes matched the opposite order on F73 to F77 or F225 only, and the half-strength patch matched neither at F75 (closest error 25).",
+  "histogram_control": {
+    "changed_pixels": 4608,
+    "media_sha256": "96cb69b599716140b2ae78af47ef607bd5b3a8a6f0954e000e2dee1638493fb6",
+    "method": "Use FFmpeg swaprect=48:48:970:522:1070:522:enable='eq(n,75)' with the same lossless settings as the other controls. The two patches sit on opposite checker tones inside the overlap. Decoded RGB was an exact permutation of these two squares; all remaining pixels in all 300 frames were identical.",
+    "result": "unknown: unresolved overlap F75",
+    "unchanged_rgb_sums_x664_to_1255_y454_to_623": [
+      17873259,
+      10913847,
+      10777231
+    ]
+  },
+  "limits": "Fixed-view, two flat 60 percent code-value layers. No claims about physical filters, subpixel edges, excluded junctions, motion between frames, decorations, colour management on other displays or unsampled pixels.",
+  "observation": "Against the moving dark and cream squares, the crossing grows from a narrow strip to a broad band before the paddles part again. The coral brief stays warm in the middle and the lagoon brief stays blue. The upper and lower controls stay attached as they cross.",
+  "paired_sha256": "ebeb2b862fafda0812f94ab51eeae145269bc704c39345014f42780fb8e7b09f",
+  "proof_sha256": "bf3f583377d4ba2b0e92cdfe2078f5683cbfc6745907f6f8d37b3a10d1e01782",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-17",
+  "review_type": "Agent inspection of both decoded sheets and the comparison, original every 20 frames plus F299, original and altered interior crops F72 to F78, return control F222 to F228, rim and reference controls F74 to F76. Silent. No human real-time playback or audience test.",
+  "reviewed_sheets": true,
+  "transfer_check": "A second libx264 encode (fast, CRF 24, two threads, yuv420p) made 12 frames unobservable in the original and 17 in the moving-patch control. Three altered frames remained identifiable as reversed (F75 to F77). Neither transcode qualifies as a pass."
+}
