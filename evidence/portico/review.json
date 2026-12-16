@@ -1,0 +1,21 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "portico",
+  "controls": "A rigid 2 px/frame pan passed as a mural but failed the loggia. Each of its 933,120,000 decoded YUV samples matched a cyclic shift of the opening image. A separate wrong-order composite exposed a 28 px strip of red at F157 with the two tracked rims left in place.",
+  "edit_control": {
+    "change": "Change only depth_ratio from 4 to 1 in an isolated copy.",
+    "new_control_rejected": "harbour light occlusion mismatch at F150: 0.00 vs 40.00 px",
+    "new_measured_ratio": 1.00006,
+    "new_media_sha256": "206be28136239400d5dfe8b1580e269bfdc2e4b8ff87af272c378a75a350c19e",
+    "original_rejected": "The old MP4 moved at 4.001:1 instead of the requested 1:1.",
+    "stale_receipt_rejected": true
+  },
+  "limitation": "Two illustrated planes under a lateral track, not a measured lens or reconstructed city. The light test samples nine horizontal rows through its centre, not the full lens area. The review uses sampled pictures and decoded measurements, not an audience test.",
+  "observation": "A citrus leaf grazed the clock in the first pass. Lowering the foliage kept the full dial clear and reduced the maximum clock path error from 0.7000 to 0.3431 px. The pier passes the red light from right to left. The measured centre band disappears at F107 and returns at F207.",
+  "paired_sha256": "01c0b0b472923273e1b826d42cc302e00dadaf2d0bda16a1df26abbd93af3851",
+  "proof_sha256": "7ab6f8ffeb763fc6feab0ea04d895f6053a18796d3cb367c5709cf6edde7915b",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-16",
+  "review_type": "Agent inspection of the eight decoded frames, 50 further ordered samples at six-frame spacing, the F157 comparison and the mural sheet. Automated measurements cover all 300 samples of each pass.",
+  "reviewed_sheets": true
+}

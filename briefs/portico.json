@@ -1,0 +1,9 @@
+{
+  "id": "portico",
+  "width": 1920,
+  "height": 1080,
+  "frames": 300,
+  "fps": 60,
+  "audio": false,
+  "depth_ratio": 4
+}

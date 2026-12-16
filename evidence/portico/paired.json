@@ -1,0 +1,78 @@
+{
+  "comparison_sha256": "ae7c7c36bc32a43e339bb3d529cf7c7bedca85b0b72296560ee29ca931c12efc",
+  "cyclic_shift_yuv_samples_matched": 933120000,
+  "flat_as_loggia": "depth mismatch: foreground tracked 598.00 px, clock 598.00 px, ratio 1.000:1 instead of 4:1",
+  "flat_as_mural": {
+    "adjacent_crc_matches": 0,
+    "contact_sheet_frames": [
+      0,
+      80,
+      95,
+      109,
+      157,
+      205,
+      220,
+      299
+    ],
+    "frames_tested": 300,
+    "measurements": {
+      "expected_ratio": 1,
+      "far_travel_px": 598.0,
+      "fully_hidden_frames": 0,
+      "fully_hidden_range": [],
+      "landmark_pairs": 300,
+      "lens_width_checks": 300,
+      "max_far_path_error_px": 0.2745,
+      "max_lens_centre_error_px": 0.2745,
+      "max_lens_width_error_px": 1.0,
+      "max_near_path_error_px": 0.1864,
+      "near_travel_px": 598.0,
+      "observed_ratio": 1.0,
+      "partial_entry_exit_frames": [
+        0,
+        0
+      ],
+      "relative_travel_px": 0.0
+    }
+  },
+  "flat_sha256": "54ca4d93785bc274ca3417c3d180d0032852961cea42e274f544e34ed7d85e85",
+  "occlusion_leak_rejected": "harbour light occlusion mismatch at F157: 28.00 vs 0.00 px",
+  "occlusion_leak_sha256": "b03cc7ada19af4cfbd94ee5500800789199e48def493860e0accc91fedd93629",
+  "original": {
+    "adjacent_crc_matches": 0,
+    "contact_sheet_frames": [
+      0,
+      80,
+      95,
+      109,
+      157,
+      205,
+      220,
+      299
+    ],
+    "frames_tested": 300,
+    "measurements": {
+      "expected_ratio": 4,
+      "far_travel_px": 149.4804,
+      "fully_hidden_frames": 100,
+      "fully_hidden_range": [
+        107,
+        206
+      ],
+      "landmark_pairs": 300,
+      "lens_width_checks": 300,
+      "max_far_path_error_px": 0.3431,
+      "max_lens_centre_error_px": 0.7843,
+      "max_lens_width_error_px": 1.4427,
+      "max_near_path_error_px": 0.2203,
+      "near_travel_px": 598.0169,
+      "observed_ratio": 4.00064,
+      "partial_entry_exit_frames": [
+        20,
+        21
+      ],
+      "relative_travel_px": 448.5366
+    }
+  },
+  "original_sha256": "f719ab91d21852ebf0b17dd7527f5f9cb24e418e68772ea30475ef05fe143359"
+}

@@ -1,0 +1,84 @@
+{
+  "audio": null,
+  "case": "portico",
+  "inputs_sha256": {
+    "briefs/portico.json": "79df3fe67588fc4915dbe11dcac0e737a119dd5e440d9f5422ab41e09a6f3700",
+    "lab/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/__main__.py": "f5466946225d82bd4511482f36c2cf5ff5e7477949fac3b08909d8295d3dbce4",
+    "lab/cases/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/cases/portico.py": "0584a21feb4089b77d876ee7628fe2f4a32b0e9f368150f11ea96597aa09b6a8",
+    "lab/challenges.py": "985fe77ef3ca979aeb08181f5ad352df546f78c0befaf29b950ad13a9ad5b9ed",
+    "lab/core.py": "946692604735fc843d9a9d4ef86005c25e4cc61deaf7e3f5521c2580437672c6",
+    "lab/paint.py": "f2c45e1970571857e0aa7b0b77c6b492c9885ef2f18094b42b7c1a9a82faa11b",
+    "lab/quality.py": "cb90a19f1ccb067e00f3b43626dae296c54f15e43873354936f0969866468462",
+    "lab/scenes/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/scenes/portico.py": "8305e99ee606b0d3c2ad6ac93b7648fcf6b292a99ddc5d7eb5e136bc3dff3452",
+    "requirements.txt": "a509c49afed3ace9d354d2661e03c151c762d6c300da77c3c3b354be6a364615",
+    "skills/portico/SKILL.md": "08b76b724cb2908cc5aa1d124797f77b77016a0271a7636313233862e57e3c4d",
+    "tools/portico_pair.py": "40e51e6e2afc5c6e5d8a42e66eae5fe6d0bf110e7a6d8050b25e864e186b09e3"
+  },
+  "media_bytes": 3041349,
+  "media_sha256": "f719ab91d21852ebf0b17dd7527f5f9cb24e418e68772ea30475ef05fe143359",
+  "negative_control": {
+    "mutation": "pan a single painted plane left 2 px per frame",
+    "reason": "depth mismatch: foreground tracked 598.00 px, clock 598.00 px, ratio 1.000:1 instead of 4:1",
+    "rejected": true
+  },
+  "picture": {
+    "adjacent_crc_matches": 0,
+    "contact_sheet_frames": [
+      0,
+      80,
+      95,
+      109,
+      157,
+      205,
+      220,
+      299
+    ],
+    "frames_tested": 300,
+    "measurements": {
+      "expected_ratio": 4,
+      "far_travel_px": 149.4804,
+      "fully_hidden_frames": 100,
+      "fully_hidden_range": [
+        107,
+        206
+      ],
+      "landmark_pairs": 300,
+      "lens_width_checks": 300,
+      "max_far_path_error_px": 0.3431,
+      "max_lens_centre_error_px": 0.7843,
+      "max_lens_width_error_px": 1.4427,
+      "max_near_path_error_px": 0.2203,
+      "near_travel_px": 598.0169,
+      "observed_ratio": 4.00064,
+      "partial_entry_exit_frames": [
+        20,
+        21
+      ],
+      "relative_travel_px": 448.5366
+    }
+  },
+  "schema": 1,
+  "sheet_sha256": "9c4e5d75fba0ef0b091ef34a7e1263d48b653860c0b23fdc1d3971e336fe6d4b",
+  "streams": {
+    "audio": null,
+    "color": "BT.709 limited",
+    "exact_pts": 300,
+    "fps": 60,
+    "frames": 300,
+    "height": 1080,
+    "sar": "1:1",
+    "seconds": 5.0,
+    "start_pts": 0,
+    "video": "H.264 yuv420p",
+    "width": 1920
+  },
+  "toolchain": {
+    "ffmpeg": "7.1.6-0+deb13u1",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "python": "3.12.16"
+  }
+}
