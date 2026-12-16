@@ -1,0 +1,13 @@
+{
+  "id": "glowplay",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "frames": 240,
+  "audio": false,
+  "setup": "two registered front elevations",
+  "source": "one point",
+  "mask_to_paper": 180,
+  "lamp_to_mask": 180,
+  "moon_ear": "left"
+}

@@ -1,0 +1,18 @@
+{
+  "case": "glowplay",
+  "review_date": "2026-12-17",
+  "authoring_model": "gpt-6.3-astra",
+  "reasoning_effort": "persistent",
+  "reviewed_sheets": true,
+  "proof_sha256": "fe9833a826ee1e90535d13500a5d1fff15eb5c58dec351b585dcb59676ae2d30",
+  "paired_sha256": "436d3a4ed1ca1e55f39f679bbf32a214921f7e766d0d74a9be9f624664f6a1c2",
+  "review_type": "Agent inspection of the eight-view decoded sheets and the three paired F120 crops. Programmatic checks on all 240 frames per file; not a claim of human playback at speed.",
+  "observation": "The moon shines through the left ear of the glove, then its larger shadow. In the middle row it moves to the other ear on paper alone; the crown outlines and spacing still agree. In the lower row the moon is on the right in both views, and the shadow is smaller. That is an intentional change, not a correspondence fault.",
+  "method": "Two co-registered front elevations. Read the moving lamp centre, separate the crescent and star openings, and fit the outside of each cap independently of the opening centroid. Apply fixed sampling phases before projection. Depth, parallel planes and the single source are part of the brief, not inferred from pixels.",
+  "checks": "Both native files pass and both fail their own challenges. At F120, moon error changes from 0.145322 px to 304.056451 px while wrist error stays at 0.112985 px. The decoded glove readings, projected cuff and segmented ink count match on 240/240 frames. The named test rejects both tips at F118–122, where an unordered test still passes. A separate 12 px cuff offset fails only at F120. Six covers, two stars and a second lamp each block approval at F120.",
+  "independent_check": "The exchange is an exact permutation of luma samples in each of five frames. All 10,368,000 decoded Y samples were checked, including outside the two exchange rectangles. The number of changed samples at F120 was 10,606. A separate inverse-depth test recovers each glove point from a ray divided at the stated depth.",
+  "transfer": "At CRF 24 the clean transfer loses F148, F184 and F238 and is not approved. The altered transfer loses five unrelated readings but still fails both tips on all five swapped frames. The comparison tool reports missing and contradicted observations separately.",
+  "limits": "Tests a planar, identifiable puppet on a registered rig. Not human anatomy, hand pose recovery in the wild, shadows in depth, penumbra estimation, or an inference of real lamp distance from a single projection.",
+  "rebuild": "A clean source export reproduced the native MP4, contact sheet and proof byte for byte.",
+  "aperture_cross_check": "Separate offline check with scipy.ndimage.label 1.17.0 (4-connectivity), not required by the verifier. For all three hash-matched files, use only the original left and right glove centres and lamp from observations. Project the original centres at each declared distance. Round to nearest pixel and take a square with half-open offsets [-h,h), h=floor(27 times local magnification). Count the largest connected patch with native limited Y > 155 in each square and divide by magnification squared. Compare which opening is smaller on each board. The orders disagree only at F118–122 of the exchanged file. At F120 the original gives glove [392,655] and paper [411.25,676], the swap reverses only the paper pair, and the alternate gives glove [652,399] and paper [680,416]. This checks identity contrast without using the measured paper centres. It is not an independent camera calibration."
+}

@@ -1,0 +1,88 @@
+{
+  "audio": null,
+  "case": "glowplay",
+  "inputs_sha256": {
+    "briefs/glowplay.json": "ecb817c9ef380bce592c8144b1c9e9cc231e332bbd7c380949a1086fde4d2138",
+    "lab/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/__main__.py": "f5466946225d82bd4511482f36c2cf5ff5e7477949fac3b08909d8295d3dbce4",
+    "lab/cases/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/cases/glowplay.py": "a33ffa37f2b86a5de818a4a0447b593886ca8c5255941327944e841123441e06",
+    "lab/challenges.py": "985fe77ef3ca979aeb08181f5ad352df546f78c0befaf29b950ad13a9ad5b9ed",
+    "lab/core.py": "946692604735fc843d9a9d4ef86005c25e4cc61deaf7e3f5521c2580437672c6",
+    "lab/motion/requirements.txt": "ac5965b24e190ce78acb925a8a0aebbe0ea29fc038c5abe33bc49c4370ed08fe",
+    "lab/paint.py": "f2c45e1970571857e0aa7b0b77c6b492c9885ef2f18094b42b7c1a9a82faa11b",
+    "lab/quality.py": "cb90a19f1ccb067e00f3b43626dae296c54f15e43873354936f0969866468462",
+    "lab/scenes/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/scenes/glowplay.py": "0d3922af95d451277dae791637161f8f0de9651b685bdd982a8868a54507c613",
+    "requirements.txt": "a509c49afed3ace9d354d2661e03c151c762d6c300da77c3c3b354be6a364615",
+    "skills/glowplay/SKILL.md": "102ed190169487c3acee64643867f056c3a7f3efe567da0e8681658d9508fd8c",
+    "tools/glowplay_pair.py": "b3506e5233f6a788c4938c11da079c434bc619ad4a048f7365125b968ab7fd9d"
+  },
+  "media_bytes": 1532753,
+  "media_sha256": "5adbd57d57643381b5096c722d905e90b3da6f501c4f99fd1e338c709daa3705",
+  "negative_control": {
+    "mutation": "exchange the projected moon and star punches at F118-122",
+    "reason": "moon projection F118",
+    "rejected": true
+  },
+  "picture": {
+    "adjacent_crc_matches": 0,
+    "contact_sheet_frames": [
+      0,
+      35,
+      60,
+      96,
+      120,
+      151,
+      180,
+      239
+    ],
+    "frames_tested": 240,
+    "measurements": {
+      "cap_arcs": 960,
+      "cuff_holes": 480,
+      "lamps": 240,
+      "library": "opencv-python-headless 4.13.0.92",
+      "limits_px": {
+        "lamp": 0.0,
+        "moon": 2.0,
+        "pose": 1.5,
+        "star": 2.0,
+        "wrist": 1.6
+      },
+      "magnification": 2.0,
+      "opencv": "4.13.0",
+      "peaks_px": {
+        "lamp": 0.0,
+        "moon": 1.057864,
+        "pose": 0.607143,
+        "star": 1.03599,
+        "unordered": 1.057864,
+        "wrist": 0.988473
+      },
+      "pose_checks": 8,
+      "registration_studs": 1920
+    }
+  },
+  "schema": 1,
+  "sheet_sha256": "08c0fdb920d3544815100a734f4b3564ffb06d6868f32134c7bc6f2cd1b79161",
+  "streams": {
+    "audio": null,
+    "color": "BT.709 limited",
+    "exact_pts": 240,
+    "fps": 60,
+    "frames": 240,
+    "height": 1080,
+    "sar": "1:1",
+    "seconds": 4.0,
+    "start_pts": 0,
+    "video": "H.264 yuv420p",
+    "width": 1920
+  },
+  "toolchain": {
+    "ffmpeg": "7.1.6-0+deb13u1",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "python": "3.12.16"
+  }
+}

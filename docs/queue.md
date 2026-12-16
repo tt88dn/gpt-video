@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| A shadow puppet waves through a moving fan of light | Read the lamp, the wrist, two fingertips and their projected shadow tips on a ruled screen. Change the lamp distance in the alternate. | Interchange two fingertip projections for one beat. The wrist and total shadow area remain right. If a tip is hidden, the screen is not registered or the light is not a single source, leave that part unverified. |
+| A squash-and-stretch jelly toy rebounds in two views | Use simultaneous calibrated front and side orthographic elevations of an axis-aligned ellipsoid. Recover all three radii and test the prescribed volume through landing. Approve a second squash depth. | A one-frame depth pop preserves the front silhouette, both centres and the landing time. A missing side view, ambiguous correspondence, unknown axis orientation or inconsistent heights leaves volume unverified. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.
