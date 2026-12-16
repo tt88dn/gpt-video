@@ -1,0 +1,11 @@
+{
+  "id": "crosslight",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "frames": 300,
+  "audio": false,
+  "first": "coral",
+  "cross_at": 150,
+  "half_pull": 66
+}

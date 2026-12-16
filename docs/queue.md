@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| Rack focus between two moving subjects | Locate each subject independently of its detail pattern. Measure local edge spread against a calibrated blur ladder, with an intentional crossing where both are equally soft. | Exchanging the near and far focus curves can preserve overall sharpness but draw attention to the wrong subject. Covering a required edge should block the reading. |
+| Two coloured lights casting moving shadows | Track the two visible light sources and a moving cutout independently. Project its silhouette onto a flat receiver from each light, including intentional overlap. | Exchanging the shadow colours can preserve total dark area and both silhouettes. A missing light reference should block approval, not become an inferred trajectory. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.

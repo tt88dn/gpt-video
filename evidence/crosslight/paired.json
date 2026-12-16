@@ -1,0 +1,120 @@
+{
+  "comparison_sha256": "958707571db212aee75d158f4fa716a1412f9076b1915cdbb0b10fa9f94d8b3c",
+  "cross_at": 150,
+  "edge": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      150
+    ],
+    "frames": 300,
+    "media_sha256": "125c5828072a14628d83e58628389128652c2f3172d1951e7612fb23256270c4",
+    "reason": "unknown: obstructed stripe F150",
+    "status": "unknown",
+    "unknown_frames": [
+      150
+    ]
+  },
+  "lamp": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      150
+    ],
+    "frames": 300,
+    "media_sha256": "e3b7af436cf840f4ecadfa287ae63704a5e9bcd7728f1f553a591ae137647e03",
+    "reason": "unknown: coral lamp hidden or ambiguous F150",
+    "status": "unknown",
+    "unknown_frames": [
+      150
+    ]
+  },
+  "limits": {
+    "cross_gap_px": 0.25,
+    "focus_sigma_px": 0.65,
+    "path_px": 1.25,
+    "subject_sigma_px": 0.4
+  },
+  "original": {
+    "adjacent_matches": 0,
+    "frames": 300,
+    "inset_laplacian_energy": {
+      "48": 6435693,
+      "49": 5967677,
+      "50": 6166657,
+      "51": 5974703,
+      "52": 6576495
+    },
+    "media_sha256": "a271625025960731017b98f83d3e48070c9c45401649fe87784e76e4cf9f3690",
+    "misses": {
+      "cross_gap_px": [],
+      "focus_sigma_px": [],
+      "path_px": [],
+      "subject_sigma_px": []
+    },
+    "sigma_px_at_cross": [
+      4.5373,
+      4.50014
+    ],
+    "sigma_px_at_f50": [
+      1.02872,
+      8.18204
+    ],
+    "status": "pass"
+  },
+  "subject_order": [
+    "coral",
+    "jade"
+  ],
+  "swap": {
+    "adjacent_matches": 0,
+    "affected_profiles": 60,
+    "changed_frames": [
+      48,
+      49,
+      50,
+      51,
+      52
+    ],
+    "exactly_swapped_insets": 10,
+    "frames": 300,
+    "inset_laplacian_energy": {
+      "48": 6435693,
+      "49": 5967677,
+      "50": 6166657,
+      "51": 5974703,
+      "52": 6576495
+    },
+    "max_error_px": 7.40378,
+    "media_sha256": "427d2ca4c06aa41c73c82fd75d1038afc71d8037880918e9953ff3a015dd445b",
+    "min_error_px": 6.91893,
+    "misses": {
+      "cross_gap_px": [],
+      "focus_sigma_px": [
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "path_px": [],
+      "subject_sigma_px": [
+        48,
+        49,
+        50,
+        51,
+        52
+      ]
+    },
+    "reason": "focus_sigma_px F48: 7.196 > 0.65",
+    "sigma_px_at_cross": [
+      4.5373,
+      4.50014
+    ],
+    "sigma_px_at_f50": [
+      8.18216,
+      1.02872
+    ],
+    "status": "reject",
+    "unchanged_lamp_centres": 600,
+    "worst_aggregate_change_px": 0.001244
+  }
+}

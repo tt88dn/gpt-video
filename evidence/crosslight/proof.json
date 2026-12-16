@@ -1,0 +1,172 @@
+{
+  "audio": null,
+  "case": "crosslight",
+  "inputs_sha256": {
+    "briefs/crosslight.json": "56e429972b51b5571a2c3315ed26326a20a274a1a021515328c4ac8b0b3f7fc7",
+    "lab/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/__main__.py": "f5466946225d82bd4511482f36c2cf5ff5e7477949fac3b08909d8295d3dbce4",
+    "lab/cases/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/cases/crosslight.py": "140dff4e98b9f1e7d2f095e4c6fba3c2a912f5e81625cbb47d418565f015b848",
+    "lab/challenges.py": "985fe77ef3ca979aeb08181f5ad352df546f78c0befaf29b950ad13a9ad5b9ed",
+    "lab/core.py": "946692604735fc843d9a9d4ef86005c25e4cc61deaf7e3f5521c2580437672c6",
+    "lab/motion/requirements.txt": "ac5965b24e190ce78acb925a8a0aebbe0ea29fc038c5abe33bc49c4370ed08fe",
+    "lab/paint.py": "f2c45e1970571857e0aa7b0b77c6b492c9885ef2f18094b42b7c1a9a82faa11b",
+    "lab/quality.py": "cb90a19f1ccb067e00f3b43626dae296c54f15e43873354936f0969866468462",
+    "lab/scenes/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/scenes/crosslight.py": "86da8c3e35cb3804811c7778c612877b41db5e584c4fce1a4484d02cc61c2227",
+    "requirements.txt": "a509c49afed3ace9d354d2661e03c151c762d6c300da77c3c3b354be6a364615",
+    "skills/crosslight/SKILL.md": "dcd589e3cdcbf41e91f2624bc0ac26f1b253cb7471082dd54236a991835d9103",
+    "tools/crosslight_pair.py": "b30dc0ee48d687fc2f1799d97509224c4c353067084f57e1334b381355c09e98"
+  },
+  "media_bytes": 860471,
+  "media_sha256": "a271625025960731017b98f83d3e48070c9c45401649fe87784e76e4cf9f3690",
+  "negative_control": {
+    "mutation": "exchange only the glass panels at F48-52",
+    "reason": "focus_sigma_px F48: 7.196 > 0.65",
+    "rejected": true
+  },
+  "picture": {
+    "adjacent_crc_matches": 0,
+    "contact_sheet_frames": [
+      0,
+      50,
+      84,
+      117,
+      150,
+      183,
+      216,
+      299
+    ],
+    "frames_tested": 300,
+    "measurements": {
+      "calibration": {
+        "phases_px": [
+          -0.5,
+          -0.25,
+          0.0,
+          0.25,
+          0.5
+        ],
+        "recovered_mean_sigma_px": [
+          1.06241,
+          1.57172,
+          2.06018,
+          3.02792,
+          4.02743,
+          4.48281,
+          5.02047,
+          6.01136,
+          7.0157,
+          8.01354
+        ],
+        "sigma_px": [
+          0.95,
+          1.5,
+          2.0,
+          3.0,
+          4.0,
+          4.475,
+          5.0,
+          6.0,
+          7.0,
+          8.0
+        ],
+        "worst_error_px": 0.16565
+      },
+      "edges": 1200,
+      "lamps": 600,
+      "library": "opencv-python-headless 4.13.0.92",
+      "limits": {
+        "cross_gap_px": 0.25,
+        "focus_sigma_px": 0.65,
+        "path_px": 1.25,
+        "subject_sigma_px": 0.4
+      },
+      "lower_quantiles": [
+        0.1,
+        0.15,
+        0.2,
+        0.25
+      ],
+      "maxima": {
+        "cross_gap_px": 0.03716,
+        "focus_sigma_px": 0.5034,
+        "path_px": 0.94141,
+        "subject_sigma_px": 0.33515
+      },
+      "mean_sigma_px": {
+        "0": [
+          1.01939,
+          7.94279
+        ],
+        "117": [
+          2.03403,
+          7.08944
+        ],
+        "150": [
+          4.5373,
+          4.50014
+        ],
+        "183": [
+          7.06566,
+          2.09897
+        ],
+        "216": [
+          7.94125,
+          1.06359
+        ],
+        "299": [
+          7.96021,
+          1.06737
+        ],
+        "50": [
+          1.02872,
+          8.18204
+        ],
+        "84": [
+          1.0411,
+          8.07871
+        ]
+      },
+      "opencv": "4.13.0",
+      "profiles": 3600,
+      "sigma_divisors": [
+        2.56310313,
+        2.07286678,
+        1.68324247,
+        1.3489795
+      ],
+      "subjects": [
+        "coral",
+        "jade"
+      ],
+      "worst_frames": {
+        "cross_gap_px": 150,
+        "focus_sigma_px": 87,
+        "path_px": 94,
+        "subject_sigma_px": 89
+      }
+    }
+  },
+  "schema": 1,
+  "sheet_sha256": "c3212b3018b4532ae1868033ee819e6b773673f859a09ed311b9fc14fb0c39a6",
+  "streams": {
+    "audio": null,
+    "color": "BT.709 limited",
+    "exact_pts": 300,
+    "fps": 60,
+    "frames": 300,
+    "height": 1080,
+    "sar": "1:1",
+    "seconds": 5.0,
+    "start_pts": 0,
+    "video": "H.264 yuv420p",
+    "width": 1920
+  },
+  "toolchain": {
+    "ffmpeg": "7.1.6-0+deb13u1",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "python": "3.12.16"
+  }
+}

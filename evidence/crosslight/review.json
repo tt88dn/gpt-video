@@ -1,0 +1,174 @@
+{
+  "alternate_render": {
+    "cross_at": 138,
+    "first": "jade",
+    "half_pull": 54,
+    "measurements": {
+      "calibration": {
+        "phases_px": [
+          -0.5,
+          -0.25,
+          0.0,
+          0.25,
+          0.5
+        ],
+        "recovered_mean_sigma_px": [
+          1.06241,
+          1.57172,
+          2.06018,
+          3.02792,
+          4.02743,
+          4.48281,
+          5.02047,
+          6.01136,
+          7.0157,
+          8.01354
+        ],
+        "sigma_px": [
+          0.95,
+          1.5,
+          2.0,
+          3.0,
+          4.0,
+          4.475,
+          5.0,
+          6.0,
+          7.0,
+          8.0
+        ],
+        "worst_error_px": 0.16565
+      },
+      "edges": 1200,
+      "lamps": 600,
+      "library": "opencv-python-headless 4.13.0.92",
+      "limits": {
+        "cross_gap_px": 0.25,
+        "focus_sigma_px": 0.65,
+        "path_px": 1.25,
+        "subject_sigma_px": 0.4
+      },
+      "lower_quantiles": [
+        0.1,
+        0.15,
+        0.2,
+        0.25
+      ],
+      "maxima": {
+        "cross_gap_px": 0.02581,
+        "focus_sigma_px": 0.5235,
+        "path_px": 0.75285,
+        "subject_sigma_px": 0.36103
+      },
+      "mean_sigma_px": {
+        "0": [
+          8.02157,
+          1.02737
+        ],
+        "111": [
+          7.00501,
+          2.11681
+        ],
+        "138": [
+          4.5724,
+          4.54658
+        ],
+        "165": [
+          2.09076,
+          7.11658
+        ],
+        "192": [
+          1.05266,
+          8.07269
+        ],
+        "299": [
+          1.07043,
+          7.9743
+        ],
+        "50": [
+          8.10341,
+          1.0297
+        ],
+        "84": [
+          8.02151,
+          1.03945
+        ]
+      },
+      "opencv": "4.13.0",
+      "profiles": 3600,
+      "sigma_divisors": [
+        2.56310313,
+        2.07286678,
+        1.68324247,
+        1.3489795
+      ],
+      "subjects": [
+        "coral",
+        "jade"
+      ],
+      "worst_frames": {
+        "cross_gap_px": 138,
+        "focus_sigma_px": 296,
+        "path_px": 291,
+        "subject_sigma_px": 268
+      }
+    },
+    "media_sha256": "bd504edc4fd3e046568cfd7722338d31f555c8516a7ac96d7f2b476b34589aed",
+    "negative_control": {
+      "mutation": "exchange only the glass panels at F48-52",
+      "reason": "focus_sigma_px F48: 7.156 > 0.65",
+      "rejected": true
+    },
+    "rejected_under_original": "focus_sigma_px F0: 7.174 > 0.65"
+  },
+  "authoring_model": "gpt-6.3-astra",
+  "calibration": "A separate synthetic step ladder with ten Gaussian widths and five subpixel phases must remain strictly ordered per phase and within 0.25 px of its source sigma. The worst deviation was 0.16565 px. The actual decoded tests also check each stripe, each cabin mean, their separation at the chosen handoff and both lamp paths.",
+  "case": "crosslight",
+  "controls": "For F48-52, the two glass interiors traded places without changing combined Laplacian energy. All 60 affected stripes missed their targets. Obscuring either a required edge stripe or a location lamp independently blocked F150. Reversing the intended focus with a shorter, earlier pull passes its own brief but fails the original at F0.",
+  "limits": "Measures authored Gaussian softness on two visible inner edges per moving cabin in a fixed composition. Does not test physical optics, viewer gaze, wire mechanics, every detail, arbitrary backgrounds or hidden features.",
+  "observation": "The coral car leads against a warm mountain sky. At the midpoint both sets of tiny window stars are soft. The stars on the jade car resolve by the end. In the exchanged crop, crisp glass sits inside a visibly soft jade body while the coral lamp is still crisp.",
+  "paired_sha256": "c3528e3c226e917142e74b31e37aff62200ee9380b5f70f70354fee5293baa80",
+  "proof_sha256": "3e3dc12b2905afe42a5852991b2a7772673b00e866c80f0ee1fabce257ad1d98",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-16",
+  "review_type": "Agent inspection of five decoded sheets covering both directions and all four timing corners, 30 ordered samples at ten-frame intervals, adjacent window details F146-154 and the F50/F150 comparison. Automatic checks on every decoded frame. Not a real-time viewing or an audience test.",
+  "reviewed_sheets": true,
+  "stress_test": "A single 10%-90% width overestimated one encoded cabin mean by 0.419 px at F234 (jade first, midpoint 162, half-pull 54). Measuring four symmetric quantile spans instead brought the maximum over that file to 0.38542 px without changing the 0.40 px limit.",
+  "timing_corners": [
+    {
+      "cross_at": 162,
+      "first": "coral",
+      "half_pull": 74,
+      "maxima": {
+        "cross_gap_px": 0.014,
+        "focus_sigma_px": 0.53008,
+        "path_px": 0.77502,
+        "subject_sigma_px": 0.36533
+      },
+      "media_sha256": "5fd63fe072a19d49db2c8e8d9d80d4f17731538d31bff1a051156e3150114a04"
+    },
+    {
+      "cross_at": 162,
+      "first": "jade",
+      "half_pull": 54,
+      "maxima": {
+        "cross_gap_px": 0.0385,
+        "focus_sigma_px": 0.5235,
+        "path_px": 0.75285,
+        "subject_sigma_px": 0.38542
+      },
+      "media_sha256": "7e7ce8d6af12611bfc777dc62e47a0749474f395fe767085ea4d63533ad78939"
+    },
+    {
+      "cross_at": 138,
+      "first": "coral",
+      "half_pull": 74,
+      "maxima": {
+        "cross_gap_px": 0.0745,
+        "focus_sigma_px": 0.46819,
+        "path_px": 0.70446,
+        "subject_sigma_px": 0.32756
+      },
+      "media_sha256": "6e35e40fc6bf0b2056b5153484161c17efd8d0732c88e87bb2aa7ed49b7d1354"
+    }
+  ]
+}
