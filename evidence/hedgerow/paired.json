@@ -1,0 +1,547 @@
+{
+  "alternate": {
+    "measurements": {
+      "angles": 600,
+      "border_columns": 360000,
+      "hold": [
+        120,
+        153
+      ],
+      "hold_range_px": [
+        0.05546,
+        0.01157
+      ],
+      "library": "opencv-python-headless 4.13.0.92",
+      "limits": {
+        "angle_deg": 0.36,
+        "area_px2": 1140.0,
+        "border_px": 1.1,
+        "paint_px": 1.12,
+        "paint_step_px": 1.35,
+        "radius_px": 0.65,
+        "registration_px": 2.0,
+        "rim_step_px": 1.65,
+        "slip_px": 2.05
+      },
+      "maxima": {
+        "angle_deg": 0.208579,
+        "area_px2": 637.350616,
+        "border_px": 0.25,
+        "paint_px": 0.814916,
+        "paint_step_px": 0.67389,
+        "radius_px": 0.253748,
+        "registration_px": 1.422034,
+        "rim_step_px": 1.307375,
+        "slip_px": 1.52111
+      },
+      "opencv": "4.13.0",
+      "outward_px": [
+        208.04216,
+        208.07468
+      ],
+      "prints": 600,
+      "radii": 600,
+      "return_px": [
+        -207.96144,
+        -207.96025
+      ],
+      "rim_rays": 864000,
+      "signed_pairs": 1196,
+      "travel": 208,
+      "worst_frames": {
+        "angle_deg": 283,
+        "area_px2": 175,
+        "border_px": 0,
+        "paint_px": 59,
+        "paint_step_px": 101,
+        "radius_px": 77,
+        "registration_px": 23,
+        "rim_step_px": 245,
+        "slip_px": 7
+      }
+    },
+    "media_sha256": "4a6f8422819bd3b4e6a707fbbd35f7845d7590fd5e00e6db66d6ca9d9bbb6703",
+    "negative_control": {
+      "mutation": "hold the print at F67 for F68-72, not the reels",
+      "reason": "paint_px F68: 2.90137 > 1.12",
+      "rejected": true
+    },
+    "rejected_under_original": "radius_px F16: 0.73626 > 0.65"
+  },
+  "alternate_sheet_sha256": "9e4f7c66a215828d5a42f1bbe5acce4d90bd0984451e0f5e7a7aa5e860b7221d",
+  "coil": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      68,
+      69,
+      70,
+      71,
+      72
+    ],
+    "changed_pixels_outside_target": 0,
+    "frames": 300,
+    "identical_angles": 600,
+    "identical_border_readings": 1200,
+    "identical_prints": 600,
+    "identical_radii": 595,
+    "maxima": {
+      "angle_deg": 0.195388,
+      "area_px2": 5393.026921,
+      "border_px": 0.25,
+      "paint_px": 0.765874,
+      "paint_step_px": 0.603144,
+      "radius_px": 3.998159,
+      "registration_px": 1.728673,
+      "rim_step_px": 1.142147,
+      "slip_px": 1.316414
+    },
+    "media_sha256": "9a7922706dd4e0b4687feb4ebb331aeb574c1ed6c1f456d09260cfe6059e41b9",
+    "misses": {
+      "angle_deg": [],
+      "area_px2": [
+        69,
+        70,
+        71,
+        72
+      ],
+      "border_px": [],
+      "paint_px": [],
+      "paint_step_px": [],
+      "radius_px": [
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "registration_px": [],
+      "rim_step_px": [],
+      "slip_px": []
+    },
+    "reason": "radius_px F68: 0.91775 > 0.65",
+    "signed_right_radius_lag_px": [
+      -0.99653,
+      -1.49826,
+      -2.49722,
+      -2.99236,
+      -3.99931
+    ],
+    "source_frame": 67,
+    "status": "reject",
+    "window": {
+      "angle_deg": [
+        0.07889,
+        0.07697,
+        0.12139,
+        0.09925,
+        0.15042,
+        0.10052,
+        0.16403
+      ],
+      "area_px2": [
+        304.4955,
+        935.48738,
+        2223.91806,
+        3486.57842,
+        4131.85419,
+        5393.02692,
+        208.67165
+      ],
+      "border_px": [
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "paint_px": [
+        0.63286,
+        0.18672,
+        0.50384,
+        0.20841,
+        0.45305,
+        0.30841,
+        0.14704
+      ],
+      "paint_step_px": [
+        0.33159,
+        0.43625,
+        0.29537,
+        0.28851,
+        0.24972,
+        0.14913,
+        0.22272
+      ],
+      "radius_px": [
+        0.12848,
+        0.91775,
+        1.69981,
+        2.47419,
+        3.24045,
+        3.99816,
+        0.24583
+      ],
+      "registration_px": [
+        0.63223,
+        0.81076,
+        1.25224,
+        1.54329,
+        1.27578,
+        1.72867,
+        0.60305
+      ],
+      "rim_step_px": [
+        0.20002,
+        0.59555,
+        0.20866,
+        0.52367,
+        0.89914,
+        0.33687,
+        0.43544
+      ],
+      "slip_px": [
+        0.29196,
+        0.64051,
+        0.16815,
+        0.49814,
+        0.89003,
+        0.42247,
+        0.57684
+      ]
+    }
+  },
+  "comparison_sha256": "b03460353dbe497e9e650ada980dfb36d41f30f6c830279a9cf44071b691895b",
+  "frame_index_origin": 0,
+  "limits": {
+    "angle_deg": 0.36,
+    "area_px2": 1140.0,
+    "border_px": 1.1,
+    "paint_px": 1.12,
+    "paint_step_px": 1.35,
+    "radius_px": 0.65,
+    "registration_px": 2.0,
+    "rim_step_px": 1.65,
+    "slip_px": 2.05
+  },
+  "original": {
+    "adjacent_matches": 0,
+    "frames": 300,
+    "maxima": {
+      "angle_deg": 0.195388,
+      "area_px2": 628.401346,
+      "border_px": 0.25,
+      "paint_px": 0.765874,
+      "paint_step_px": 0.603144,
+      "radius_px": 0.2533,
+      "registration_px": 1.214257,
+      "rim_step_px": 1.142147,
+      "slip_px": 1.316414
+    },
+    "media_sha256": "965df0c76fdde59736f12aa2f1f09bbed6ced3117c202e6ec7578c679a830322",
+    "misses": {
+      "angle_deg": [],
+      "area_px2": [],
+      "border_px": [],
+      "paint_px": [],
+      "paint_step_px": [],
+      "radius_px": [],
+      "registration_px": [],
+      "rim_step_px": [],
+      "slip_px": []
+    },
+    "status": "pass",
+    "window": {
+      "angle_deg": [
+        0.07889,
+        0.07697,
+        0.12139,
+        0.09925,
+        0.15042,
+        0.10052,
+        0.16403
+      ],
+      "area_px2": [
+        304.4955,
+        420.12286,
+        183.41769,
+        77.74975,
+        42.48239,
+        85.09034,
+        208.67165
+      ],
+      "border_px": [
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "paint_px": [
+        0.63286,
+        0.18672,
+        0.50384,
+        0.20841,
+        0.45305,
+        0.30841,
+        0.14704
+      ],
+      "paint_step_px": [
+        0.33159,
+        0.43625,
+        0.29537,
+        0.28851,
+        0.24972,
+        0.14913,
+        0.22272
+      ],
+      "radius_px": [
+        0.12848,
+        0.24412,
+        0.20154,
+        0.08615,
+        0.24809,
+        0.0663,
+        0.24583
+      ],
+      "registration_px": [
+        0.63223,
+        0.4552,
+        0.65175,
+        0.52543,
+        0.51587,
+        0.42658,
+        0.60305
+      ],
+      "rim_step_px": [
+        0.20002,
+        0.58934,
+        0.20866,
+        0.52367,
+        0.95154,
+        0.29053,
+        0.43544
+      ],
+      "slip_px": [
+        0.29196,
+        0.64051,
+        0.16815,
+        0.49814,
+        0.94243,
+        0.37613,
+        0.57684
+      ]
+    }
+  },
+  "print": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      68,
+      69,
+      70,
+      71,
+      72
+    ],
+    "changed_pixels_outside_target": 0,
+    "frames": 300,
+    "identical_angles": 600,
+    "identical_border_readings": 1200,
+    "identical_radii": 600,
+    "maxima": {
+      "angle_deg": 0.195388,
+      "area_px2": 628.401346,
+      "border_px": 0.25,
+      "paint_px": 16.281932,
+      "paint_step_px": 16.407848,
+      "radius_px": 0.2533,
+      "registration_px": 16.693023,
+      "rim_step_px": 1.142147,
+      "slip_px": 16.843285
+    },
+    "media_sha256": "597d5c707590419ace7802082fea1cedc5b8c87ad943301162cb53492c9d260e",
+    "misses": {
+      "angle_deg": [],
+      "area_px2": [],
+      "border_px": [],
+      "paint_px": [
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "paint_step_px": [
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "radius_px": [],
+      "registration_px": [
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "rim_step_px": [],
+      "slip_px": [
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ]
+    },
+    "reason": "paint_px F68: 3.34258 > 1.12",
+    "signed_print_lag_px": [
+      [
+        -2.8503,
+        -3.21528
+      ],
+      [
+        -6.41398,
+        -6.5241
+      ],
+      [
+        -9.3733,
+        -9.7464
+      ],
+      [
+        -12.84814,
+        -12.98063
+      ],
+      [
+        -15.89922,
+        -16.26644
+      ]
+    ],
+    "source_frame": 67,
+    "status": "reject",
+    "window": {
+      "angle_deg": [
+        0.07889,
+        0.07697,
+        0.12139,
+        0.09925,
+        0.15042,
+        0.10052,
+        0.16403
+      ],
+      "area_px2": [
+        304.4955,
+        420.12286,
+        183.41769,
+        77.74975,
+        42.48239,
+        85.09034,
+        208.67165
+      ],
+      "border_px": [
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "paint_px": [
+        0.63286,
+        3.34258,
+        6.60957,
+        9.85695,
+        13.08186,
+        16.28193,
+        0.14704
+      ],
+      "paint_step_px": [
+        0.33159,
+        3.28655,
+        3.26831,
+        3.24783,
+        3.22513,
+        3.20021,
+        16.40785
+      ],
+      "radius_px": [
+        0.12848,
+        0.24412,
+        0.20154,
+        0.08615,
+        0.24809,
+        0.0663,
+        0.24583
+      ],
+      "registration_px": [
+        0.63223,
+        3.67048,
+        7.10327,
+        9.72151,
+        13.4965,
+        16.69302,
+        0.60305
+      ],
+      "rim_step_px": [
+        0.20002,
+        0.58934,
+        0.20866,
+        0.52367,
+        0.95154,
+        0.29053,
+        0.43544
+      ],
+      "slip_px": [
+        0.29196,
+        3.49082,
+        3.47697,
+        2.96777,
+        4.17667,
+        3.42207,
+        16.84329
+      ]
+    }
+  },
+  "rim": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      72
+    ],
+    "frames": 300,
+    "media_sha256": "9d55085d7466813c0c7c6a0916edd1f4e42cfb494e6eda98c34dec2972cd571c",
+    "reason": "unknown: right rim F72",
+    "status": "unknown",
+    "unknown_frames": [
+      72
+    ]
+  },
+  "rose": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      72
+    ],
+    "frames": 300,
+    "media_sha256": "6025851497a613788a2735111e2504bdfb132644a66fb4c88d1570d0b29bec66",
+    "reason": "unknown: rose print F72",
+    "status": "unknown",
+    "unknown_frames": [
+      72
+    ]
+  },
+  "travel": 256,
+  "window_frames": [
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73
+  ]
+}

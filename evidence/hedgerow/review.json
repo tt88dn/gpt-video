@@ -1,0 +1,14 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "calibration": "The thin interior stripes left compression specks. A stricter colour mask and a three-sample radial opening reject specks before testing every ray for breaks. A rectangular coil substitution also changed background pixels; the released control uses an annular mask instead.",
+  "case": "hedgerow",
+  "controls": "Only the print freezes for F68-72. At F72 the swallow and rose trail the original by 15.90 and 16.27 px. The F73 picture is correct but its incoming step is not. A separate right coil hold fails five radius checks and four area checks. Covering the rim or rose separately gives unknown at F72. The 208 px edit passes its own brief, rejects the print control and fails the 256 px brief.",
+  "limits": "Two measured motifs and fixed visible pivots, guides and colours in a fictional flat paper toy. No inference about actual tension, hidden winding, every stripe, bird posture, machine behaviour or safety.",
+  "observation": "The turquoise rim on the left contracts as the rose moves right. The birds touch beaks and a heart rises during the stop. In the altered F72 crop the swallow eye sits left of the reference ticks. The separate delayed coil shows a lower turquoise arc at the top right.",
+  "paired_sha256": "4de2c38c6db2a10ed14bfae36e1c0769d0a5624388fb9d1af273ec459fac0032",
+  "proof_sha256": "b54198747ad4c8618e47c819af2239eac34df0b65ebf6a5be50521ff5547a4f7",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-16",
+  "review_type": "Agent inspection of both decoded sheets and the comparison, 30 ordered samples at ten-frame intervals, nine consecutive F66-74 print crops, 15 crops around the stop (F118-122, F135-139, F151-155) and five matched F72 control views including the original. Full-stream checks are automated. No real-time playback, human viewer test or audio.",
+  "reviewed_sheets": true
+}

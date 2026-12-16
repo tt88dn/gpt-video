@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| A painted ribbon winding between two paper spools | Read the two changing bands of colour and the angular index on each paper disc. In a fixed-length illustrated span, check that the total painted annulus area stays constant and that the turning rates follow the changing radii through a reversal. | The painted ribbon leaves the first spool before it appears on the other. The initial and final coils and both angles are correct. A covered outer rim must not supply an inferred radius. |
+| A two-island embroidered motif in a paper hoop | Track the hoop and needle separately. In cloth coordinates, test when permanent thread first appears. Include a trim followed by an unstitched jump between the islands, inspired by [Ink/Stitch's visual commands](https://inkstitch.org/docs/commands/). Illustration only; no production machine files. | A short-lived thread bridge appears during the jump, then disappears. Both stitched islands and the final artwork are correct. If the needle or hoop is obscured, the relative contact is unknown. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.
