@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| A squash-and-stretch jelly toy rebounds in two views | Use simultaneous calibrated front and side orthographic elevations of an axis-aligned ellipsoid. Recover all three radii and test the prescribed volume through landing. Approve a second squash depth. | A one-frame depth pop preserves the front silhouette, both centres and the landing time. A missing side view, ambiguous correspondence, unknown axis orientation or inconsistent heights leaves volume unverified. |
+| A letterpress toy transfers a three-mark bird stamp through two rollers | Register three labelled, non-collinear ink marks on each visible surface. Check the orientation of the ordered triangle after each contact, accounting for the declared viewing side. Compare a one-contact transfer under its own brief. | A mirrored hand-off puts the whole mark at the right location and size but flips its handedness. A hidden ink dot, almost straight triangle or unknown viewing side leaves handedness unverified. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.

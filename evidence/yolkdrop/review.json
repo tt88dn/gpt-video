@@ -1,0 +1,17 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "yolkdrop",
+  "checks": "Both native files pass 240/240 samples including exact decoded time and unique full RGB frames. Peak native volume deviations: 0.20033% and 0.23779%. At F120 the pop changes the profile radius from 153.438293 to 184.127014 px and volume from -0.14153% to +19.82417% while preserving every decoded front sample. All clearance and bounce checks still pass. Independently, the limited-luma chord at row 804 remains 418 px across the front and grows from 306 to 368 px in profile. Nine occluded or ambiguous edits and one borderline result block approval; the 6 px sideways move fails the bounce, not the volume.",
+  "independent_cross_check": "SciPy 1.17.0 ndimage.label, offline only, on all 720 decoded frames of the three hash-matched files. In each half-open crop [212,886) vertically and +/-256 px about x=496 or 1424, keep the largest 8-connected patch with Y + 2(Cr-128) > 150; double the native Cr grid by nearest neighbour. For each row take first-to-last pixel span including both endpoints, zero on empty rows. Sum pi/4 times the two spans multiplied together over all rows, relative to 4*pi/3*154*136*126. No ellipse fit or fitted axes. F120 gives -0.10470%, -0.08238% and +19.86464% for original, deeper squash and pop. Original and alternate deviate by at most 0.20696% and 0.19964%; the only out-of-range frame is the popped F120. This corroborates the fault under the same geometric assumption, rather than measuring an independent camera calibration.",
+  "limits": "The tests assume one axis-aligned ellipsoid, fixed orthogonal calibrated views, a visible contour and a unique subject in each panel. No claim about arbitrary 3D volume, hidden surfaces, physical impact, general footage or viewer perception.",
+  "method": "Register the two elevations with the screws and clocks, segment the pupils and outer edges, and fit the axes only if both views yield the same height and vertical position. Calculate the product of three measured radii. Use a separate all-frame check for the specified timing, front shape and location.",
+  "observation": "The gold rim approaches both platforms, spreads along each rail at contact and rises again. In the comparison, the middle row keeps the face, front width and left platform unchanged. In profile its curve extends sideways on both sides without dropping its base. The lower row is shorter in both elevations by design.",
+  "paired_sha256": "56a7bbcfc48155713e963d71c7662029054e47458aa0448a0f6159e99c4ddb2b",
+  "proof_sha256": "9d1de404e918d880d8fd84585167df505ce30e07c89e7216cafc04802d09b0ed",
+  "reasoning_effort": "persistent",
+  "rebuild": "A clean Git source export reproduced the native MP4, decoded sheet and receipt byte for byte.",
+  "review_date": "2026-12-17",
+  "review_type": "Agent inspection of the two decoded eight-frame sheets and all three paired F120 crops. Programmatic full decodes, not human playback.",
+  "reviewed_sheets": true,
+  "transfer": "CRF 24 discards platform observations at F110, F111, F189 and F211 on the original; result unknown. The altered transfer also loses F113 and F131, but still shows +19.77156% at F120, rejecting the depth pop. Observed errors and unobserved frames remain separate."
+}

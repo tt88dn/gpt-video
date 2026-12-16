@@ -1,0 +1,13 @@
+{
+  "id": "yolkdrop",
+  "width": 1920,
+  "height": 1080,
+  "frames": 240,
+  "fps": 60,
+  "audio": false,
+  "shape": "one axis-aligned ellipsoid",
+  "views": "synchronous front and right orthographic",
+  "scale": "one pixel per unit",
+  "rest_radii": [154, 136, 126],
+  "squash_height": 82
+}
