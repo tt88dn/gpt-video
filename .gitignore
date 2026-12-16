@@ -1,0 +1,9 @@
+/build/
+*.mp4
+*.wav
+*.m4a
+*.py[cod]
+__pycache__/
+*.egg-info/
+.venv/
+.DS_Store
