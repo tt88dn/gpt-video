@@ -63,3 +63,46 @@ ffmpeg -v error -i sample.mp4 -vf "drawbox=x=0:y=0:w=iw:h=ih:t=fill:color=black:
 ```
 
 The static sample tests integration, not accuracy on moving people. The [smoke report](../evidence/sunstride/human-screen.json) records the 24/24 intact result, 17/24 masked result and exact missing range. On the first 48 frames of **both** Sunstride versions, the model did not provide a confident far elbow or wrist. Neither drawing received a human-detector pass. The stylized test uses the rig and visible apparel instead.
+
+## Encore: a target for one beat
+
+[Stage study](../skills/encore/SKILL.md) · [Decoded comparison](../evidence/encore/comparison.jpg) · [Paired results](../evidence/encore/paired.json)
+
+A motion can be perfectly gradual and still miss a director's instruction. In this shot the dancer returns to centre as a star passes overhead. **Upright is the choice for that beat, not a general rule.** An earlier tilt and the closing bow are outside the target window. Camera roll, foreshortening and viewpoint can change an apparent direction; choose a new reference for a new shot.
+
+Run `python -m lab run encore`, then `python -m lab.posture.encore`. The second command writes `build/encore/comparison.jpg` and prints the paired JSON. It decodes the mint brooch and blue buckle, not the scene's animation keys. The line from buckle to brooch is a visual proxy for the trunk, not a reconstructed spine. The two anchors must be individually observable; ambiguous, clipped or missing details stop the check. The original had 240 observed pairs and 239 continuous intervals.
+
+| Decoded input | Required F120–149, inclusive | Result |
+|---|---|---|
+| Original | 0° ±3° | 30/30 matches. Peak error 0.0218°. |
+| Smooth perturbation of delivery file | 0° ±3° | 30/30 misses. Largest frame step only 0.53905°. |
+| **Same perturbed file**, second brief | +15° ±3° | 30/30 matches. Peak error 0.033°. |
+
+The synthetic control rotates the upper figure about the buckle by 0.5° per frame from F90 to F120. It holds to F149 and unwinds by F179. The measured change differed from the intended envelope by at most 0.039°. The largest change in the unit torso vector was 0.009408 and the largest midpoint residual was 0.004704. The stage checks those separately from direction (limits: 1° per step, 0.02 vector step and 0.012 midpoint residual). The decoded lower image, rows 640–1079, was byte-identical in both files throughout. An independent **new render** using the edited +15° brief also passed. That render is distinct from checking the same perturbed file twice.
+
+### Reuse with scene observations
+
+Pass a full sequence of directions in degrees clockwise from screen up to [the optional phase evaluator](../lab/posture/target.py). Use one item per frame, including `None` when a required point is hidden, cropped, uncertain or ambiguous. Do not fill gaps with expected positions. Targets use the shortest circular distance. The exact tolerance boundary is accepted. Only the requested zero-based, inclusive interval is judged.
+
+```python
+from lab.posture.target import evaluate
+
+phase = dict(first=1, last=3, angle_deg=15, tolerance_deg=3)
+assert evaluate([0, 14, 15, 16, 0], phase)["status"] == "MATCH"
+assert evaluate([0, 14, None, 16, 0], phase)["status"] == "UNKNOWN"
+assert evaluate([0, 14, 10, 16, 0], phase)["missed_frames"] == [2]
+```
+
+A known miss remains a miss even if other frames are unknown. Both lists remain visible. A match requires every target sample; a shot average cannot excuse even one miss. These checks do not prove arm positions, intent, anatomy, physical balance or health.
+
+### Opt in on a human shot
+
+Use the **same isolated MediaPipe environment and local model** as [the continuity screen](#single-person-footage). The original CLI retains its continuity-only behaviour. The following extension uses the midpoint between the two hips and the midpoint between the two shoulders. Mark any **known** torso occlusion with `--hidden FIRST LAST` (repeatable). This withholds those anchors even if the model predicts them confidently.
+
+```sh
+../pose-env/bin/python -m lab.posture.hold shot.mp4 --model pose_landmarker_lite.task --phase 120 149 --angle 15 --tolerance 3
+```
+
+Pick these arguments **before** checking the shot. The new `hold` section and existing `continuity` section report independently. A missing person, multiple candidates, any absent or low-confidence shoulder or hip, or a degenerate trunk yields an unknown observation. A hold cannot override a continuity flag. Exit 0 requires both a complete match and no continuity flags; exit 1 means review or insufficient evidence; exit 2 means unavailable or invalid input. Never interpret a missing report as a pass.
+
+[Adapter smoke evidence](../evidence/encore/human-smoke.json) uses the exact 24-frame repeated still and blanked copy [above](#reproduce-the-detector-smoke-test), **not moving-person validation**. Repeat with `--phase 0 23 --angle 0 --tolerance 3` on the intact sample (24 matches), then change only `--angle` to 15 (24 misses despite no continuity flags). Back at 0°, append `--hidden 9 10` (two unknowns), or use the blanked file without that option (seven unknowns at F8–14). Omitting the model file on disk returns unavailable. The test suite also exercises a synthetic 0.5°-per-frame landmark sequence. No detector is used to approve the illustration.

@@ -1,0 +1,21 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "encore",
+  "edit_control": {
+    "change": "Change only hold.angle_deg from 0 to +15 in an isolated copy.",
+    "edited_media_sha256": "0519fe80b1516eefbd321dacd4f5a6da6920e1114822b74a700aa9d30419a4c7",
+    "result": "The prior receipt went stale. The prior MP4 missed all 30 targets. The edited render matched all 30 within 0.0105 degrees and rejected its own smooth upright control."
+  },
+  "limitation": "One screen-space costume axis, not full anatomy, physical balance or a medical judgment. A separate optional human screen was tested on a repeated still, a blanked copy and synthetic landmarks, not moving people.",
+  "observation": "The dancer lifts both arms and inclines again after the star crosses the stage. Between F120 and F149 the original held the upright direction to 0.0218 degrees. A synthetic smooth lean passed continuity, missed all 30 original targets, then matched all 30 on a +15-degree brief without replacing the perturbed MP4.",
+  "other_evidence_sha256": {
+    "comparison.jpg": "bbac4055edf183b3984452509e93df6eef371d44dcc7850353e8865695695c68",
+    "human-smoke.json": "39bb61e8458e702dd7201ff06e35831fab79029cd4ecf8570c2f6b81a7253b7d",
+    "paired.json": "8fa2fa30d68df393c9c527bb9d430943a3439dcb00debd655b42e770d17a4511"
+  },
+  "proof_sha256": "da3c490551837156eb41ae5e5eee7e97cef0d8451a20ca7712020bce2e8ebc32",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-16",
+  "review_type": "Agent review of the decoded contact sheet, 48 ordered samples (every fifth frame), matched F135 crops, full decoded motion and pose measurements, and separate 15-degree render.",
+  "reviewed_sheets": true
+}

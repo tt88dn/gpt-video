@@ -1,0 +1,113 @@
+{
+  "changed_frames_inclusive": [
+    91,
+    178
+  ],
+  "checks_sha256": {
+    "lab/posture/compare.py": "e96558a769fb315cb370e3e874956e656cccaaaf093a3c23ac21cd3827fa0a32",
+    "lab/posture/encore.py": "620e44cd6ad42f3f5e4979b28e153814a3282666b273cd0ccb9c54ca0f02e97c"
+  },
+  "comparison_deg": [
+    -0.0218,
+    14.967
+  ],
+  "comparison_frame": 135,
+  "comparison_sha256": "bbac4055edf183b3984452509e93df6eef371d44dcc7850353e8865695695c68",
+  "control_sha256": "6c5efbac1d171814c6ec1ad5fed0625724c53d137552d03d1f6f6ca51a94ec88",
+  "control_under_original": {
+    "missed_frames": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149
+    ],
+    "observed": 30,
+    "peak_error_deg": 14.967,
+    "phase": {
+      "angle_deg": 0,
+      "first": 120,
+      "last": 149,
+      "tolerance_deg": 3
+    },
+    "status": "MISS",
+    "unknown_frames": []
+  },
+  "frames_compared": 240,
+  "original": {
+    "continuity": {
+      "intervals": 239,
+      "peak_angle_step_deg": 0.39556,
+      "peak_unit_midpoint_error": 0.000785,
+      "peak_unit_step": 0.006904
+    },
+    "hold": {
+      "missed_frames": [],
+      "observed": 30,
+      "peak_error_deg": 0.0218,
+      "phase": {
+        "angle_deg": 0,
+        "first": 120,
+        "last": 149,
+        "tolerance_deg": 3
+      },
+      "status": "MATCH",
+      "unknown_frames": []
+    },
+    "jewel_pairs": 240
+  },
+  "original_sha256": "436e7e8626a9058f4e142bde93c1cf7668d0b25c76e3a788f5d4df20ede7d678",
+  "ramp_max_error_deg": 0.039,
+  "rejection": "smooth pose mismatch at F120\u2013149: all 30 miss 0\u00b0, all 30 match 15\u00b0; peak step 0.53905\u00b0",
+  "same_control_under_alternative": {
+    "continuity": {
+      "intervals": 239,
+      "peak_angle_step_deg": 0.53905,
+      "peak_unit_midpoint_error": 0.004704,
+      "peak_unit_step": 0.009408
+    },
+    "hold": {
+      "missed_frames": [],
+      "observed": 30,
+      "peak_error_deg": 0.033,
+      "phase": {
+        "angle_deg": 15,
+        "first": 120,
+        "last": 149,
+        "tolerance_deg": 3
+      },
+      "status": "MATCH",
+      "unknown_frames": []
+    },
+    "jewel_pairs": 240
+  },
+  "unchanged_rows_inclusive": [
+    640,
+    1079
+  ]
+}

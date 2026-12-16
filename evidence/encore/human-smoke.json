@@ -1,0 +1,161 @@
+{
+  "cases": {
+    "blank": {
+      "continuity_status": "INSUFFICIENT_EVIDENCE",
+      "exit": 1,
+      "hidden_ranges": [],
+      "hold": {
+        "missed_frames": [],
+        "observed": 17,
+        "peak_error_deg": 1.1816,
+        "phase": {
+          "angle_deg": 0.0,
+          "first": 0,
+          "last": 23,
+          "tolerance_deg": 3.0
+        },
+        "status": "UNKNOWN",
+        "unknown_frames": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "mediapipe": "0.10.21",
+      "model_sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+      "status": "INSUFFICIENT_EVIDENCE",
+      "trunk_range_deg": [
+        1.04,
+        1.18
+      ],
+      "video_sha256": "dc3e5b0ea05149a0be7db163d9e21e596feb1b4582b64f857d8e0add5de7b61f"
+    },
+    "different_target": {
+      "continuity_status": "NO_FLAGS",
+      "exit": 1,
+      "hidden_ranges": [],
+      "hold": {
+        "missed_frames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "observed": 24,
+        "peak_error_deg": 14.0223,
+        "phase": {
+          "angle_deg": 15.0,
+          "first": 0,
+          "last": 23,
+          "tolerance_deg": 3.0
+        },
+        "status": "MISS",
+        "unknown_frames": []
+      },
+      "mediapipe": "0.10.21",
+      "model_sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+      "status": "REVIEW",
+      "trunk_range_deg": [
+        0.98,
+        1.02
+      ],
+      "video_sha256": "648bc1a8e25ef49fed86e922c06582cba9c80368cfdaeaa003b535769532e878"
+    },
+    "intact": {
+      "continuity_status": "NO_FLAGS",
+      "exit": 0,
+      "hidden_ranges": [],
+      "hold": {
+        "missed_frames": [],
+        "observed": 24,
+        "peak_error_deg": 1.0237,
+        "phase": {
+          "angle_deg": 0.0,
+          "first": 0,
+          "last": 23,
+          "tolerance_deg": 3.0
+        },
+        "status": "MATCH",
+        "unknown_frames": []
+      },
+      "mediapipe": "0.10.21",
+      "model_sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+      "status": "NO_FLAGS",
+      "trunk_range_deg": [
+        0.98,
+        1.02
+      ],
+      "video_sha256": "648bc1a8e25ef49fed86e922c06582cba9c80368cfdaeaa003b535769532e878"
+    },
+    "missing_model": {
+      "exit": 2,
+      "status": "UNAVAILABLE"
+    },
+    "occlusion": {
+      "continuity_status": "REVIEW",
+      "exit": 1,
+      "hidden_ranges": [
+        [
+          9,
+          10
+        ]
+      ],
+      "hold": {
+        "missed_frames": [],
+        "observed": 22,
+        "peak_error_deg": 1.0237,
+        "phase": {
+          "angle_deg": 0.0,
+          "first": 0,
+          "last": 23,
+          "tolerance_deg": 3.0
+        },
+        "status": "UNKNOWN",
+        "unknown_frames": [
+          9,
+          10
+        ]
+      },
+      "mediapipe": "0.10.21",
+      "model_sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+      "status": "INSUFFICIENT_EVIDENCE",
+      "trunk_range_deg": [
+        0.98,
+        1.02
+      ],
+      "video_sha256": "648bc1a8e25ef49fed86e922c06582cba9c80368cfdaeaa003b535769532e878"
+    }
+  },
+  "inputs_sha256": {
+    "lab/posture/__init__.py": "b509bbc7265ac1fb4a5afb32c24d8f2fb1cafb3038b73322a4a051bf48bcd3b9",
+    "lab/posture/hold.py": "3d4c2234af7f26579a22eee3275e6a3ffa86fab65bb5c2645a3ffd92fcbe32f8",
+    "lab/posture/human.py": "10874c7f01e19bbd487eedaed31e568118823759a18578867a4b2c525037c559",
+    "lab/posture/requirements.txt": "10a2562ae86106c6b4c4c03b92b7765c540ce467d34820abfa756df30857d5ce",
+    "lab/posture/target.py": "607dfe5337b9e22fa85d4ba8a747a43479ff7702e72c2ee4cd6cb4bcf7edcab4"
+  },
+  "scope": "Repeated still only. No moving footage or detector accuracy claim. No photo, weights or test video distributed."
+}

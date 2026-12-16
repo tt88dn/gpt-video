@@ -2,7 +2,7 @@
 
 **A video skill earns its place by rendering a scene and catching a deliberately bad version.**
 
-Eight original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
+Nine original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
 
 | Study | What happens | What the test caught |
 |---|---|---|
@@ -14,6 +14,7 @@ Eight original, editable studies. No borrowed footage, font downloads, sample pa
 | [Starstitch](skills/starstitch/SKILL.md) · [proof](evidence/starstitch/proof.json) | A felt fox stitches a constellation with a wand. A 60 fps camera follows the sleeve at 15 poses per second. 6 s · portrait · silent. | The sleeve missed its lift at F160–163. The camera kept moving and no adjacent frames were identical. |
 | [Sunstride](skills/sunstride/SKILL.md) · [proof](evidence/sunstride/proof.json) | A runner transfers a CC0 jog rhythm to an original coastal illustration. 6 s · landscape · silent. | [A distorted torso](evidence/sunstride/control.jpg) missed the guide by 11.69° at F150. All 255 support checks still passed. A separate fault tests shoe slide. |
 | [Shelfmark](skills/shelfmark/SKILL.md) · [proof](evidence/shelfmark/proof.json) | A pointer saves an animated cat print in a fictional catalogue. 6 s · landscape · silent. | The shelf count showed one at F108–119, before the first press at F120. The button, duration and final count were correct. |
+| [Encore](skills/encore/SKILL.md) · [proof](evidence/encore/proof.json) | A cut-paper dancer raises both arms as a star passes over the stage. 4 s · landscape · silent. | [A smooth lean](evidence/encore/comparison.jpg) missed the upright pose on all 30 held frames. The **same file** matched a deliberately tilted brief. |
 
 <table><tr>
 <td width="25%"><a href="evidence/seedling/sheet.jpg"><img src="evidence/seedling/sheet.jpg" alt="Droplet misses a sad planter, then a second drop makes the flower bloom"></a></td>
@@ -31,7 +32,9 @@ Eight original, editable studies. No borrowed footage, font downloads, sample pa
 
 **Sunstride: [original vs revised](evidence/sunstride/revision.jpg) · [posture checks and sources](docs/posture.md).** The drawing uses a rig and visible garment details. For single-person footage, a separate offline MediaPipe screen reports visibility gaps rather than treating missing evidence as approval.
 
-These are contact sheets from **decoded delivery files**, not storyboard sketches. The eight studies cover 3,060 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
+**Encore: [decoded frames](evidence/encore/sheet.jpg) · [same beat, different direction](evidence/encore/comparison.jpg) · [how to specify a pose](docs/posture.md#encore-a-target-for-one-beat).** Continuity detects abrupt changes. A shot-specific target can also catch a smooth move to the wrong place.
+
+These are contact sheets from **decoded delivery files**, not storyboard sketches. The nine studies cover 3,300 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
 
 ## Run a study
 
@@ -60,7 +63,7 @@ Change `open_at` in [the camera brief](briefs/aperture.json) from 57 to 73. Now 
 
 ## What is verified?
 
-Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these eight studies. The musical picture and score had separate authoring passes. **Python, Pillow, NumPy and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The eight renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
+Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these nine studies. The musical picture and score had separate authoring passes. **Python, Pillow, NumPy and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The nine renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
 
 The runner checks rational presentation times, dimensions, stream origins, duration, colour tags and a full RGB decode. Each profile adds its own physical observation. For example, Resonance checks 2,880 flower states against 21 audio attacks, with zero measured sample lag on this build. No adjacent decoded RGB checksums matched. That is not proof of perfect motion or audience comprehension. Different encoders can produce different file hashes.
 

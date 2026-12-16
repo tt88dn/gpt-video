@@ -1,0 +1,9 @@
+{
+  "id": "encore",
+  "width": 1920,
+  "height": 1080,
+  "frames": 240,
+  "fps": 60,
+  "audio": false,
+  "hold": {"first": 120, "last": 149, "angle_deg": 0, "tolerance_deg": 3}
+}
