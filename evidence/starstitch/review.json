@@ -1,0 +1,17 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "starstitch",
+  "edit_control": {
+    "change": "In an isolated copy, change angles_deg[10] from 38 to 40 degrees.",
+    "edited_media_sha256": "13f0d4514b0723b9be74fc63a39d1083b3f0fb10c9f2ec592bb481c46d802a33",
+    "reproduce": "Audit the previous proof, verify the original starstitch.mp4 against the edited brief, then render the edited study.",
+    "result": "The proof was stale. The old movie had the right exposure boundaries but the wrong angle at F40-43, F160-163 and F280-283. The edited render passed all 360 frames and still rejected the missing lift."
+  },
+  "limitation": "Simulated flat felt cutouts. The three fasteners test the cuff and the camera on one plane, not every seam, blinking eye or airborne star. This is not a physical shoot or an audience test.",
+  "observation": "Three golden stars rise from the wand and form a constellation. A first draft painted over part of an eye; the final layer order restores both eyes. The shoulder pins move closer to the left edge as they spread apart. At F159 both sleeve angles round to 28.0 degrees. At F160 the approved cuff reaches 38.1 degrees while the damaged version stays near 27.3 degrees. Both reach 46.9 degrees at F164.",
+  "proof_sha256": "f2d24b3fb2aeb131d873067a3719765acf57378d804677af156359e0813bfee8",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-16",
+  "review_type": "agent inspection of the decoded sheet, all-frame measurements, matched sleeve crops before, during and after the fault, and an isolated exposure edit",
+  "reviewed_sheets": true
+}
