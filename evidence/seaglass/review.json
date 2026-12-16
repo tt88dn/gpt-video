@@ -1,0 +1,15 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "calibration": "Whole-row threshold crossings quantized a shallow tilt to a 0.34 degree error. Interpolating the transition reduced this. A higher grey cutoff mistook part of a pale star for water on the steeper bank. The final 144 cutoff separates that ink from the dark lower half. Both encodes and their controls were retested.",
+  "case": "seaglass",
+  "controls": "F148\u2013152 fail the relative angle; F148 and F153 fail the incoming step. All 300 measured bottle geometries, horizon observations and fill fractions match, including both endpoint pictures. Separate losses of the horizon and surface at F150 each return unknown. The steeper bank passes on its own, fails the gentle camera brief, and rejects its own lock.",
+  "independent_decode": "An OpenCV VideoCapture check of the three matching MP4 hashes found 300 distinct BGR frame hashes per file and timestamps within 0.0001 ms. Two 13-column green-channel crossings inside the flask versus two 15-column sea-edge readings flagged just F148\u2013152 in the locked clip at 0.48 degrees. This coarse spot check does not replace the fitted gate.",
+  "limits": "Colour-coded 2D artwork. The fill is a projected area in the inset window, not a volume. No claims about slosh, acceleration, boat physics, perspective, hidden materials, the whale, bird or wave animation, or unrelated footage.",
+  "observation": "At F150 the bird and the cork tilt left. The outside sea drops to the right and so does the water above the whale. In the lock only the inside surface rises to the right. At F75 and F225 both seas run uphill to the right, more steeply in the alternate.",
+  "paired_sha256": "e2d2dcc736928186e19774035ede382aed566ec5a7634d4ca26d5e830679ed29",
+  "proof_sha256": "a31a99e101c57ebd8cc357013711da4c963604a215427430f04e6376a615646a",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-16",
+  "review_type": "Agent review of two eight-frame decoded sheets, 30 frames sampled every ten frames, matched comparison and F147\u2013153 strips of the original, lock and alternate. No human real-time playback or audience test. Silent.",
+  "reviewed_sheets": true
+}

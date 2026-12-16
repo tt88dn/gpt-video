@@ -1,0 +1,290 @@
+{
+  "alternate": {
+    "bank_deg": -4,
+    "measurements": {
+      "fill_percent": [
+        49.732813,
+        50.093269
+      ],
+      "fill_radius_px": 181,
+      "flask_relative_deg": [
+        -15.995894,
+        15.983429
+      ],
+      "horizon_columns_per_frame": 400,
+      "horizon_deg": [
+        -11.994248,
+        7.998856
+      ],
+      "library": "opencv-python-headless 4.13.0.92",
+      "limits": {
+        "centre_px": 0.8,
+        "centre_step_px": 0.85,
+        "fill_pp": 0.34,
+        "horizon_px": 0.9,
+        "horizon_residual_px": 1.1,
+        "level_deg": 0.25,
+        "level_step_deg": 0.3,
+        "neck_length_px": 0.95,
+        "neck_step_deg": 0.3,
+        "offset_px": 0.85,
+        "rim_px": 1.45,
+        "rock_deg": 0.21,
+        "roll_deg": 0.08,
+        "surface_residual_px": 0.65
+      },
+      "maxima": {
+        "centre_px": 0.371928,
+        "centre_step_px": 0.549422,
+        "fill_pp": 0.267187,
+        "horizon_px": 0.329346,
+        "horizon_residual_px": 1.046678,
+        "level_deg": 0.083036,
+        "level_step_deg": 0.100333,
+        "neck_length_px": 0.645134,
+        "neck_step_deg": 0.184692,
+        "offset_px": 0.424816,
+        "rim_px": 1.179459,
+        "rock_deg": 0.144101,
+        "roll_deg": 0.036192,
+        "surface_residual_px": 0.37591
+      },
+      "observed_bottles": 300,
+      "opencv": "4.13.0",
+      "rim_sites_per_frame": 1440,
+      "surface_columns_per_frame": 335,
+      "waterline_deg": [
+        -12.074202,
+        7.982689
+      ],
+      "worst_frames": {
+        "centre_px": 182,
+        "centre_step_px": 82,
+        "fill_pp": 265,
+        "horizon_px": 75,
+        "horizon_residual_px": 222,
+        "level_deg": 75,
+        "level_step_deg": 116,
+        "neck_length_px": 221,
+        "neck_step_deg": 247,
+        "offset_px": 186,
+        "rim_px": 25,
+        "rock_deg": 14,
+        "roll_deg": 115,
+        "surface_residual_px": 113
+      }
+    },
+    "media_sha256": "c463f60daf5f6d0142754b28cebe540060c47165de88d3b9ff28958e71fb62d5",
+    "negative_control": {
+      "mutation": "hold the water parallel to the cork on F148-152",
+      "reason": "level_deg F148: 15.94581 > 0.25",
+      "rejected": true
+    },
+    "rejected_under_original": "roll_deg F15: 0.08324 > 0.08"
+  },
+  "alternate_sheet_sha256": "1820b71a4dc3dc47d13342853679a9ed9e098443306559ec219bd2004ea00d20",
+  "comparison_sha256": "a9e310037333b00dd2586a27ae392d2423e7a3d7c66c5a1a19756b29c56a1fc3",
+  "frame_index_origin": 0,
+  "horizon": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      150
+    ],
+    "first_rgb_sha256": "b9abe91ce98d8de0b6961c833730a08190b4f235440ae02e4c8292d45eb9116e",
+    "frames": 300,
+    "last_rgb_sha256": "6e2a97f45b36b92795882b051d3cd17d8fc6d54fa5d66118e3c023fa3b9023d0",
+    "media_sha256": "d33848599ce97a750e095ce57744a639d8d5081715a32800f888677723600836",
+    "reason": "unknown: horizon F150",
+    "status": "unknown",
+    "unknown_frames": [
+      150
+    ]
+  },
+  "limits": {
+    "centre_px": 0.8,
+    "centre_step_px": 0.85,
+    "fill_pp": 0.34,
+    "horizon_px": 0.9,
+    "horizon_residual_px": 1.1,
+    "level_deg": 0.25,
+    "level_step_deg": 0.3,
+    "neck_length_px": 0.95,
+    "neck_step_deg": 0.3,
+    "offset_px": 0.85,
+    "rim_px": 1.45,
+    "rock_deg": 0.21,
+    "roll_deg": 0.08,
+    "surface_residual_px": 0.65
+  },
+  "lock": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      148,
+      149,
+      150,
+      151,
+      152
+    ],
+    "cork_deg": [
+      -7.9918,
+      -7.99182,
+      -7.99182,
+      -7.99182,
+      -7.9917,
+      -7.99174,
+      -7.99174
+    ],
+    "fill_percent": [
+      49.97377,
+      49.96697,
+      49.96502,
+      49.966,
+      49.96697,
+      49.96405,
+      49.95822
+    ],
+    "first_rgb_sha256": "b9abe91ce98d8de0b6961c833730a08190b4f235440ae02e4c8292d45eb9116e",
+    "frames": 300,
+    "horizon_deg": [
+      7.9312,
+      7.9699,
+      7.98721,
+      7.99744,
+      7.98762,
+      7.96982,
+      7.9307
+    ],
+    "identical_bottles": 300,
+    "identical_fill_areas": 300,
+    "identical_horizons": 300,
+    "last_rgb_sha256": "6e2a97f45b36b92795882b051d3cd17d8fc6d54fa5d66118e3c023fa3b9023d0",
+    "max_to_cork_deg": 0.011871,
+    "maxima": {
+      "centre_px": 0.374953,
+      "centre_step_px": 0.559879,
+      "fill_pp": 0.208892,
+      "horizon_px": 0.264404,
+      "horizon_residual_px": 0.966611,
+      "level_deg": 15.977392,
+      "level_step_deg": 15.994758,
+      "neck_length_px": 0.541627,
+      "neck_step_deg": 0.176745,
+      "offset_px": 0.435255,
+      "rim_px": 1.217499,
+      "rock_deg": 0.133057,
+      "roll_deg": 0.016285,
+      "surface_residual_px": 0.385721
+    },
+    "maximum_changed_pixel_radius_px": 191.13334,
+    "media_sha256": "4882d8fa33c7e2772893b11ef48f370439916c7a2922284f179a6ba0f1c1dad7",
+    "misses": {
+      "centre_px": [],
+      "centre_step_px": [],
+      "fill_pp": [],
+      "horizon_px": [],
+      "horizon_residual_px": [],
+      "level_deg": [
+        148,
+        149,
+        150,
+        151,
+        152
+      ],
+      "level_step_deg": [
+        148,
+        153
+      ],
+      "neck_length_px": [],
+      "neck_step_deg": [],
+      "offset_px": [],
+      "rim_px": [],
+      "rock_deg": [],
+      "roll_deg": [],
+      "surface_residual_px": []
+    },
+    "reason": "level_deg F148: 15.94985 > 0.25",
+    "status": "reject",
+    "surface_after_deg": [
+      7.97398,
+      -7.97995,
+      -7.97995,
+      -7.97995,
+      -7.97995,
+      -7.97995,
+      7.97569
+    ],
+    "surface_before_deg": [
+      7.97398,
+      7.97924,
+      7.97924,
+      7.97924,
+      7.97924,
+      7.97924,
+      7.97569
+    ],
+    "window": [
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153
+    ]
+  },
+  "original": {
+    "adjacent_matches": 0,
+    "first_rgb_sha256": "b9abe91ce98d8de0b6961c833730a08190b4f235440ae02e4c8292d45eb9116e",
+    "frames": 300,
+    "last_rgb_sha256": "6e2a97f45b36b92795882b051d3cd17d8fc6d54fa5d66118e3c023fa3b9023d0",
+    "maxima": {
+      "centre_px": 0.374953,
+      "centre_step_px": 0.559879,
+      "fill_pp": 0.208892,
+      "horizon_px": 0.264404,
+      "horizon_residual_px": 0.966611,
+      "level_deg": 0.094249,
+      "level_step_deg": 0.107803,
+      "neck_length_px": 0.541627,
+      "neck_step_deg": 0.176745,
+      "offset_px": 0.435255,
+      "rim_px": 1.217499,
+      "rock_deg": 0.133057,
+      "roll_deg": 0.016285,
+      "surface_residual_px": 0.385721
+    },
+    "media_sha256": "6f2caa8a2a3b343a3a6711ccc5954c521ecfcf14a0e391f5de64ff5a1fa24570",
+    "misses": {
+      "centre_px": [],
+      "centre_step_px": [],
+      "fill_pp": [],
+      "horizon_px": [],
+      "horizon_residual_px": [],
+      "level_deg": [],
+      "level_step_deg": [],
+      "neck_length_px": [],
+      "neck_step_deg": [],
+      "offset_px": [],
+      "rim_px": [],
+      "rock_deg": [],
+      "roll_deg": [],
+      "surface_residual_px": []
+    },
+    "status": "pass"
+  },
+  "surface": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      150
+    ],
+    "first_rgb_sha256": "b9abe91ce98d8de0b6961c833730a08190b4f235440ae02e4c8292d45eb9116e",
+    "frames": 300,
+    "last_rgb_sha256": "6e2a97f45b36b92795882b051d3cd17d8fc6d54fa5d66118e3c023fa3b9023d0",
+    "media_sha256": "ecc1ee27aca836a6fc3b87a8208566175c045bd8fb5eddb883c3a085699e160b",
+    "reason": "unknown: surface F150",
+    "status": "unknown",
+    "unknown_frames": [
+      150
+    ]
+  }
+}

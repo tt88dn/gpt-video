@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| A half-full glass bottle rocks in a paper boat | Measure the bottle axis, fill area and waterline separately against a visible horizon. Allow an intentional camera roll that rotates the horizon too. | Attach the liquid to the bottle for a few tilted frames, keeping its area and the bottle motion intact. An obscured horizon or hidden waterline leaves the angle unverified. |
+| A plucked concert string takes the shape of two opposing loops | Track the two bridges and both halves of the string relative to the moving instrument. For the second mode require a fixed centre node and opposite signed displacements at both quarter points. | Reflect one half across its rest line during a pulse. The endpoints, centre, absolute amplitudes and total visible excursion still match. A hidden node is unknown. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.
