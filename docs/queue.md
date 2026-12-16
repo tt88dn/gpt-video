@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| A calligraphy nib draws a loop and crosses its own ink | Track the visible nib and compare the first appearance of each new ink patch with its observed sweep. Separate an already inked crossing from a fresh stroke and test a legitimate pen lift. | Exchange equal areas of new ink just behind and just ahead of the nib. The pen path, total ink area on each frame and final drawing remain correct. An obscured tip or ambiguous contact state must not count as proof. |
+| A cellist reverses the bow as the instrument tilts | Track the shoulder, elbow, wrist, grip and both ends of the bow. Locate its visible hair against the marked string in instrument coordinates. Include a legitimate change of string. | Slide the hair off the intended string for one frame without changing either bow end or the hand. A hidden wrist, an ambiguous string or a gap behind the instrument cannot prove contact. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.

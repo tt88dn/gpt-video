@@ -1,0 +1,16 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "larkspur",
+  "controls": "F245 through F249: 136 premature and 136 absent-at-first-exposure pixels per frame; 1,072 distinct first-exposure dates changed. F254 alone: an 80-pixel hole in the old upright, exchanged for blank paper. In both clips all 300 nib positions, piston states and visible ink counts and the complete final RGB frame match. F216: a 192-pixel spill during the intentional lift. Six visibility attacks at F254 give unknown.",
+  "cross_check": "Measured visible ink on the native Y plane without locating the pen. After excluding the two fixed-size cue areas, it agreed with the RGB count on 1,500 frames across the two accepted layouts, both equal-area exchanges and the air-travel spill. Whole-frame RGB hashes agree outside each edit. On each exchange frame only the specified RGB blocks trade places.",
+  "limits": "Test of the visible 2D page, a known opaque silhouette, fixed nib footprint and coloured pressure cue. It cannot date deposition under the barrel, distinguish two layers of identical ink, or establish physical contact. No audio or human real-time viewing assessment.",
+  "observation": "The pen curls through the upper loop, writes a longer low loop, rises at the right and crosses back to the left. At F216 the retracted green piston is clear of the lower flourish. At F247 premature ink sits apart from the leading point, while the faulty bar has two notches. At F254 the upright already exists; the second edit removes an 8 by 10 patch from that old line. The alternate lands four frames earlier and 44 pixels lower.",
+  "paired_sha256": "584a27501a2a187f6f18dcbeebb238850389e13848640088af0608db4f25b4f9",
+  "proof_sha256": "be2f569c3da956c78590dd28399f837c55e99e12f763c1386c59d0a9a4c72efe",
+  "reasoning_effort": "persistent",
+  "render_check": "Additional source-to-delivery comparison on both accepted layouts: classify the author's Pillow L channel below 94 and native decoded Y below 98 on the working page (x 320 to 1599, y 100 to 839, excluding the upper 160 by 124 corners). No binary mismatch in 272,256,000 samples per file including both moving markers. Maximum decoded tip step 23.087 px and step change 3.163 px or less per frame in either file. The low delivery fails the high brief at F222.",
+  "review_date": "2026-12-17",
+  "review_type": "Agent inspection of both eight-frame decoded sheets, the labelled F216, F247, F250 and F254 crops, and alternate frames through the lift from F202 to F230 on the high bar. Decoded measurements cover all frames.",
+  "reviewed_sheets": true,
+  "transfer_check": "Separate libx264 fast CRF 24, two-thread re-encodes kept the stream format but lost reliable page coverage from F17. Original: 126 unreadable frames; five-frame control: 125. Neither was approved."
+}

@@ -1,0 +1,101 @@
+{
+  "audio": null,
+  "case": "larkspur",
+  "inputs_sha256": {
+    "briefs/larkspur.json": "9b5d3492033956b4c0a51bf829bcc10be023b4c3a48691976178d25a45806197",
+    "lab/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/__main__.py": "f5466946225d82bd4511482f36c2cf5ff5e7477949fac3b08909d8295d3dbce4",
+    "lab/cases/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/cases/larkspur.py": "96b7cad060c53fa781b6ff2ae2c366682813faf62c0b0e1771c7346cc40ea6c8",
+    "lab/challenges.py": "985fe77ef3ca979aeb08181f5ad352df546f78c0befaf29b950ad13a9ad5b9ed",
+    "lab/core.py": "946692604735fc843d9a9d4ef86005c25e4cc61deaf7e3f5521c2580437672c6",
+    "lab/motion/requirements.txt": "ac5965b24e190ce78acb925a8a0aebbe0ea29fc038c5abe33bc49c4370ed08fe",
+    "lab/paint.py": "f2c45e1970571857e0aa7b0b77c6b492c9885ef2f18094b42b7c1a9a82faa11b",
+    "lab/quality.py": "cb90a19f1ccb067e00f3b43626dae296c54f15e43873354936f0969866468462",
+    "lab/scenes/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/scenes/larkspur.py": "ceb844f3f00b68ac3fa7656606520b5d5f2f0b308396e4f10cb8934a4ae67a9c",
+    "requirements.txt": "a509c49afed3ace9d354d2661e03c151c762d6c300da77c3c3b354be6a364615",
+    "skills/larkspur/SKILL.md": "4c04ee04e79ae01eee7379f01cc504b9647f5d6ade1f8ebce02973d04261712b",
+    "tools/larkspur_pair.py": "211facd6f7634fd511e17153dac3c97ab12915e0b57d0244313dc0589699ca5d"
+  },
+  "media_bytes": 574680,
+  "media_sha256": "9013668c5a02d6943df6c322c148a8ee6740e4b6d92a66958dfd1889f7776c5f",
+  "negative_control": {
+    "mutation": "exchange exposed ink and blank paper on F245 through F249",
+    "reason": "ink F245: 136 ahead, 136 late, 0 erased",
+    "rejected": true
+  },
+  "picture": {
+    "adjacent_crc_matches": 0,
+    "contact_sheet_frames": [
+      0,
+      62,
+      102,
+      174,
+      216,
+      247,
+      254,
+      299
+    ],
+    "frames_tested": 300,
+    "measurements": {
+      "bar": "high",
+      "bar_contact_frames": [
+        226,
+        280
+      ],
+      "bar_y": 560,
+      "first_contact_frames": [
+        16,
+        206
+      ],
+      "fresh_pixels": 100521,
+      "last_new_frame": 285,
+      "library": "opencv-python-headless 4.13.0.92",
+      "lifted_frames": 54,
+      "old_ink_under_bar_px": 2736,
+      "opencv": "4.13.0",
+      "piston_reads": 300,
+      "redisplayed_pixels": 52169,
+      "stroke_one_pixels": 83476,
+      "thresholds": [
+        90,
+        100
+      ],
+      "tip_across_existing_ink": [
+        253,
+        254,
+        255,
+        256,
+        267,
+        268,
+        269,
+        270
+      ],
+      "tip_reads": 300,
+      "unknown_frames": 0,
+      "visible_pixel_tolerance": 0
+    }
+  },
+  "schema": 1,
+  "sheet_sha256": "f3dfacb0c28f3c2d2f259e7cdc3b09fc3bcb77c22ae06a4ce101cf76006e965e",
+  "streams": {
+    "audio": null,
+    "color": "BT.709 limited",
+    "exact_pts": 300,
+    "fps": 60,
+    "frames": 300,
+    "height": 1080,
+    "sar": "1:1",
+    "seconds": 5.0,
+    "start_pts": 0,
+    "video": "H.264 yuv420p",
+    "width": 1920
+  },
+  "toolchain": {
+    "ffmpeg": "7.1.6-0+deb13u1",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "python": "3.12.16"
+  }
+}
