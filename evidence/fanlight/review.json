@@ -1,0 +1,15 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "calibration": "A fixed crop left parts of two gold bezels behind at the ends of the interval. The corrected intervention follows the travelling band in four-pixel steps. At all five frames the full decorations move intact. The paired checker recovers the exact swaps in RGB and checks both stone displacements.",
+  "case": "fanlight",
+  "controls": "The central pair displaces three adjacent gaps at F148\u2013152. The incoming steps into F148 and F153 fail. The pivot, leaf and outer opening are identical; radius and mean angle remain within tolerance, not exactly equal. A covered stone and joined stones each block approval. Paired spacing passes its own brief and fails the even one.",
+  "independent_decode": "OpenCV VideoCapture independently decoded the exact original, corrected pinch and paired-spacing files, each with 300 distinct BGR frame hashes and timestamp errors below 0.0001 ms. Using a second colour threshold and contour box centres instead of centroids, the middle sector at F150 measured 14.994 degrees in both valid clips and 7.795 degrees in the altered one.",
+  "limits": "Visible front-facing ordered tip stones and two axis landmarks only. No certification of unseen rib shafts, crossing identity, textile mechanics, print or tassel motion, perspective, other palettes or movement between samples.",
+  "observation": "The cranes flank a rising mountain silhouette on the opening fan. The rim sweeps right, opens across the centre and returns from the left. The two stones over the sun spread evenly in the original and nearly halve their gap in the fault. On F153 the spacing recovers abruptly.",
+  "paired_sha256": "010598fa7786fc151e669e273e95beaa2f1527e3eb4436298c280bb53d68c5e9",
+  "proof_sha256": "cbcacec5d60ae5ca5640db0ad062a2c4d869e6b5e6b3852fc9376496dfadc92e",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-17",
+  "review_type": "Agent review of both decoded sheets, both full spacing patterns sampled every 12 frames, the loop boundary (F296 through F299 and F0 through F3), the F146\u2013153 opening reversal, the F147\u2013153 fault strip and the two separate visibility failures. Silent. No human real-time playback or audience study.",
+  "reviewed_sheets": true
+}

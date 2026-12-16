@@ -1,0 +1,137 @@
+{
+  "audio": null,
+  "case": "fanlight",
+  "inputs_sha256": {
+    "briefs/fanlight.json": "9fb3c30aab2ea771fd81ad2eb589513c3e7729c976cabc7c55b3d8ea0f07d39b",
+    "lab/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/__main__.py": "f5466946225d82bd4511482f36c2cf5ff5e7477949fac3b08909d8295d3dbce4",
+    "lab/cases/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/cases/fanlight.py": "d0ba09c0a47d9983be53d74440d987db9a01c635e3788424b0fc90560f1fe439",
+    "lab/challenges.py": "985fe77ef3ca979aeb08181f5ad352df546f78c0befaf29b950ad13a9ad5b9ed",
+    "lab/core.py": "946692604735fc843d9a9d4ef86005c25e4cc61deaf7e3f5521c2580437672c6",
+    "lab/motion/requirements.txt": "ac5965b24e190ce78acb925a8a0aebbe0ea29fc038c5abe33bc49c4370ed08fe",
+    "lab/paint.py": "f2c45e1970571857e0aa7b0b77c6b492c9885ef2f18094b42b7c1a9a82faa11b",
+    "lab/quality.py": "cb90a19f1ccb067e00f3b43626dae296c54f15e43873354936f0969866468462",
+    "lab/scenes/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/scenes/fanlight.py": "1f565988bbdbdb5acea9abbdab0d7592dfc323ee9c56264116b54cfa02bc589c",
+    "requirements.txt": "a509c49afed3ace9d354d2661e03c151c762d6c300da77c3c3b354be6a364615",
+    "skills/fanlight/SKILL.md": "5c02ca76bf8793e2f5df17a5245b0212407159751e4bdd55970ca3cff18ebc75",
+    "tools/fanlight_pair.py": "d4c6151360b78277ea31af16bdb4bd06851c0d11cbf249ea0aefe32745384797"
+  },
+  "media_bytes": 6855495,
+  "media_sha256": "27e1f76c866020dbd3018f4e726ddabf5829757ecc1cb3ebb4d4d6dcde36abaa",
+  "negative_control": {
+    "mutation": "pinch only the middle pair of tips F148-152",
+    "reason": "sector_deg F148: 7.19530 > 0.14",
+    "rejected": true
+  },
+  "picture": {
+    "adjacent_crc_matches": 0,
+    "contact_sheet_frames": [
+      0,
+      49,
+      88,
+      130,
+      150,
+      171,
+      225,
+      299
+    ],
+    "frames_tested": 300,
+    "measurements": {
+      "leaves": 300,
+      "library": "opencv-python-headless 4.13.0.92",
+      "limits": {
+        "edges_deg": 0.15,
+        "leaf_radius_px": 1,
+        "local_deg": 0.38,
+        "local_step_deg": 0.46,
+        "mean_deg": 0.11,
+        "opening_deg": 0.15,
+        "pivot_px": 0.85,
+        "pivot_step_px": 1.15,
+        "radius_px": 0.92,
+        "radius_step_px": 1.28,
+        "roll_deg": 0.35,
+        "roll_step_deg": 0.44,
+        "sector_deg": 0.14,
+        "sector_step_deg": 0.18,
+        "tip_step_px": 1.25
+      },
+      "maxima": {
+        "edges_deg": 0.056021,
+        "leaf_radius_px": 0.606639,
+        "local_deg": 0.210463,
+        "local_step_deg": 0.297525,
+        "mean_deg": 0.038789,
+        "opening_deg": 0.078638,
+        "pivot_px": 0.416097,
+        "pivot_step_px": 0.559882,
+        "radius_px": 0.659657,
+        "radius_step_px": 0.920093,
+        "roll_deg": 0.194453,
+        "roll_step_deg": 0.287263,
+        "sector_deg": 0.065989,
+        "sector_step_deg": 0.089924,
+        "tip_step_px": 0.755627
+      },
+      "opencv": "4.13.0",
+      "opening_deg": {
+        "0": 43.958073,
+        "140": 163.684639,
+        "150": 165.00778,
+        "160": 163.689736,
+        "225": 104.500648,
+        "299": 44.012272,
+        "75": 104.493782
+      },
+      "pivots": 300,
+      "sector_range_deg": [
+        3.953377,
+        15.031125
+      ],
+      "sectors": 3300,
+      "spacing": "even",
+      "tips": 3600,
+      "worst_frames": {
+        "edges_deg": 180,
+        "leaf_radius_px": 90,
+        "local_deg": 191,
+        "local_step_deg": 105,
+        "mean_deg": 244,
+        "opening_deg": 96,
+        "pivot_px": 270,
+        "pivot_step_px": 245,
+        "radius_px": 180,
+        "radius_step_px": 161,
+        "roll_deg": 191,
+        "roll_step_deg": 105,
+        "sector_deg": 245,
+        "sector_step_deg": 65,
+        "tip_step_px": 244
+      },
+      "wrap_step_tested": true
+    }
+  },
+  "schema": 1,
+  "sheet_sha256": "b5a622324802dda4e2a71b18aa2c96d609c39ae3914354d7dddaf4b042cb81bf",
+  "streams": {
+    "audio": null,
+    "color": "BT.709 limited",
+    "exact_pts": 300,
+    "fps": 60,
+    "frames": 300,
+    "height": 1080,
+    "sar": "1:1",
+    "seconds": 5.0,
+    "start_pts": 0,
+    "video": "H.264 yuv420p",
+    "width": 1920
+  },
+  "toolchain": {
+    "ffmpeg": "7.1.6-0+deb13u1",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "python": "3.12.16"
+  }
+}
