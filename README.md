@@ -2,7 +2,7 @@
 
 **A video skill earns its place by rendering a scene and catching a deliberately bad version.**
 
-Thirty-three original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
+Thirty-four original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
 
 | Study | What happens | What the test caught |
 |---|---|---|
@@ -39,6 +39,7 @@ Thirty-three original, editable studies. No borrowed footage, font downloads, sa
 | [Fanlight](skills/fanlight/SKILL.md) · [proof](evidence/fanlight/proof.json) | A painted fan opens to reveal two cranes over the mountains, then folds again. 5 s · landscape · silent. | [Two inner tips slipped](evidence/fanlight/comparison.jpg) for five frames. All twelve were visible and the outer opening stayed exactly right. |
 | [Daybeam](skills/daybeam/SKILL.md) · [proof](evidence/daybeam/proof.json) | A desk lamp reaches out to wake a flower. 5 s · landscape · silent. | [The elbow flipped](evidence/daybeam/comparison.jpg) for five frames. The blue and green centres never left their paths and both link lengths still passed. |
 | [Windrose](skills/windrose/SKILL.md) · [proof](evidence/windrose/proof.json) | A flower rides on a red paper kite above the tea terraces. 5 s · landscape · silent. | [The flower slid left](evidence/windrose/comparison.jpg) for five frames. It landed closer to the average of the four studs, but farther from the actual centre. |
+| [Nightleaf](skills/nightleaf/SKILL.md) · [proof](evidence/nightleaf/proof.json) | A paper forest slides across an owl in a pop-up book. 5 s · landscape · silent. | [An eye on the wrong side](evidence/nightleaf/comparison.jpg). The two windows, ink area, bounding box and centre still agree. |
 
 <table><tr>
 <td width="25%"><a href="evidence/seedling/sheet.jpg"><img src="evidence/seedling/sheet.jpg" alt="Droplet misses a sad planter, then a second drop makes the flower bloom"></a></td>
@@ -113,7 +114,9 @@ Thirty-three original, editable studies. No borrowed footage, font downloads, sa
 
 **Windrose: [centred](evidence/windrose/sheet.jpg) · [low print](evidence/windrose/alternate.jpg) · [paired controls](evidence/windrose/paired.json) · [checking the projection](docs/complex-motion.md#windrose-the-centre-is-not-the-average).** Run `python -m lab run windrose` and `python -m tools.windrose_pair`. At F75, trace a line from the blue stud to the green one. In the right crop the flower sits to the left of that line even though it looks centred between the side studs.
 
-These are contact sheets from **decoded delivery files**, not storyboard sketches. The thirty-three studies cover 10,852 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
+**Nightleaf: [original](evidence/nightleaf/sheet.jpg) · [wider cutouts](evidence/nightleaf/alternate.jpg) · [paired trace](evidence/nightleaf/paired.json) · [checking visibility](docs/complex-motion.md#nightleaf-which-side-of-the-paper).** Run `python -m lab run nightleaf` and `python -m tools.nightleaf_pair`. At F103 the upper window should reveal a dark red pupil. In the faulty crop it sits on the green paper instead. Both images contain 24,155 warm pixels in the owl region.
+
+These are contact sheets from **decoded delivery files**, not storyboard sketches. The thirty-four studies cover 11,152 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
 
 ## Run a study
 
@@ -128,7 +131,7 @@ python -m lab run resonance
 python -m lab audit resonance --local
 ```
 
-The second requirements file pins OpenCV for Bloomwork, Stillwater, Sidekick, Highwire, Inkfold, Crosslight, Umbra, Wayfinder, Upstage, Hedgerow, Heartline, Skybraid, Seaglass, Overtone, Inkfall, Fanlight, Daybeam, Windrose and the full test suite. It is not needed to audit existing receipts or run the other fifteen studies. Keep the optional human-footage environment separate.
+The second requirements file pins OpenCV for Bloomwork, Stillwater, Sidekick, Highwire, Inkfold, Crosslight, Umbra, Wayfinder, Upstage, Hedgerow, Heartline, Skybraid, Seaglass, Overtone, Inkfall, Fanlight, Daybeam, Windrose, Nightleaf and the full test suite. It is not needed to audit existing receipts or run the other fifteen studies. Keep the optional human-footage environment separate.
 
 Open **`build/resonance/resonance.mp4`**. The same folder contains `sheet.jpg` and `proof.json`. A rerun replaces that case's local outputs only after its checks pass. It does not update the repository's reviewed evidence.
 
@@ -144,7 +147,7 @@ Change `open_at` in [the camera brief](briefs/aperture.json) from 57 to 73. Now 
 
 ## What is verified?
 
-Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these thirty-three studies. The two musical studies used separate visual and audio authoring passes. **Python, Pillow, NumPy, OpenCV and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The thirty-three renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
+Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these thirty-four studies. The two musical studies used separate visual and audio authoring passes. **Python, Pillow, NumPy, OpenCV and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The thirty-four renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
 
 The runner checks rational presentation times, dimensions, stream origins, duration, colour tags and a full RGB decode. Each profile adds its own physical observation. For example, Resonance checks 2,880 flower states against 21 audio attacks, with zero measured sample lag on this build. No adjacent decoded RGB checksums matched. That is not proof of perfect motion or audience comprehension. Different encoders can produce different file hashes.
 

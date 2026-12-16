@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| A pop-up picture book opens a little forest | Watch a small owl disappear behind a moving paper hill. Compare its visible silhouette to the intersection of its reference shape with the measured opening. Use a second cutout with a deliberately wider window. | Keep the owl's centre and visible area unchanged but show its eyes through the wrong side of the opening. An unobservable edge or a completely covered owl cannot establish the hidden pose. |
+| A hand-cranked scoreboard crosses 099 to 100 and back | Read three independently marked number wheels and the crank through a forward carry and a reverse borrow. Check the permitted order of changes, not just each final number. Repeat with a deliberately staggered carry under a second brief. | Move the hundreds wheel one notch too soon while keeping all three endpoints and the total turn of each wheel correct. A covered or ambiguous digit cannot prove a carry. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.

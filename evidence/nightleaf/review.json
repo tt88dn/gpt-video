@@ -1,0 +1,15 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "nightleaf",
+  "controls": "Two detached squares appear on the forest in the altered F101 through F105. The upper one carries the missing pupil. They are absent in both surrounding frames. The separate small yellow spot on the pupil and the one on opaque paper are visible in the matched crops.",
+  "cross_check": "A second OpenCV VideoCapture pass used BGR to HSV, (H < 38 or H > 161), S > 34, V >= 105 in the same ROI. Only the five edited frames differ. At F103 this more restrictive mask measures 23,756 pixels on either side and the x centroid changes by 0.156 px, with y unchanged. Exact moment equality applies to the declared RGB mask, not every possible classifier.",
+  "limits": "A visible-ink and exposed-pupil check, not recovery of hidden anatomy, every feather, or an approval of motion between samples. Thin residuals, anti-aliased boundaries, other inks and the surrounding book are outside the local comparison.",
+  "observation": "The teal hill moves left over the orange owl. The upper window pauses at the left eye while the lower one shows the breast and wing. Both holes move clear of the owl before the hill returns. The larger windows show more of the eye ring and feathers, with the same path.",
+  "paired_sha256": "8b3e5a7ee7c8492aed2c11d8b5e5575a2eb3100e6e2d4384be8e296ded44c4ce",
+  "proof_sha256": "a4a8597c8fbe8a403da536d875e0f9ff18f96b1033887686457c2b83a60156d7",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-17",
+  "review_type": "Agent inspection of the two decoded sheets, matched comparison, the original every 15 frames plus F146, F147, F198, F199 and F299, and both files at F100 through F106. Silent. No real-time human playback or audience study.",
+  "reviewed_sheets": true,
+  "transfer_check": "A second libx264 encode of both baseline and swap (fast, 2 threads, CRF 24, yuv420p) left 15 of 300 frames in each without a reliable edge or rim, starting at F26. The visible swap still failed on F101 through F105 in the second copy. Neither transcode is approved."
+}
