@@ -1,0 +1,348 @@
+{
+  "alternate": {
+    "measurements": {
+      "area_range_px2": [
+        7753,
+        26877
+      ],
+      "connection_floor_px": 4,
+      "first_detached": 166,
+      "free_frames": 134,
+      "gap_range_px": [
+        14,
+        383
+      ],
+      "joined_frames": 166,
+      "library": "opencv-python-headless 4.13.0.92",
+      "limits": {
+        "area_px2": 230,
+        "bodies": 0,
+        "bounds_px": 1.55,
+        "gap_px": 1.5,
+        "glint_px": 0.85,
+        "glint_step_px": 1.15,
+        "lip_px": 0.95,
+        "lip_step_px": 1.25,
+        "lower_edge_px": 1.4,
+        "neck_px": 1.6
+      },
+      "lip_glint_pairs": 300,
+      "maxima": {
+        "area_px2": 195.971097,
+        "bodies": 0.0,
+        "bounds_px": 1.236152,
+        "gap_px": 1.27555,
+        "glint_px": 0.407106,
+        "glint_step_px": 0.62871,
+        "lip_px": 0.654172,
+        "lip_step_px": 0.859556,
+        "lower_edge_px": 1.233418,
+        "neck_px": 1.446064
+      },
+      "min_neck_px": 8,
+      "opencv": "4.13.0",
+      "worst_frames": {
+        "area_px2": 219,
+        "bodies": 0,
+        "bounds_px": 10,
+        "gap_px": 229,
+        "glint_px": 45,
+        "glint_step_px": 120,
+        "lip_px": 231,
+        "lip_step_px": 219,
+        "lower_edge_px": 64,
+        "neck_px": 142
+      }
+    },
+    "media_sha256": "51bf3727125f7055030a95a24e024f1a49eab41b13d2c41e8942275764b06d97",
+    "negative_control": {
+      "mutation": "add and compensate an 8 px thread F166-170",
+      "reason": "bodies F166: 1.00000 > 0",
+      "rejected": true
+    },
+    "rejected_under_original": "bodies F150: 1.00000 > 0",
+    "release": 166
+  },
+  "alternate_sheet_sha256": "8ba40cfe01f97ef9544ec38681115f1aa89e499e56f041b2560fa9d2922ff798",
+  "comparison_sha256": "0349e4027377923ff5b84a592995078f78022faed2a05e87283e12af84f2c9c0",
+  "frame_index_origin": 0,
+  "glint": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      152
+    ],
+    "first_rgb_sha256": "61f8fb2ca22f9ec1331fe7c891433e6773b524fdfd6395b8dcdfaefc2627bc86",
+    "frames": 300,
+    "last_rgb_sha256": "85dabb7ddb92f4d42aac48977878d179813f6ba517439b0ac57242fc365fbf9d",
+    "media_sha256": "00c78a197aa74741c4f1e66b391bf3b65d0e016501ded6cfa872b637ba915efe",
+    "reason": "unknown: glint F152",
+    "status": "unknown",
+    "unknown_frames": [
+      152
+    ]
+  },
+  "limits": {
+    "area_px2": 230,
+    "bodies": 0,
+    "bounds_px": 1.55,
+    "gap_px": 1.5,
+    "glint_px": 0.85,
+    "glint_step_px": 1.15,
+    "lip_px": 0.95,
+    "lip_step_px": 1.25,
+    "lower_edge_px": 1.4,
+    "neck_px": 1.6
+  },
+  "longtip": {
+    "adjacent_matches": 0,
+    "bodies": 2,
+    "changed_frames": [
+      152
+    ],
+    "first_rgb_sha256": "61f8fb2ca22f9ec1331fe7c891433e6773b524fdfd6395b8dcdfaefc2627bc86",
+    "frames": 300,
+    "gap_px": 10,
+    "last_rgb_sha256": "85dabb7ddb92f4d42aac48977878d179813f6ba517439b0ac57242fc365fbf9d",
+    "maxima": {
+      "area_px2": 202.971097,
+      "bodies": 0.0,
+      "bounds_px": 1.229156,
+      "gap_px": 6.0,
+      "glint_px": 0.405236,
+      "glint_step_px": 0.637714,
+      "lip_px": 0.732193,
+      "lip_step_px": 0.818994,
+      "lower_edge_px": 1.247887,
+      "neck_px": 1.446064
+    },
+    "media_sha256": "a264e2fc2f3bc4cd1324446329b4bdbd2a252857c773d1e2a7018bca5b4ed43c",
+    "misses": {
+      "area_px2": [],
+      "bodies": [],
+      "bounds_px": [],
+      "gap_px": [
+        152
+      ],
+      "glint_px": [],
+      "glint_step_px": [],
+      "lip_px": [],
+      "lip_step_px": [],
+      "lower_edge_px": [],
+      "neck_px": []
+    },
+    "reason": "gap_px F152: 6.00000 > 1.5",
+    "status": "reject"
+  },
+  "original": {
+    "adjacent_matches": 0,
+    "first_rgb_sha256": "61f8fb2ca22f9ec1331fe7c891433e6773b524fdfd6395b8dcdfaefc2627bc86",
+    "frames": 300,
+    "last_rgb_sha256": "85dabb7ddb92f4d42aac48977878d179813f6ba517439b0ac57242fc365fbf9d",
+    "maxima": {
+      "area_px2": 202.971097,
+      "bodies": 0.0,
+      "bounds_px": 1.229156,
+      "gap_px": 1.266509,
+      "glint_px": 0.405236,
+      "glint_step_px": 0.637714,
+      "lip_px": 0.732193,
+      "lip_step_px": 0.818994,
+      "lower_edge_px": 1.247887,
+      "neck_px": 1.446064
+    },
+    "media_sha256": "31b54da6ecb2cac2d725a45e7786640d1999b39f43b21b1014fdac8f659e5687",
+    "misses": {
+      "area_px2": [],
+      "bodies": [],
+      "bounds_px": [],
+      "gap_px": [],
+      "glint_px": [],
+      "glint_step_px": [],
+      "lip_px": [],
+      "lip_step_px": [],
+      "lower_edge_px": [],
+      "neck_px": []
+    },
+    "status": "pass"
+  },
+  "sliver": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      152
+    ],
+    "first_rgb_sha256": "61f8fb2ca22f9ec1331fe7c891433e6773b524fdfd6395b8dcdfaefc2627bc86",
+    "frames": 300,
+    "last_rgb_sha256": "85dabb7ddb92f4d42aac48977878d179813f6ba517439b0ac57242fc365fbf9d",
+    "media_sha256": "b1639669226a8976349d41f24768df4e0546354fb98326d3eb6f7a937be6c84e",
+    "reason": "unknown: neck F152",
+    "status": "unknown",
+    "unknown_frames": [
+      152
+    ]
+  },
+  "thread": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      150,
+      151,
+      152,
+      153,
+      154
+    ],
+    "exact_rgb_interventions": 5,
+    "first_detached": 155,
+    "first_rgb_sha256": "61f8fb2ca22f9ec1331fe7c891433e6773b524fdfd6395b8dcdfaefc2627bc86",
+    "frames": 300,
+    "identical_areas": 300,
+    "identical_bounds": 300,
+    "identical_lip_glint_pairs": 300,
+    "last_rgb_sha256": "85dabb7ddb92f4d42aac48977878d179813f6ba517439b0ac57242fc365fbf9d",
+    "maxima": {
+      "area_px2": 202.971097,
+      "bodies": 1.0,
+      "bounds_px": 1.229156,
+      "gap_px": 16.0,
+      "glint_px": 0.405236,
+      "glint_step_px": 0.637714,
+      "lip_px": 0.732193,
+      "lip_step_px": 0.818994,
+      "lower_edge_px": 1.247887,
+      "neck_px": 8.0
+    },
+    "media_sha256": "efba6224310f6e84a25c94cdc4d8c25d31783868761faafb1ab15e4fcebec64e",
+    "misses": {
+      "area_px2": [],
+      "bodies": [
+        150,
+        151,
+        152,
+        153,
+        154
+      ],
+      "bounds_px": [],
+      "gap_px": [
+        150,
+        151,
+        152,
+        153,
+        154
+      ],
+      "glint_px": [],
+      "glint_step_px": [],
+      "lip_px": [],
+      "lip_step_px": [],
+      "lower_edge_px": [],
+      "neck_px": [
+        150,
+        151,
+        152,
+        153,
+        154
+      ]
+    },
+    "original": {
+      "area_px2": [
+        26877,
+        26749,
+        26748,
+        26749,
+        26749,
+        26749,
+        26747
+      ],
+      "bodies": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "gap_px": [
+        0,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "neck_px": [
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "pixels_per_frame_added": 128,
+    "pixels_per_frame_removed": 128,
+    "reason": "bodies F150: 1.00000 > 0",
+    "status": "reject",
+    "thread": {
+      "area_px2": [
+        26877,
+        26749,
+        26748,
+        26749,
+        26749,
+        26749,
+        26747
+      ],
+      "bodies": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "gap_px": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16
+      ],
+      "neck_px": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        0
+      ]
+    },
+    "window": [
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155
+    ]
+  },
+  "veil": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      152
+    ],
+    "first_rgb_sha256": "61f8fb2ca22f9ec1331fe7c891433e6773b524fdfd6395b8dcdfaefc2627bc86",
+    "frames": 300,
+    "last_rgb_sha256": "85dabb7ddb92f4d42aac48977878d179813f6ba517439b0ac57242fc365fbf9d",
+    "media_sha256": "9c3932344a987453222e43fd158a8aad583e137b10d481298068e66ec71b0e7b",
+    "reason": "unknown: paper F152",
+    "status": "unknown",
+    "unknown_frames": [
+      152
+    ]
+  }
+}

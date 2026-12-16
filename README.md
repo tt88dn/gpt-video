@@ -2,7 +2,7 @@
 
 **A video skill earns its place by rendering a scene and catching a deliberately bad version.**
 
-Twenty-nine original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
+Thirty original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
 
 | Study | What happens | What the test caught |
 |---|---|---|
@@ -35,6 +35,7 @@ Twenty-nine original, editable studies. No borrowed footage, font downloads, sam
 | [Skybraid](skills/skybraid/SKILL.md) · [proof](evidence/skybraid/proof.json) | A paper sun and moon swing inside a two-colour braid. 5 s · landscape · silent. | [The middle crossing flipped](evidence/skybraid/comparison.jpg) for five frames. Both paths, all four flower centres and the final picture stayed the same. |
 | [Seaglass](skills/seaglass/SKILL.md) · [proof](evidence/seaglass/proof.json) | A seabird ferries a whale in a half-full flask on a rocking paper boat. 5 s · landscape · silent. | [The surface followed the cork](evidence/seaglass/comparison.jpg) for five frames. The amount of water, the flask and the distant horizon still matched. |
 | [Overtone](skills/overtone/SKILL.md) · [proof](evidence/overtone/proof.json) | Two peacocks frame a silver-blue string. One arch rises while the other dips. 5 s · landscape · silent. | [Both arches point up](evidence/overtone/comparison.jpg) for five frames. All 360,000 distances from rest still matched. |
+| [Inkfall](skills/inkfall/SKILL.md) · [proof](evidence/inkfall/proof.json) | A bead of ink pinches off a moving glass pen above a paper boat. 5 s · landscape · silent. | [A thread held on](evidence/inkfall/comparison.jpg) for five extra frames. Every ink area, outer box and pair of anchors matched. |
 
 <table><tr>
 <td width="25%"><a href="evidence/seedling/sheet.jpg"><img src="evidence/seedling/sheet.jpg" alt="Droplet misses a sad planter, then a second drop makes the flower bloom"></a></td>
@@ -101,7 +102,9 @@ Twenty-nine original, editable studies. No borrowed footage, font downloads, sam
 
 **Overtone: [second mode](evidence/overtone/sheet.jpg) · [fundamental](evidence/overtone/alternate.jpg) · [paired controls](evidence/overtone/paired.json) · [reading the string](docs/complex-motion.md#overtone-the-sign-of-a-string).** Run `python -m lab run overtone` and `python -m tools.overtone_pair`. Watch where the string crosses the line from the moon to the sun. In the second mode it stays halfway between them. In the fundamental it sweeps up and down.
 
-These are contact sheets from **decoded delivery files**, not storyboard sketches. The twenty-nine studies cover 9,652 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
+**Inkfall: [early release](evidence/inkfall/sheet.jpg) · [late release](evidence/inkfall/alternate.jpg) · [paired controls](evidence/inkfall/paired.json) · [checking the gap](docs/complex-motion.md#inkfall-the-last-thread).** Run `python -m lab run inkfall` and `python -m tools.inkfall_pair`. Check the narrow space above the ink at F152. Adding a thin thread there and cutting a fleck out of the bead changes the number of bodies without changing the number of ink pixels.
+
+These are contact sheets from **decoded delivery files**, not storyboard sketches. The thirty studies cover 9,952 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
 
 ## Run a study
 
@@ -116,7 +119,7 @@ python -m lab run resonance
 python -m lab audit resonance --local
 ```
 
-The second requirements file pins OpenCV for Bloomwork, Stillwater, Sidekick, Highwire, Inkfold, Crosslight, Umbra, Wayfinder, Upstage, Hedgerow, Heartline, Skybraid, Seaglass, Overtone and the full test suite. It is not needed to audit existing receipts or run the other fifteen studies. Keep the optional human-footage environment separate.
+The second requirements file pins OpenCV for Bloomwork, Stillwater, Sidekick, Highwire, Inkfold, Crosslight, Umbra, Wayfinder, Upstage, Hedgerow, Heartline, Skybraid, Seaglass, Overtone, Inkfall and the full test suite. It is not needed to audit existing receipts or run the other fifteen studies. Keep the optional human-footage environment separate.
 
 Open **`build/resonance/resonance.mp4`**. The same folder contains `sheet.jpg` and `proof.json`. A rerun replaces that case's local outputs only after its checks pass. It does not update the repository's reviewed evidence.
 
@@ -132,7 +135,7 @@ Change `open_at` in [the camera brief](briefs/aperture.json) from 57 to 73. Now 
 
 ## What is verified?
 
-Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these twenty-nine studies. The two musical studies used separate visual and audio authoring passes. **Python, Pillow, NumPy, OpenCV and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The twenty-nine renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
+Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these thirty studies. The two musical studies used separate visual and audio authoring passes. **Python, Pillow, NumPy, OpenCV and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The thirty renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
 
 The runner checks rational presentation times, dimensions, stream origins, duration, colour tags and a full RGB decode. Each profile adds its own physical observation. For example, Resonance checks 2,880 flower states against 21 audio attacks, with zero measured sample lag on this build. No adjacent decoded RGB checksums matched. That is not proof of perfect motion or audience comprehension. Different encoders can produce different file hashes.
 

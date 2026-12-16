@@ -1,0 +1,15 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "calibration": "Chroma subsampling shifts the red channel at the outside of the cyan glint. Require a solid 9 by 9 central patch, check the full glint size and area, and keep the surrounding liquid mask independent. A test translation that introduced the bow into the observation strip returned unknown as required.",
+  "case": "inkfall",
+  "controls": "The five altered frames add and remove exactly 128 pixels each. The gap-only control has two components but six pixels too little space. A two-pixel strand, rose cover or obscured glint each returned unknown at F152. The later release passes at F166, fails under the F150 brief and rejects its own five-frame delay.",
+  "independent_decode": "OpenCV VideoCapture decoded the same original, matched thread and F166 alternate hashes with 300 distinct BGR SHA-256 values per file and timestamp error below 0.0001 ms. In rows 385 through 394 and columns 950 through 969, counting pixels below red 100 gave eight per row on the last joined frame and zero on the next six for both timings. The matched control instead kept eight through F154, then zero at F155.",
+  "limits": "One visible side view, fixed camera and calibrated palette. No claim about fluid volume, hidden connections, inter-frame behaviour, artistic quality, the birds, boat impact or occluders indistinguishable from the background.",
+  "observation": "From F149 to F150 the dark thread disappears and the cream paper becomes visible. The altered bead has a pale fleck below its upper highlight and remains attached through F154. At F299 the bead is above the bow. The alternate is still higher.",
+  "paired_sha256": "4f15eab647ddfb47d936a9b2ca363ad3b003c0bb1a2df1f9244ed9b6eb52d30c",
+  "proof_sha256": "4a515a80b209c9d7ccf8193371bd3cd295327af73639914a22d3f45e63df768d",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-17",
+  "review_type": "Agent review of the two decoded sheets, both timings sampled every 13 frames, seven-frame neck strips around both releases, the equal-area control and the four separate F152 edits. Silent. No human real-time playback or audience review.",
+  "reviewed_sheets": true
+}

@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| An illustrated drop pinches off a glass pipette | Compare the liquid area, number of connected bodies and width of the gap beneath the moving tip. Verify the planned join, separation and free flight. | Leave a thin thread joining the drop to the tip for five extra frames. Remove an equal area inside the bulb so total area and outer bounds still look right. A hidden gap or unresolved thread is unknown. |
+| A painted fan opens and folds around a moving pivot | Recover the pivot and ordered rib tips. Check each sector angle, radius and incoming step during opening, reversal and closing. | Slide two inner tips toward each other around their arc for five frames. The number of ribs, total opening, radii and average direction stay right. Test intentional uneven spacing separately. Resolved positions are required even in the narrowest pose. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.
