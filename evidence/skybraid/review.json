@@ -1,0 +1,15 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "calibration": "Gold edging initially produced short false rose segments in the decoded overlap. Requiring at least as much blue as green in the rose lane separates those highlights. The 33 lanes still have to show exactly one uninterrupted upper core and exactly one gap apiece on the lower ribbon.",
+  "case": "skybraid",
+  "controls": "The isolated swap changed only F148-152. All 900 crossing positions, 1,800 fitted slopes, 1,200 endpoints and the final image remained identical. A covered arm and a covered centre were unknown separately. The inverse design passes, rejects its own swap and fails against the original order on F0.",
+  "independent_decode": "A separate OpenCV VideoCapture decode of the original, swap and inverse found 300 different RGB SHA-256 values per file and checked all presentation times within 0.0001 ms. A red versus green cross-check in 14 by 14 centre patches agreed on all 2,700 orders. These patches are not the acceptance gate.",
+  "limits": "Fixed-camera illustration with known colours and straight crossing stems. The tests cover sampled visible cores, arms and rosette positions, not hidden fibres, physical tension, every bend, the sun and moon expressions, or general footage.",
+  "observation": "The sun blinks in the left loop, the moon sleeps in the right. At F75 the rosettes are farthest right and the right loop is taller. By F150 the left loop is taller. Rose runs above jade between them in the original, but jade covers it on the five centre crops in the faulty sequence. The inverse design uses jade in the middle throughout.",
+  "paired_sha256": "cfbd7306137999f7e2a75d7213d6e874b586843179dd6fb99a1f0b16f959e911",
+  "proof_sha256": "79f698e0090b8e2fc83ad3b9f5c66d7956f1e1984b9d2c5ed949380b8c8bb1b6",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-16",
+  "review_type": "Agent inspection of both eight-frame decoded sheets, the matched comparison, 30 centre crops at ten-frame intervals, and F147-153 strips from the original, fault and reversed design. No real-time human playback, audio or audience testing.",
+  "reviewed_sheets": true
+}

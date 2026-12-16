@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| Two coloured ribbons in a moving paper braid | Recover both paths from the free spans on either side of each crossing. Test which colour actually continues across the overlap, with alternating over-and-under order and a valid reversed pattern. | Flip the layer order at just one crossing for a few frames. Both paths, all endpoints and the final braid remain correct. An obscured free span is not enough evidence to reconstruct the crossing. |
+| A half-full glass bottle rocks in a paper boat | Measure the bottle axis, fill area and waterline separately against a visible horizon. Allow an intentional camera roll that rotates the horizon too. | Attach the liquid to the bottle for a few tilted frames, keeping its area and the bottle motion intact. An obscured horizon or hidden waterline leaves the angle unverified. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.

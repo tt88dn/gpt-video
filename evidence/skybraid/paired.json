@@ -1,0 +1,201 @@
+{
+  "alternate": {
+    "first_over": "rose",
+    "measurements": {
+      "core_widths_px": [
+        73,
+        76
+      ],
+      "free_spans": 3600,
+      "lanes_per_ribbon": 33,
+      "library": "opencv-python-headless 4.13.0.92",
+      "limits": {
+        "arm_residual_px": 1.15,
+        "crossing_px": 0.85,
+        "crossing_step_px": 1.1,
+        "endpoint_px": 1.0,
+        "endpoint_step_px": 1.1,
+        "order_errors": 0,
+        "slope_error": 0.005
+      },
+      "maxima": {
+        "arm_residual_px": 0.766716,
+        "crossing_px": 0.399918,
+        "crossing_step_px": 0.666736,
+        "endpoint_px": 0.446355,
+        "endpoint_step_px": 0.623922,
+        "order_errors": 0.0,
+        "slope_error": 0.001834
+      },
+      "observed_crossings": 900,
+      "observed_terminals": 1200,
+      "opencv": "4.13.0",
+      "over_left_to_right": [
+        "rose",
+        "jade",
+        "rose"
+      ],
+      "rows_per_span": 40,
+      "sites_per_lane": 163,
+      "worst_frames": {
+        "arm_residual_px": 213,
+        "crossing_px": 3,
+        "crossing_step_px": 197,
+        "endpoint_px": 257,
+        "endpoint_step_px": 258,
+        "order_errors": 0,
+        "slope_error": 85
+      }
+    },
+    "media_sha256": "8838fabe67a3338947be10b7bf0f705597b30a3df604f116fa74370ebe8e0172",
+    "negative_control": {
+      "mutation": "flip only the middle weave at F148-152",
+      "reason": "order_errors F148: 1.00000 > 0",
+      "rejected": true
+    },
+    "rejected_under_original": "order_errors F0: 3.00000 > 0"
+  },
+  "alternate_sheet_sha256": "080e3705121eb7c7f585e8df6ce3a57ea5a2b8d34ab658551358e1eddb4456f0",
+  "arm": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      150
+    ],
+    "frames": 300,
+    "last_rgb_sha256": "9021acb3cf7ac372a939fb35c7087b6fd9671971d003a8227b87927c592745cf",
+    "media_sha256": "d922a5e5fc101ead8272315d95752cd448197b03aae0005324090c7f1762848b",
+    "reason": "unknown: free span C2 F150",
+    "status": "unknown",
+    "unknown_frames": [
+      150
+    ]
+  },
+  "centre": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      150
+    ],
+    "frames": 300,
+    "last_rgb_sha256": "9021acb3cf7ac372a939fb35c7087b6fd9671971d003a8227b87927c592745cf",
+    "media_sha256": "d695d4ffd2ec650cda8d5ccff178b550034f5999015efba4cd82a8f43e4749dc",
+    "reason": "unknown: overlap C2 F150",
+    "status": "unknown",
+    "unknown_frames": [
+      150
+    ]
+  },
+  "comparison_sha256": "98567cac74ce37b745db0f68d5a503951cfca6b057ca1d54779827d8ff3a9f65",
+  "frame_index_origin": 0,
+  "limits": {
+    "arm_residual_px": 1.15,
+    "crossing_px": 0.85,
+    "crossing_step_px": 1.1,
+    "endpoint_px": 1.0,
+    "endpoint_step_px": 1.1,
+    "order_errors": 0,
+    "slope_error": 0.005
+  },
+  "original": {
+    "adjacent_matches": 0,
+    "frames": 300,
+    "last_rgb_sha256": "9021acb3cf7ac372a939fb35c7087b6fd9671971d003a8227b87927c592745cf",
+    "maxima": {
+      "arm_residual_px": 0.760404,
+      "crossing_px": 0.478968,
+      "crossing_step_px": 0.700382,
+      "endpoint_px": 0.431093,
+      "endpoint_step_px": 0.644947,
+      "order_errors": 0.0,
+      "slope_error": 0.001687
+    },
+    "media_sha256": "30898cebda1bf2a035242c0b5ae0f1bae6def627e039c1b872b561ae9e8efdca",
+    "misses": {
+      "arm_residual_px": [],
+      "crossing_px": [],
+      "crossing_step_px": [],
+      "endpoint_px": [],
+      "endpoint_step_px": [],
+      "order_errors": [],
+      "slope_error": []
+    },
+    "status": "pass"
+  },
+  "swap": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      148,
+      149,
+      150,
+      151,
+      152
+    ],
+    "frames": 300,
+    "identical_crossing_positions": 900,
+    "identical_last_frame": true,
+    "identical_slopes": 1800,
+    "identical_terminals": 1200,
+    "last_rgb_sha256": "9021acb3cf7ac372a939fb35c7087b6fd9671971d003a8227b87927c592745cf",
+    "maxima": {
+      "arm_residual_px": 0.760404,
+      "crossing_px": 0.478968,
+      "crossing_step_px": 0.700382,
+      "endpoint_px": 0.431093,
+      "endpoint_step_px": 0.644947,
+      "order_errors": 1.0,
+      "slope_error": 0.001687
+    },
+    "maximum_changed_pixel_l1_px": [
+      65.5,
+      64.5,
+      63.5,
+      64.0,
+      65.06868
+    ],
+    "media_sha256": "4a0f81e0c2db62ef55741e627dc752bda8ecb4e6830880a3660e9484620a2ee5",
+    "middle_after": [
+      "rose",
+      "jade",
+      "jade",
+      "jade",
+      "jade",
+      "jade",
+      "rose"
+    ],
+    "middle_before": [
+      "rose",
+      "rose",
+      "rose",
+      "rose",
+      "rose",
+      "rose",
+      "rose"
+    ],
+    "misses": {
+      "arm_residual_px": [],
+      "crossing_px": [],
+      "crossing_step_px": [],
+      "endpoint_px": [],
+      "endpoint_step_px": [],
+      "order_errors": [
+        148,
+        149,
+        150,
+        151,
+        152
+      ],
+      "slope_error": []
+    },
+    "outside_68px_diamond_changed": 0,
+    "reason": "order_errors F148: 1.00000 > 0",
+    "status": "reject",
+    "window": [
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153
+    ]
+  }
+}

@@ -2,7 +2,7 @@
 
 **A video skill earns its place by rendering a scene and catching a deliberately bad version.**
 
-Twenty-six original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
+Twenty-seven original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
 
 | Study | What happens | What the test caught |
 |---|---|---|
@@ -32,6 +32,7 @@ Twenty-six original, editable studies. No borrowed footage, font downloads, samp
 | [Upstage](skills/upstage/SKILL.md) · [proof](evidence/upstage/proof.json) | A rabbit plays a concertina as a miniature stage rises and returns. 5 s · landscape · silent. | [The pink button](evidence/upstage/comparison.jpg) slipped 24 px for five frames. Both painted bars, their four endpoints and the stage height stayed correct. |
 | [Hedgerow](skills/hedgerow/SKILL.md) · [proof](evidence/hedgerow/proof.json) | Two lovebirds meet above a painted ribbon. It pauses, then winds back. 5 s · landscape · silent. | [The print stopped](evidence/hedgerow/comparison.jpg) for five frames. Both reels kept turning correctly. The first correct picture still had a bad incoming step. |
 | [Heartline](skills/heartline/SKILL.md) · [proof](evidence/heartline/proof.json) | Two sleepy hearts wake as their gold seams close. 6 s · landscape · silent. | [A line crossed the cut](evidence/heartline/comparison.jpg) for five frames. A separate four-frame flash gave the second heart a stitch too soon. Both endings and both needle paths were right. |
+| [Skybraid](skills/skybraid/SKILL.md) · [proof](evidence/skybraid/proof.json) | A paper sun and moon swing inside a two-colour braid. 5 s · landscape · silent. | [The middle crossing flipped](evidence/skybraid/comparison.jpg) for five frames. Both paths, all four flower centres and the final picture stayed the same. |
 
 <table><tr>
 <td width="25%"><a href="evidence/seedling/sheet.jpg"><img src="evidence/seedling/sheet.jpg" alt="Droplet misses a sad planter, then a second drop makes the flower bloom"></a></td>
@@ -92,7 +93,9 @@ Twenty-six original, editable studies. No borrowed footage, font downloads, samp
 
 **Heartline: [first landing](evidence/heartline/sheet.jpg) · [later landing](evidence/heartline/alternate.jpg) · [paired controls](evidence/heartline/paired.json) · [checking the cut](docs/complex-motion.md#heartline-when-the-thread-appears).** Run `python -m lab run heartline` and `python -m tools.heartline_pair`. At F159 look under the lifted pink foot. At F191 check the top of the orange patch. Neither should have a gold line yet.
 
-These are contact sheets from **decoded delivery files**, not storyboard sketches. The twenty-six studies cover 8,752 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
+**Skybraid: [jade first](evidence/skybraid/sheet.jpg) · [rose first](evidence/skybraid/alternate.jpg) · [paired controls](evidence/skybraid/paired.json) · [reading the weave](docs/complex-motion.md#skybraid-which-ribbon-is-on-top).** Run `python -m lab run skybraid` and `python -m tools.skybraid_pair`. Follow the rose ribbon between the sun and moon. In the wrong clip it dips under the jade ribbon at F148, then comes back on top at F153.
+
+These are contact sheets from **decoded delivery files**, not storyboard sketches. The twenty-seven studies cover 9,052 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
 
 ## Run a study
 
@@ -107,7 +110,7 @@ python -m lab run resonance
 python -m lab audit resonance --local
 ```
 
-The second requirements file pins OpenCV for Bloomwork, Stillwater, Sidekick, Highwire, Inkfold, Crosslight, Umbra, Wayfinder, Upstage, Hedgerow, Heartline and the full test suite. It is not needed to audit existing receipts or run the other fifteen studies. Keep the optional human-footage environment separate.
+The second requirements file pins OpenCV for Bloomwork, Stillwater, Sidekick, Highwire, Inkfold, Crosslight, Umbra, Wayfinder, Upstage, Hedgerow, Heartline, Skybraid and the full test suite. It is not needed to audit existing receipts or run the other fifteen studies. Keep the optional human-footage environment separate.
 
 Open **`build/resonance/resonance.mp4`**. The same folder contains `sheet.jpg` and `proof.json`. A rerun replaces that case's local outputs only after its checks pass. It does not update the repository's reviewed evidence.
 
@@ -123,7 +126,7 @@ Change `open_at` in [the camera brief](briefs/aperture.json) from 57 to 73. Now 
 
 ## What is verified?
 
-Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these twenty-six studies. The two musical studies used separate visual and audio authoring passes. **Python, Pillow, NumPy, OpenCV and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The twenty-six renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
+Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these twenty-seven studies. The two musical studies used separate visual and audio authoring passes. **Python, Pillow, NumPy, OpenCV and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The twenty-seven renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
 
 The runner checks rational presentation times, dimensions, stream origins, duration, colour tags and a full RGB decode. Each profile adds its own physical observation. For example, Resonance checks 2,880 flower states against 21 audio attacks, with zero measured sample lag on this build. No adjacent decoded RGB checksums matched. That is not proof of perfect motion or audience comprehension. Different encoders can produce different file hashes.
 
