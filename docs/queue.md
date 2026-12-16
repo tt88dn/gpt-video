@@ -4,7 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| Data explainer | Measure segment endpoints against the data during a reorder, not just at the end. | A colour follows screen position instead of category identity. |
 | Stop-motion craft | Test approved holds at the material level separately from smooth camera motion. | The lens moves while a puppet's arm skips a pose. |
 | Sports diagram | Recover an original runner's support-foot location in track coordinates. | Background scrolling masks a sliding planted foot. |
 | UI demo | Compare a pointer action and the first frame of the resulting state. | A transition quietly reveals success before the click. |

@@ -2,7 +2,7 @@
 
 **A video skill earns its place by rendering a scene and catching a deliberately bad version.**
 
-Four original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
+Five original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
 
 | Study | What happens | What the test caught |
 |---|---|---|
@@ -10,15 +10,20 @@ Four original, editable studies. No borrowed footage, font downloads, sample pac
 | [Aperture](skills/aperture/SKILL.md) · [proof](evidence/aperture/proof.json) | A moving product shot separates the camera move from an opening iris. 6 s · landscape · silent. | An aperture obscured for one frame, F152. |
 | [Resonance](skills/resonance/SKILL.md) · [proof](evidence/resonance/proof.json) | Two carp pass under six flowers. An original stereo phrase opens them in sequence. 8 s · portrait. | Audio shifted 3,200 samples while every video frame was untouched. |
 | [Tideprint](skills/tideprint/SKILL.md) · [proof](evidence/tideprint/proof.json) | A coastal panorama parts for two rows of hand-cut lettering. 6 s · portrait · silent. | A 128-frame shift kept the two word exposures intact but collapsed their overlap from 107 frames to zero. |
+| [Orbit Cup](skills/orbitcup/SKILL.md) · [proof](evidence/orbitcup/proof.json) | A synthetic points race separates changing values from changing rank. 6 s · landscape · silent. | The leaders exchanged colours for 18 frames. First and last identities, every emblem, score and position still checked out. |
 
 <table><tr>
-<td width="29%"><a href="evidence/seedling/sheet.jpg"><img src="evidence/seedling/sheet.jpg" alt="Droplet misses a sad planter, then a second drop makes the flower bloom"></a></td>
-<td width="29%"><a href="evidence/aperture/sheet.jpg"><img src="evidence/aperture/sheet.jpg" alt="The turquoise opening grows then shrinks as the framing changes"></a></td>
-<td width="21%"><a href="evidence/resonance/sheet.jpg"><img src="evidence/resonance/sheet.jpg" alt="Carp and illuminated lotus flowers in an indigo pond"></a></td>
-<td width="21%"><a href="evidence/tideprint/sheet.jpg"><img src="evidence/tideprint/sheet.jpg" alt="Hand-cut STAY WILD title revealed between mountains and ocean"></a></td>
+<td width="33%"><a href="evidence/seedling/sheet.jpg"><img src="evidence/seedling/sheet.jpg" alt="Droplet misses a sad planter, then a second drop makes the flower bloom"></a></td>
+<td width="33%"><a href="evidence/aperture/sheet.jpg"><img src="evidence/aperture/sheet.jpg" alt="The turquoise opening grows then shrinks as the framing changes"></a></td>
+<td width="34%"><a href="evidence/orbitcup/sheet.jpg"><img src="evidence/orbitcup/sheet.jpg" alt="Moon's blue crescent overtakes Sun's orange disc in a fictional points race"></a></td>
 </tr></table>
 
-These are contact sheets from **decoded delivery files**, not storyboard sketches. The four studies cover 1,620 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
+<table><tr>
+<td width="50%"><a href="evidence/resonance/sheet.jpg"><img src="evidence/resonance/sheet.jpg" alt="Carp and illuminated lotus flowers in an indigo pond"></a></td>
+<td width="50%"><a href="evidence/tideprint/sheet.jpg"><img src="evidence/tideprint/sheet.jpg" alt="Hand-cut STAY WILD title revealed between mountains and ocean"></a></td>
+</tr></table>
+
+These are contact sheets from **decoded delivery files**, not storyboard sketches. The five studies cover 1,980 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
 
 ## Run a study
 
@@ -47,7 +52,7 @@ Change `open_at` in [the camera brief](briefs/aperture.json) from 57 to 73. Now 
 
 ## What is verified?
 
-Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these four studies. The musical picture and score had separate authoring passes. **Python, Pillow, NumPy and FFmpeg** performed local rasterization, synthesis, encoding and analysis. No runtime model call is needed. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
+Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these five studies. The musical picture and score had separate authoring passes. **Python, Pillow, NumPy and FFmpeg** performed local rasterization, synthesis, encoding and analysis. No runtime model call is needed. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
 
 The runner checks rational presentation times, dimensions, stream origins, duration, colour tags and a full RGB decode. Each profile adds its own physical observation. For example, Resonance checks 2,880 flower states against 21 audio attacks, with zero measured sample lag on this build. No adjacent decoded RGB checksums matched. That is not proof of perfect motion or audience comprehension. Different encoders can produce different file hashes.
 

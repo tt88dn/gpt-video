@@ -1,0 +1,17 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "orbitcup",
+  "edit_control": {
+    "change": "In an isolated copy, change the closing Ring value from 51 to 56, with the other five values fixed.",
+    "edited_media_sha256": "d6e94c621a142370a9ac902c064358e2689ef68d9c3a73f1a063420649bd2f0c",
+    "reproduce": "Audit the old proof, verify the original orbitcup.mp4 against the edited brief, then render the edited study.",
+    "result": "The proof was stale and the original MP4 first failed at F55: the Ring readout still said 25 when the edited trajectory rounded to 26. The new 360-frame render closed at 56 and still rejected the colour swap."
+  },
+  "limitation": "Synthetic scoreboard. The checker samples these three emblems, their colours, point readouts and numeric axis; it is not general OCR or a test of audience comprehension.",
+  "observation": "The blue crescent reaches 96 points while the orange sun reaches 72. Their centres remain 336 px apart at the closest pass on F239. All three legend keys stay fixed. The temporary control keeps the scores and emblems in place but reverses the leader colours at F240 and F257; F239 and F258 are unchanged in identity.",
+  "proof_sha256": "7584292195fbc1cbb8d6c06e09e831784594294b58bcc568acec0be445aa50c1",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-16",
+  "review_type": "agent inspection of the decoded sheet, full-run probes, original and damaged crossing crops, and an isolated data edit",
+  "reviewed_sheets": true
+}

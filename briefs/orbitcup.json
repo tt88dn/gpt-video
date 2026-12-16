@@ -1,0 +1,16 @@
+{
+  "id": "orbitcup",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "frames": 360,
+  "audio": false,
+  "dataset": "synthetic",
+  "points": {
+    "sun":  [68, 72],
+    "moon": [46, 96],
+    "ring": [25, 51]
+  },
+  "update": [44, 182],
+  "reorder": [202, 276]
+}
