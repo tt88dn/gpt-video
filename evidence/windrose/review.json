@@ -1,0 +1,15 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "windrose",
+  "controls": "F73 through F77: all four studs, both tacks and the picture outside the patch are unchanged. The head-on views are poor discriminators. Under the same centred brief the verify CLI rejected the screen mean, the lowered design and all four unsupported files for their expected reasons.",
+  "cross_check": "A separate OpenCV VideoCapture pass read 300 distinct BGR images per file. HSV contour bounding boxes instead of RGB centroids and diagonal intersection instead of a fitted map put the eye at 0.25 px from the crossing on F75, or 28.25 px after the edit. Only F73 through F77 exceeded 2 px, against an original worst case of 1.35 px rounded up.",
+  "limits": "Only visible landmark positions on this calibrated plane. Circular caps are stylised. The flower test tracks the central eye, not every petal. No inference about unseen geometry, flexible paper, real flight, the ribbon or intermediate motion between samples.",
+  "observation": "The sunset stays put while the right edge of the red kite narrows and then the left. The yellow tacks stay on the spar. At F75 the turquoise eye sits on the upright spar in the original and to its left in the faulty version. The lower print stays underneath the crossing on both banks.",
+  "paired_sha256": "dc4fa90c5ad85a03f622d2e793907c55ec13e0f92b0f94b488f94e25e53b2c72",
+  "proof_sha256": "bc0f745f66f1f4afe4e8f3384472487d1184b9d769fc192541e3cc207fc289bb",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-17",
+  "review_type": "Agent inspection of both decoded contact sheets, original sampled at 15-frame intervals, F297 through F1 at the loop seam, F72 through F78 in the fault strip and matched F75 cuts for the six other files. Silent. No real-time human playback or audience test.",
+  "reviewed_sheets": true,
+  "transfer_check": "Separately re-encoded the original and the mean control using libx264, two threads, fast preset, CRF 24 and 4:2:0. The normal reader returned unknown on 35/300 original and 29/300 altered frames, starting with the south cap on F0 in both. Those second-generation files are not approved. No tolerances were relaxed."
+}

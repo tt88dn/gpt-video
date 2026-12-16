@@ -1,0 +1,296 @@
+{
+  "alternate": {
+    "measurements": {
+      "corners": 1200,
+      "flower": "low",
+      "flowers": 300,
+      "held_out_tacks": 600,
+      "library": "opencv-python-headless 4.13.0.92",
+      "limits": {
+        "corner_px": 1.05,
+        "corner_step_px": 1.3,
+        "flower_px": 1.1,
+        "flower_step_px": 1.3,
+        "flower_units": 1.65
+      },
+      "loop_step": true,
+      "max_flower_to_screen_mean_px": 38.35133,
+      "max_tack_error_units": 1.206943,
+      "maxima": {
+        "corner_px": 0.587629,
+        "corner_step_px": 0.849163,
+        "flower_px": 0.529444,
+        "flower_step_px": 0.891598,
+        "flower_units": 0.9943
+      },
+      "opencv": "4.13.0",
+      "planes": 300,
+      "tack_limit_units": 1.9,
+      "worst_frames": {
+        "corner_px": 89,
+        "corner_step_px": 90,
+        "flower_px": 25,
+        "flower_step_px": 25,
+        "flower_units": 238
+      }
+    },
+    "media_sha256": "1d0de0b1e58671b43eb5c63c932773b7b51bc234ad49273e2ab97339edea4191",
+    "negative_control": {
+      "mutation": "move the flower to the rounded screen mean at F73-77",
+      "reason": "flower_units F73: 48.35647 > 1.65",
+      "rejected": true
+    },
+    "rejected_under_original": "flower_units F0: 26.11630 > 1.65"
+  },
+  "alternate_sheet_sha256": "12708442c654061dbd01c4abd4614e4611b849aee4effbc000bf36aae893da90",
+  "comparison_sha256": "da548893c551bd40ab58ec955e9dd152ac83031ba09a5bbd5b615911e08050a2",
+  "continuous_mean_probe": {
+    "head_on_units": [
+      0.0228,
+      0.01719
+    ],
+    "max_step_px": 1.065217,
+    "misses": {
+      "corner_px": 0,
+      "corner_step_px": 0,
+      "flower_px": 294,
+      "flower_step_px": 0,
+      "flower_units": 291
+    },
+    "scope": "numeric substitution on the 300 measured quadrilaterals, not a render"
+  },
+  "east": {
+    "changed_frames": [
+      75
+    ],
+    "media_sha256": "ebba2842ab9b92449257521fa806bff4a73407ab71e80008ed24245d92dd46e4",
+    "reason": "unknown: east hidden, cropped or ambiguous F75",
+    "status": "unknown",
+    "unique_rgb_frames": 300,
+    "unknown_frames": [
+      75
+    ]
+  },
+  "flower": {
+    "changed_frames": [
+      75
+    ],
+    "media_sha256": "1dea9b16817a1954256a783435d27922c20f15e99d3707ac0f88d8013e19f95f",
+    "reason": "unknown: flower hidden, cropped or ambiguous F75",
+    "status": "unknown",
+    "unique_rgb_frames": 300,
+    "unknown_frames": [
+      75
+    ]
+  },
+  "frame_index_origin": 0,
+  "layout": "centre",
+  "limits": {
+    "corner_px": 1.05,
+    "corner_step_px": 1.3,
+    "flower_px": 1.1,
+    "flower_step_px": 1.3,
+    "flower_units": 1.65
+  },
+  "mean": {
+    "changed_frames": [
+      73,
+      74,
+      75,
+      76,
+      77
+    ],
+    "changed_pixels_outside_patch": 0,
+    "delta_px": [
+      -28,
+      0
+    ],
+    "flower_uv": [
+      [
+        0.39632,
+        -0.17519
+      ],
+      [
+        -40.71724,
+        0.06803
+      ],
+      [
+        -39.88812,
+        -0.22627
+      ],
+      [
+        -40.54993,
+        -0.0989
+      ],
+      [
+        -40.10914,
+        -0.00513
+      ],
+      [
+        -40.71243,
+        0.08636
+      ],
+      [
+        0.44823,
+        0.2263
+      ]
+    ],
+    "head_on_gap_px": [
+      0.12042,
+      0.09441
+    ],
+    "identical_corners": 1200,
+    "identical_tacks": 600,
+    "max_original_diagonal_error_px": 0.80909,
+    "maxima": {
+      "corner_px": 0.547124,
+      "corner_step_px": 0.882509,
+      "flower_px": 28.198561,
+      "flower_step_px": 28.300733,
+      "flower_units": 40.717299
+    },
+    "mean_gap_px": [
+      27.52186,
+      0.87171,
+      0.32981,
+      0.64878,
+      0.38992,
+      0.76418,
+      27.57543
+    ],
+    "media_sha256": "03d9c596e523dc85d4645dc8f76977e8b28648717877ee734c93775440ce4749",
+    "misses": {
+      "corner_px": [],
+      "corner_step_px": [],
+      "flower_px": [
+        73,
+        74,
+        75,
+        76,
+        77
+      ],
+      "flower_step_px": [
+        73,
+        78
+      ],
+      "flower_units": [
+        73,
+        74,
+        75,
+        76,
+        77
+      ]
+    },
+    "patch_xywh": [
+      1178,
+      376,
+      116,
+      120
+    ],
+    "reason": "flower_units F73: 40.71730 > 1.65",
+    "status": "reject",
+    "unique_rgb_frames": 300,
+    "wrong_diagonal_error_px": [
+      28.15948,
+      27.58444,
+      28.00972,
+      27.72965,
+      28.15965
+    ]
+  },
+  "original": {
+    "flower_uv": [
+      [
+        0.39632,
+        -0.17519
+      ],
+      [
+        -0.23922,
+        -0.14037
+      ],
+      [
+        0.62224,
+        -0.35788
+      ],
+      [
+        -0.01433,
+        -0.09496
+      ],
+      [
+        0.40379,
+        0.12281
+      ],
+      [
+        -0.23929,
+        0.31191
+      ],
+      [
+        0.44823,
+        0.2263
+      ]
+    ],
+    "head_on_gap_px": [
+      0.12042,
+      0.09441
+    ],
+    "maxima": {
+      "corner_px": 0.547124,
+      "corner_step_px": 0.882509,
+      "flower_px": 0.649377,
+      "flower_step_px": 0.839402,
+      "flower_units": 0.869207
+    },
+    "mean_gap_px": [
+      27.52186,
+      27.16013,
+      27.67185,
+      27.35418,
+      27.61225,
+      27.23584,
+      27.57543
+    ],
+    "media_sha256": "4e8a2e27bc542620d23d065a0470441db12312638042f24dcc440a65b6a53d0c",
+    "misses": {
+      "corner_px": [],
+      "corner_step_px": [],
+      "flower_px": [],
+      "flower_step_px": [],
+      "flower_units": []
+    },
+    "status": "pass",
+    "unique_rgb_frames": 300
+  },
+  "shift": {
+    "changed_frames": [
+      75
+    ],
+    "media_sha256": "c35d784be7c43140b954be4556a37bb27299d6b2905f7f2ccdf9c65114ff535f",
+    "reason": "unknown: inconsistent tack F75",
+    "status": "unknown",
+    "unique_rgb_frames": 300,
+    "unknown_frames": [
+      75
+    ]
+  },
+  "steep": {
+    "changed_frames": [
+      75
+    ],
+    "media_sha256": "089e947459101809c7c43ba193b7cdd8e76a8f04857e25c399681c7f0c1346fc",
+    "reason": "unknown: crossed or edge-on kite F75",
+    "status": "unknown",
+    "unique_rgb_frames": 300,
+    "unknown_frames": [
+      75
+    ]
+  },
+  "window": [
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78
+  ]
+}
