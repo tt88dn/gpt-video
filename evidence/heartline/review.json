@@ -1,0 +1,14 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "calibration": "On the first draft a low arc left as few as seven sites visible on a short horizontal edge. Increasing the lift from 12 to 24 px kept at least 23 exposed on the original under a 20-site minimum. Blackout checks use the strongest channel across each three-point cross-section to distinguish dark edge shading from lost coverage.",
+  "case": "heartline",
+  "controls": "The F157-161 bridge and F189-192 flash fail only their own interval measurements. Both leave the observed needle, contact states, hoop, other seams and final frame unchanged. Covering the foot or one stud at F159 gives unknown separately. Moving the return from F185 to F203 passes its own brief, rejects the bridge and fails the original brief.",
+  "limits": "Known palette and chart, fixed camera, rigid translation. Only visible sampled seams and the specified no-thread corridor are tested. This is not a test of every point under the foot, actual fabric physics, machine routing or embroidery files.",
+  "observation": "At F133 the red patch opens its eyes as the last gold edge arrives. The glass foot changes from purple to pink at F137 and clears the gap. On the return it turns purple before the first right edge arrives. F208 still has guide dots, F209 has a solid short top edge. The orange patch opens its eyes at F305 in the original. In the comparison a bright bar spans the gap at F159; the other edit shows a floating top seam at F191.",
+  "paired_sha256": "1272a9725a4013c5a3da27bf4b98dd8fcdd148971ba860443e1a31b155b64457",
+  "proof_sha256": "bafef50cc327d816bfe81d343d8cf13aa4689682384bc4896f691963ca2db96d",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-16",
+  "review_type": "Agent inspection of both decoded sheets, the decoded comparison, 30 ordered crops every 12 frames, and five six-frame windows starting at F132, F156, F183, F206 and F302. Complete stream checks were automated. No real-time playback, human viewer study or audio.",
+  "reviewed_sheets": true
+}

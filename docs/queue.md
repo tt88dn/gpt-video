@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| A two-island embroidered motif in a paper hoop | Track the hoop and needle separately. In cloth coordinates, test when permanent thread first appears. Include a trim followed by an unstitched jump between the islands, inspired by [Ink/Stitch's visual commands](https://inkstitch.org/docs/commands/). Illustration only; no production machine files. | A short-lived thread bridge appears during the jump, then disappears. Both stitched islands and the final artwork are correct. If the needle or hoop is obscured, the relative contact is unknown. |
+| Two coloured ribbons in a moving paper braid | Recover both paths from the free spans on either side of each crossing. Test which colour actually continues across the overlap, with alternating over-and-under order and a valid reversed pattern. | Flip the layer order at just one crossing for a few frames. Both paths, all endpoints and the final braid remain correct. An obscured free span is not enough evidence to reconstruct the crossing. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.
