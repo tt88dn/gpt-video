@@ -2,7 +2,7 @@
 
 **A video skill earns its place by rendering a scene and catching a deliberately bad version.**
 
-Twenty-three original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
+Twenty-four original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
 
 | Study | What happens | What the test caught |
 |---|---|---|
@@ -29,6 +29,7 @@ Twenty-three original, editable studies. No borrowed footage, font downloads, sa
 | [Crosslight](skills/crosslight/SKILL.md) · [proof](evidence/crosslight/proof.json) | Focus passes from a coral cable car to a jade one at sunset. 5 s · landscape · silent. | [The sharp glass goes to the wrong cabin](evidence/crosslight/comparison.jpg) for five frames. Their combined window detail stays the same. |
 | [Umbra](skills/umbra/SKILL.md) · [proof](evidence/umbra/proof.json) | Two lamps draw a moon hare’s shadows together, then apart. 5 s · landscape · silent. | [Swapping the colours](evidence/umbra/comparison.jpg) left every luma sample unchanged. A separate notch in one ear passed both whole-shape checks. |
 | [Wayfinder](skills/wayfinder/SKILL.md) · [proof](evidence/wayfinder/proof.json) | A brass magnifier follows three island stops on a drifting sea chart. 5 s · landscape · silent. | [The old view](evidence/wayfinder/comparison.jpg) kept the right zoom, but the islands missed their positions by over 50 px on five frames. |
+| [Upstage](skills/upstage/SKILL.md) · [proof](evidence/upstage/proof.json) | A rabbit plays a concertina as a miniature stage rises and returns. 5 s · landscape · silent. | [The pink button](evidence/upstage/comparison.jpg) slipped 24 px for five frames. Both painted bars, their four endpoints and the stage height stayed correct. |
 
 <table><tr>
 <td width="25%"><a href="evidence/seedling/sheet.jpg"><img src="evidence/seedling/sheet.jpg" alt="Droplet misses a sad planter, then a second drop makes the flower bloom"></a></td>
@@ -83,7 +84,9 @@ Twenty-three original, editable studies. No borrowed footage, font downloads, sa
 
 **Wayfinder: [2×](evidence/wayfinder/sheet.jpg) · [1.6×](evidence/wayfinder/alternate.jpg) · [paired controls](evidence/wayfinder/paired.json) · [measuring the glass](docs/complex-motion.md#wayfinder-the-moving-magnifier).** Run `python -m lab run wayfinder` and `python -m tools.wayfinder_pair`. Compare the pink star to the four ticks in the detail views. The right zoom does not guarantee the right piece of the map.
 
-These are contact sheets from **decoded delivery files**, not storyboard sketches. The twenty-three studies cover 7,792 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
+**Upstage: [even turn](evidence/upstage/sheet.jpg) · [early turn](evidence/upstage/alternate.jpg) · [paired controls](evidence/upstage/paired.json) · [measuring the crossing](docs/complex-motion.md#upstage-the-crossing-under-the-stage).** Run `python -m lab run upstage` and `python -m tools.upstage_pair`. The ticks show where the two coloured stripes meet at F75. The right-hand button is off centre even though the stage keeps moving on cue.
+
+These are contact sheets from **decoded delivery files**, not storyboard sketches. The twenty-four studies cover 8,092 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
 
 ## Run a study
 
@@ -98,7 +101,7 @@ python -m lab run resonance
 python -m lab audit resonance --local
 ```
 
-The second requirements file pins OpenCV for Bloomwork, Stillwater, Sidekick, Highwire, Inkfold, Crosslight, Umbra, Wayfinder and the full test suite. It is not needed to audit existing receipts or run the other fifteen studies. Keep the optional human-footage environment separate.
+The second requirements file pins OpenCV for Bloomwork, Stillwater, Sidekick, Highwire, Inkfold, Crosslight, Umbra, Wayfinder, Upstage and the full test suite. It is not needed to audit existing receipts or run the other fifteen studies. Keep the optional human-footage environment separate.
 
 Open **`build/resonance/resonance.mp4`**. The same folder contains `sheet.jpg` and `proof.json`. A rerun replaces that case's local outputs only after its checks pass. It does not update the repository's reviewed evidence.
 
@@ -114,7 +117,7 @@ Change `open_at` in [the camera brief](briefs/aperture.json) from 57 to 73. Now 
 
 ## What is verified?
 
-Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these twenty-three studies. The two musical studies used separate visual and audio authoring passes. **Python, Pillow, NumPy, OpenCV and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The twenty-three renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
+Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these twenty-four studies. The two musical studies used separate visual and audio authoring passes. **Python, Pillow, NumPy, OpenCV and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The twenty-four renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
 
 The runner checks rational presentation times, dimensions, stream origins, duration, colour tags and a full RGB decode. Each profile adds its own physical observation. For example, Resonance checks 2,880 flower states against 21 audio attacks, with zero measured sample lag on this build. No adjacent decoded RGB checksums matched. That is not proof of perfect motion or audience comprehension. Different encoders can produce different file hashes.
 

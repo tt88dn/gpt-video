@@ -1,0 +1,14 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "calibration": "The first edge mask picked up isolated specks near a moving cyan shoe. A vertical five-pixel opening removes them before the per-column coverage test. Neither the button nor endpoints locate the fitted axes.",
+  "case": "upstage",
+  "controls": "Displacing the pink button affected only F73\u201377. A separate rail displacement failed only F75. Hiding a shoe, the orange stripe or the button gave three independent unknown results. A separate F120 render reproduced both alternate hashes and passed its own brief, but failed the F150 brief at F8.",
+  "limits": "A straight-on illustrated cutaway at the specified resolution, colours and timing curves. The gate does not verify the performer, every trim or rail pixel, hidden geometry, audio, safety or real-world mechanics.",
+  "observation": "The cyan blocks move left as the rabbit rises toward the crescent. At the turn the concertina is still changing width. The pink star sits between the four ticks on the reference crop but visibly to their right in the altered one. The rail fault appears as a small step in the violet lining.",
+  "paired_sha256": "8b1fcdddebbcdc8f0620cad2368dfe106fe696cf8a581bebd756800f0fd3ce29",
+  "proof_sha256": "abb78501661654c3ef7eb035ee65c0ab42fc7e251634f3389a32425cdd0fb545",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-16",
+  "review_type": "Agent inspection of both decoded sheets, 30 ordered samples at ten-frame intervals, nine consecutive centre crops at F71\u201379, nine reversal crops at F146\u2013154 and all six F75 control views. Automated checks cover the full streams. No real-time playback or audience test.",
+  "reviewed_sheets": true
+}

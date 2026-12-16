@@ -1,0 +1,109 @@
+{
+  "audio": null,
+  "case": "upstage",
+  "inputs_sha256": {
+    "briefs/upstage.json": "e027f802b7193c9488801f9e48c244114c1b75caa8689bcd02c304532e1384d1",
+    "lab/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/__main__.py": "f5466946225d82bd4511482f36c2cf5ff5e7477949fac3b08909d8295d3dbce4",
+    "lab/cases/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/cases/upstage.py": "c4bb6d43155e807a2e3198640da4303df3f2d8f7dbf02d903900b08032bf132d",
+    "lab/challenges.py": "985fe77ef3ca979aeb08181f5ad352df546f78c0befaf29b950ad13a9ad5b9ed",
+    "lab/core.py": "946692604735fc843d9a9d4ef86005c25e4cc61deaf7e3f5521c2580437672c6",
+    "lab/motion/requirements.txt": "ac5965b24e190ce78acb925a8a0aebbe0ea29fc038c5abe33bc49c4370ed08fe",
+    "lab/paint.py": "f2c45e1970571857e0aa7b0b77c6b492c9885ef2f18094b42b7c1a9a82faa11b",
+    "lab/quality.py": "cb90a19f1ccb067e00f3b43626dae296c54f15e43873354936f0969866468462",
+    "lab/scenes/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/scenes/upstage.py": "636016054752923eb4cc94e6c28c8ba435aa7a88a319923cd84b3677b4b9fb77",
+    "requirements.txt": "a509c49afed3ace9d354d2661e03c151c762d6c300da77c3c3b354be6a364615",
+    "skills/upstage/SKILL.md": "0462fdb3ccaf8f9d859b2c61fa9839b535902a791bedf15121effacdba800442",
+    "tools/upstage_pair.py": "f4ebf0b1758129e3195204b1c42c5915a7db826c018f269ea625a997c78b72de"
+  },
+  "media_bytes": 2153049,
+  "media_sha256": "b4ab1823f5570d064dbce833cf661b6357f39cf5b91bb9f9a83dc92594074f92",
+  "negative_control": {
+    "mutation": "slide only the pink button 24 px to the right at F73-77",
+    "reason": "button_px F73: 24.18556 > 1.45",
+    "rejected": true
+  },
+  "picture": {
+    "adjacent_crc_matches": 0,
+    "contact_sheet_frames": [
+      0,
+      40,
+      75,
+      140,
+      150,
+      225,
+      260,
+      299
+    ],
+    "frames_tested": 300,
+    "measurements": {
+      "axes": 600,
+      "buttons": 300,
+      "deck_columns": 564000,
+      "length_range_px": [
+        719.42996,
+        720.60863
+      ],
+      "library": "opencv-python-headless 4.13.0.92",
+      "limits": {
+        "alignment_px": 1.5,
+        "button_px": 1.45,
+        "deck_px": 1.05,
+        "length_px": 1.45,
+        "pin_px": 1.25,
+        "rail_px": 1.35,
+        "shoe_px": 1.3
+      },
+      "maxima": {
+        "alignment_px": 0.587898,
+        "button_px": 0.645,
+        "deck_px": 0.496796,
+        "length_px": 0.608634,
+        "pin_px": 0.442996,
+        "rail_px": 0.5,
+        "shoe_px": 0.518519
+      },
+      "opencv": "4.13.0",
+      "pins": 600,
+      "rail_columns": 146400,
+      "shoe_travel_px": [
+        164.0558,
+        164.02582
+      ],
+      "shoes": 600,
+      "turn": 150,
+      "worst_frames": {
+        "alignment_px": 74,
+        "button_px": 154,
+        "deck_px": 38,
+        "length_px": 94,
+        "pin_px": 83,
+        "rail_px": 5,
+        "shoe_px": 237
+      }
+    }
+  },
+  "schema": 1,
+  "sheet_sha256": "b23d8bcc501822e61cbcbaa29399434c6f0a4b934b00fe2b0e08f5b3c5e630c2",
+  "streams": {
+    "audio": null,
+    "color": "BT.709 limited",
+    "exact_pts": 300,
+    "fps": 60,
+    "frames": 300,
+    "height": 1080,
+    "sar": "1:1",
+    "seconds": 5.0,
+    "start_pts": 0,
+    "video": "H.264 yuv420p",
+    "width": 1920
+  },
+  "toolchain": {
+    "ffmpeg": "7.1.6-0+deb13u1",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "python": "3.12.16"
+  }
+}

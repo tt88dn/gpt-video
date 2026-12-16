@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| A miniature theatre platform on crossed moving struts | Read the two sliding shoes, two fixed pivots, centre rivet and stage edges independently during a lift and reversal. Check each strut length and solve for the intersection of their observed axes. | The stage reaches the right height and both struts keep their lengths, but the rivet follows the wrong intersection for a few frames. A hidden slider makes the linkage unverified. |
+| A painted ribbon winding between two paper spools | Read the two changing bands of colour and the angular index on each paper disc. In a fixed-length illustrated span, check that the total painted annulus area stays constant and that the turning rates follow the changing radii through a reversal. | The painted ribbon leaves the first spool before it appears on the other. The initial and final coils and both angles are correct. A covered outer rim must not supply an inferred radius. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.

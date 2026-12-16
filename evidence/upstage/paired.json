@@ -1,0 +1,230 @@
+{
+  "alternate": {
+    "measurements": {
+      "axes": 600,
+      "buttons": 300,
+      "deck_columns": 564000,
+      "length_range_px": [
+        719.41718,
+        720.54131
+      ],
+      "library": "opencv-python-headless 4.13.0.92",
+      "limits": {
+        "alignment_px": 1.5,
+        "button_px": 1.45,
+        "deck_px": 1.05,
+        "length_px": 1.45,
+        "pin_px": 1.25,
+        "rail_px": 1.35,
+        "shoe_px": 1.3
+      },
+      "maxima": {
+        "alignment_px": 0.588414,
+        "button_px": 0.721568,
+        "deck_px": 0.496027,
+        "length_px": 0.582825,
+        "pin_px": 0.543937,
+        "rail_px": 0.5,
+        "shoe_px": 0.513921
+      },
+      "opencv": "4.13.0",
+      "pins": 600,
+      "rail_columns": 146400,
+      "shoe_travel_px": [
+        164.08108,
+        164.00344
+      ],
+      "shoes": 600,
+      "turn": 120,
+      "worst_frames": {
+        "alignment_px": 272,
+        "button_px": 47,
+        "deck_px": 229,
+        "length_px": 83,
+        "pin_px": 272,
+        "rail_px": 5,
+        "shoe_px": 283
+      }
+    },
+    "media_sha256": "2b7362e5edb94dc088f1230a6220c4246f38d543187d7fd8eca32c23630ac946",
+    "negative_control": {
+      "mutation": "slide only the pink button 24 px to the right at F73-77",
+      "reason": "button_px F73: 23.71136 > 1.45",
+      "rejected": true
+    },
+    "rejected_under_original": "deck_px F8: 1.30345 > 1.05"
+  },
+  "alternate_sheet_sha256": "49f108369712cc670af9731358e85ef165c4f20ca7ec452c0e5724a6c3848bae",
+  "axis": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      75
+    ],
+    "frames": 300,
+    "media_sha256": "88dbb4633878926baeddd55e57375ebfc54d5ffffd244b9b01a16cc6dff8e27d",
+    "reason": "unknown: orange strut evidence F75",
+    "status": "unknown",
+    "unknown_frames": [
+      75
+    ]
+  },
+  "button": {
+    "adjacent_matches": 0,
+    "button_error_px": {
+      "73": 24.18556,
+      "74": 24.12126,
+      "75": 23.77087,
+      "76": 24.34929,
+      "77": 24.07052
+    },
+    "changed_frames": [
+      73,
+      74,
+      75,
+      76,
+      77
+    ],
+    "changed_pixels_outside_target": 0,
+    "frames": 300,
+    "identical_axis_intersections": 300,
+    "identical_endpoint_pairs": 600,
+    "identical_lengths": 600,
+    "maxima": {
+      "alignment_px": 0.587898,
+      "button_px": 24.349292,
+      "deck_px": 0.496796,
+      "length_px": 0.608634,
+      "pin_px": 0.442996,
+      "rail_px": 0.5,
+      "shoe_px": 0.518519
+    },
+    "media_sha256": "83d454947b1dda03b82ed5a71d3b260667e52e7536841cf9809db9b00d439ec1",
+    "misses": {
+      "alignment_px": [],
+      "button_px": [
+        73,
+        74,
+        75,
+        76,
+        77
+      ],
+      "deck_px": [],
+      "length_px": [],
+      "pin_px": [],
+      "rail_px": [],
+      "shoe_px": []
+    },
+    "reason": "button_px F73: 24.18556 > 1.45",
+    "status": "reject"
+  },
+  "centre": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      75
+    ],
+    "frames": 300,
+    "media_sha256": "30f7a510fb08b37e59561b7f74c1b8efe3542d0d28e4b7497b15c04d438335ad",
+    "reason": "unknown: button missing, cropped or ambiguous F75",
+    "status": "unknown",
+    "unknown_frames": [
+      75
+    ]
+  },
+  "comparison_sha256": "1fc67b1a87a8b3963dd418c87541a6d53a43815dd96bc4257ed4e1719177f60d",
+  "frame_index_origin": 0,
+  "limits": {
+    "alignment_px": 1.5,
+    "button_px": 1.45,
+    "deck_px": 1.05,
+    "length_px": 1.45,
+    "pin_px": 1.25,
+    "rail_px": 1.35,
+    "shoe_px": 1.3
+  },
+  "original": {
+    "adjacent_matches": 0,
+    "button_error_px": {
+      "73": 0.39261,
+      "74": 0.24433,
+      "75": 0.28667,
+      "76": 0.35591,
+      "77": 0.17472
+    },
+    "frames": 300,
+    "maxima": {
+      "alignment_px": 0.587898,
+      "button_px": 0.645,
+      "deck_px": 0.496796,
+      "length_px": 0.608634,
+      "pin_px": 0.442996,
+      "rail_px": 0.5,
+      "shoe_px": 0.518519
+    },
+    "media_sha256": "b4ab1823f5570d064dbce833cf661b6357f39cf5b91bb9f9a83dc92594074f92",
+    "misses": {
+      "alignment_px": [],
+      "button_px": [],
+      "deck_px": [],
+      "length_px": [],
+      "pin_px": [],
+      "rail_px": [],
+      "shoe_px": []
+    },
+    "status": "pass"
+  },
+  "rail": {
+    "adjacent_matches": 0,
+    "button_error_px": {
+      "73": 0.39261,
+      "74": 0.24433,
+      "75": 0.28667,
+      "76": 0.35591,
+      "77": 0.17472
+    },
+    "changed_frames": [
+      75
+    ],
+    "changed_pixels_outside_target": 0,
+    "frames": 300,
+    "identical_axis_intersections": 300,
+    "identical_endpoint_pairs": 600,
+    "identical_lengths": 600,
+    "maxima": {
+      "alignment_px": 0.587898,
+      "button_px": 0.645,
+      "deck_px": 0.496796,
+      "length_px": 0.608634,
+      "pin_px": 0.442996,
+      "rail_px": 3.5,
+      "shoe_px": 0.518519
+    },
+    "media_sha256": "d9530ebb8a4aaa3910f5b47134b0fbca021f6a34cccc2974cd019360a4f3360a",
+    "misses": {
+      "alignment_px": [],
+      "button_px": [],
+      "deck_px": [],
+      "length_px": [],
+      "pin_px": [],
+      "rail_px": [
+        75
+      ],
+      "shoe_px": []
+    },
+    "reason": "rail_px F75: 3.50000 > 1.35",
+    "status": "reject"
+  },
+  "shoe": {
+    "adjacent_matches": 0,
+    "changed_frames": [
+      75
+    ],
+    "frames": 300,
+    "media_sha256": "a2764c237cc6bfc0670de65acf7e93b3415b325a6567c529f007ae1c991e81f7",
+    "reason": "unknown: shoe missing, cropped or ambiguous F75",
+    "status": "unknown",
+    "unknown_frames": [
+      75
+    ]
+  },
+  "turn": 150
+}
