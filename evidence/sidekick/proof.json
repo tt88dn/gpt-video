@@ -1,0 +1,115 @@
+{
+  "audio": null,
+  "case": "sidekick",
+  "inputs_sha256": {
+    "briefs/sidekick.json": "8ed40e01c84845ce8c971a180f14582a6a87813db696da042655efd48bf8d90d",
+    "lab/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/__main__.py": "f5466946225d82bd4511482f36c2cf5ff5e7477949fac3b08909d8295d3dbce4",
+    "lab/cases/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/cases/sidekick.py": "616d9cae45f56ef7be118305ddeaab7f1490ef3880ab6f3d7da173825eb7b699",
+    "lab/challenges.py": "985fe77ef3ca979aeb08181f5ad352df546f78c0befaf29b950ad13a9ad5b9ed",
+    "lab/core.py": "946692604735fc843d9a9d4ef86005c25e4cc61deaf7e3f5521c2580437672c6",
+    "lab/motion/requirements.txt": "ac5965b24e190ce78acb925a8a0aebbe0ea29fc038c5abe33bc49c4370ed08fe",
+    "lab/paint.py": "f2c45e1970571857e0aa7b0b77c6b492c9885ef2f18094b42b7c1a9a82faa11b",
+    "lab/quality.py": "cb90a19f1ccb067e00f3b43626dae296c54f15e43873354936f0969866468462",
+    "lab/scenes/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/scenes/sidekick.py": "7b31d755aaa6324ab65496884f50983db96e580a405f6c416cfae2b32f7a2582",
+    "requirements.txt": "a509c49afed3ace9d354d2661e03c151c762d6c300da77c3c3b354be6a364615",
+    "skills/sidekick/SKILL.md": "cf1dd74165fa82f23cf3cdc3b00ad3dd48d424f2f7acda7358409d99f039333d",
+    "tools/sidekick_pair.py": "66e965461288575f4b5ae48d1442c02f9e334a22c21bf40620aaf52b1e1ee1c6"
+  },
+  "media_bytes": 9613036,
+  "media_sha256": "de24ad79ace9823c2dffd6e740c8976709d80111448fd48387e4dfcc868c1d66",
+  "negative_control": {
+    "mutation": "delay only the outer moon print by 12 frames at F245-250",
+    "reason": "lock_deg F245: 23.9904 > 0.42",
+    "rejected": true
+  },
+  "picture": {
+    "adjacent_crc_matches": 0,
+    "contact_sheet_frames": [
+      0,
+      72,
+      89,
+      150,
+      217,
+      228,
+      245,
+      299
+    ],
+    "frames_tested": 300,
+    "measurements": {
+      "independent_frames": 155,
+      "index_observations": 1200,
+      "library": "opencv-python-headless 4.13.0.92",
+      "limits": {
+        "edge_px": 3.25,
+        "label_deg": 0.4,
+        "lock_deg": 0.42,
+        "orbit_px": 0.9,
+        "pivot_px": 0.95,
+        "registration_deg": 0.5,
+        "state_error": 0,
+        "step_deg": 0.48
+      },
+      "lock_intervals_inclusive": [
+        [
+          0,
+          72
+        ],
+        [
+          228,
+          299
+        ]
+      ],
+      "max_abs_contact_gap_px": 0.7018,
+      "maxima": {
+        "edge_px": 1.951074,
+        "label_deg": 0.137385,
+        "lock_deg": 0.056605,
+        "orbit_px": 0.294877,
+        "pivot_px": 0.456535,
+        "registration_deg": 0.132292,
+        "state_error": 0.0,
+        "step_deg": 0.106051
+      },
+      "min_free_gap_px": 9.9621,
+      "old_lock_false_alarms": 72,
+      "opencv": "4.13.0",
+      "paired_rows": 14400,
+      "spindle_observations": 600,
+      "touch_frames": 145,
+      "worst_frames": {
+        "edge_px": 215,
+        "label_deg": 81,
+        "lock_deg": 0,
+        "orbit_px": 173,
+        "pivot_px": 175,
+        "registration_deg": 81,
+        "state_error": 0,
+        "step_deg": 292
+      }
+    }
+  },
+  "schema": 1,
+  "sheet_sha256": "9e48dcf328334d1195e69810422f076beeb4bb2016b1b27c9afe0f3953361219",
+  "streams": {
+    "audio": null,
+    "color": "BT.709 limited",
+    "exact_pts": 300,
+    "fps": 60,
+    "frames": 300,
+    "height": 1080,
+    "sar": "1:1",
+    "seconds": 5.0,
+    "start_pts": 0,
+    "video": "H.264 yuv420p",
+    "width": 1920
+  },
+  "toolchain": {
+    "ffmpeg": "7.1.6-0+deb13u1",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "python": "3.12.16"
+  }
+}

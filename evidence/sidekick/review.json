@@ -1,0 +1,77 @@
+{
+  "alternate_render": {
+    "measurements": {
+      "independent_frames": 155,
+      "index_observations": 1200,
+      "library": "opencv-python-headless 4.13.0.92",
+      "limits": {
+        "edge_px": 3.25,
+        "label_deg": 0.4,
+        "lock_deg": 0.42,
+        "orbit_px": 0.9,
+        "pivot_px": 0.95,
+        "registration_deg": 0.5,
+        "state_error": 0,
+        "step_deg": 0.48
+      },
+      "lock_intervals_inclusive": [
+        [
+          0,
+          72
+        ],
+        [
+          228,
+          299
+        ]
+      ],
+      "max_abs_contact_gap_px": 1.3162,
+      "maxima": {
+        "edge_px": 1.729589,
+        "label_deg": 0.101944,
+        "lock_deg": 0.065446,
+        "orbit_px": 0.280201,
+        "pivot_px": 0.472001,
+        "registration_deg": 0.082707,
+        "state_error": 0.0,
+        "step_deg": 0.114087
+      },
+      "min_free_gap_px": 8.9804,
+      "old_lock_false_alarms": 72,
+      "opencv": "4.13.0",
+      "paired_rows": 14400,
+      "spindle_observations": 600,
+      "touch_frames": 145,
+      "worst_frames": {
+        "edge_px": 294,
+        "label_deg": 240,
+        "lock_deg": 294,
+        "orbit_px": 11,
+        "pivot_px": 233,
+        "registration_deg": 139,
+        "state_error": 0,
+        "step_deg": 99
+      }
+    },
+    "media_sha256": "fdd7d45c5ddb572705e97494d782efb0cbcd537ad68119d1eb7080acbc030bbb",
+    "negative_control": {
+      "mutation": "delay only the outer moon print by 12 frames at F245-250",
+      "reason": "lock_deg F245: 23.9547 > 0.42",
+      "rejected": true
+    },
+    "original_refusal": "pivot_px F73: 1.1763 > 0.95",
+    "solo_deg": 155,
+    "travel_px": 206
+  },
+  "authoring_model": "gpt-6.3-astra",
+  "calibration": "For the reference and edited renders the maximum lock error stays below 0.066 degrees and the first free gap exceeds 8.9 px. The old lock would flag all 72 post-solo frames in either shot. All thresholds are calibrated to this view, palette and delivery.",
+  "case": "sidekick",
+  "controls": "Altering only the outer band over F245-250 leaves all six inner moon-label hashes untouched. Shifting the moon 12 px out on F228 preserves the angles, not the contact. Hiding the spindle or one contact edge blocks approval rather than assigning an inferred value.",
+  "limits": "Illustrated equal-radius discs in a fixed front view. Measures indexed rotation, specified slide and visible rim agreement, not every print feature, hidden contact, physical friction, actual angular forces or sound.",
+  "observation": "In the opening, the coral and blue rims meet. A star appears when the moon slides away and vanishes as the rims meet again. At F228 the late carriage leaves a dark gap. At F245 the outer green comet moves to the right of the vertical index on the moon, while the centre label remains unchanged.",
+  "paired_sha256": "30bf1c622342134391170a769ce2f0656a55e535bf36986e276e5984f0d841bb",
+  "proof_sha256": "850ba01ece174c2e77ab22dec4b7a74acba380d2d8730f76f8fbe4d46cfc4732",
+  "reasoning_effort": "persistent",
+  "review_date": "2026-12-16",
+  "review_type": "Agent inspection of decoded contact sheets for both briefs, 25 ordered overview frames, 16 consecutive F220-235 contact crops and the matched F228 and F245 comparisons. All 300 frames measured automatically, not a claim of continuous playback.",
+  "reviewed_sheets": true
+}

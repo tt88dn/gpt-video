@@ -1,0 +1,10 @@
+{
+  "id": "sidekick",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "frames": 300,
+  "audio": false,
+  "solo_deg": 180,
+  "travel_px": 240
+}
