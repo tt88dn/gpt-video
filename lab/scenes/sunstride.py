@@ -6,6 +6,7 @@ import numpy as np
 from PIL import Image
 
 from lab.paint import Paint, SS
+from lab.posture.guide import guide, audit_rig
 
 INK = '#211744'
 SALT = '#fff0d3'
@@ -30,17 +31,45 @@ def _limb(p, a, b, r1, r2, fill):
         p.dot(c.real,c.imag,r,fill)
 
 
-def _pose(t, b):
+def _pose(t,b):
+    # Match lane velocity at lift off and arrival. Unfold the heel early
+    # enough to meet the ground without a snap at the wrap.
     v = b['step_px']/24
-    roll = b['roll_deg']
-    # The toe is locked to the lane, not the image. The return arc matches
-    # the horizontal lane velocity at lift-off and the next touchdown.
-    x = _curve(t,[(0,180,-v),(16,180-16*v,-v),(24,-185,1),(32,-46,24),
-                  (42,187,13),(45,211,0),(48,180,-v)])
-    h = _curve(t,[(0,0,0),(16,0,0),(24,133,7),(29,146,0),(40,70,-7),(48,0,0)])
-    a = _curve(t,[(0,0,0),(10,0,0),(16,roll,7),(24,82,0),(30,63,-6),
-                  (39,10,-4),(45,-3,0),(48,0,0)])
-    return complex(x,FLOOR-h),complex(cos(radians(a)),sin(radians(a)))
+    x = _curve(t,[(0,180,-v),(16,180-16*v,-v),(24,-226,0),(31,-95,26),
+                  (38,104,27),(43,200,8),(45,207,0),(48,180,-v)])
+    h = _curve(t,[(0,0,0),(16,0,0),(22,132,13),(27,161,0),
+                  (33,114,-9),(39,84,-5),(44,44,-11),(48,0,0)])
+    a = _curve(t,[(0,0,0),(10,0,0),(16,b['roll_deg'],7),(24,79,0),(30,69,-4),
+                  (39,12,-5),(45,-3,0),(48,0,0)])
+    return complex(x,FLOOR-h),_direction(a)
+
+
+def _direction(angle):
+    return complex(cos(radians(angle)),sin(radians(angle)))
+
+
+def pose(f,b,x):
+    lift,turn,swing,drive = guide(f)
+    hip = complex(x+42,507-16*lift)
+    centre = hip+complex(b['lean_px']-3*lift,-188)
+    q = {'hip':hip, 'chest':centre, 'head':centre+complex(21+2*drive,-82+1.8*lift)}
+    for side,s in [('near',1), ('far',-1)]:
+        sh = centre+s*complex(11*turn-4,2.4*turn)
+        el = sh + 111*_direction(103-46*s*swing)
+        wr = el + 103*_direction(-3-48*s*swing+5*lift)
+        toe,rot = _pose((f+(0 if s==1 else 24))%48,b)
+        toe += x
+        ankle = toe+rot*complex(-71,-38)
+        start = hip+s*complex(5*drive,2*turn)
+        d = ankle-start
+        span = abs(d)
+        if not 20 < span < 348:
+            raise ValueError(f'leg out of reach at F{f}: {span:.1f} px')
+        length = (171**2-177**2+span**2)/(2*span)
+        knee = start+d/span*complex(length,-sqrt(171**2-length**2))
+        q[side] = dict(shoulder=sh,elbow=el,wrist=wr,hip=start,
+                       knee=knee,ankle=ankle,toe=toe,rot=rot)
+    return q
 
 
 def _shoe(p, toe, rot, near):
@@ -63,102 +92,137 @@ def _shoe(p, toe, rot, near):
         p.dot(*pt(x,-13),8,c)
 
 
-def _leg(p, t, b, hip, x, near):
-    toe, rot = _pose(t,b)
-    toe += x
-    ankle = toe+rot*complex(-71,-38)
-    d = ankle-hip
-    span = abs(d)
-    if not 10 < span < 354:
-        raise ValueError(f'leg out of reach at phase {t}: {span:.1f} px')
-    axis = d/span
-    length = (174**2-180**2+span**2)/(2*span)
-    knee = hip+axis*complex(length,-sqrt(174**2-length**2))
-    cloth = '#31235a' if near else '#532b61'
-    skin = '#a04444' if near else '#70294b'
-    _limb(p,hip,knee,47,24,cloth)
-    _limb(p,knee,ankle,23,13,skin)
-    _limb(p,knee+.08*(ankle-knee),knee+.42*(ankle-knee),19,21,skin)
-    _limb(p,knee+.69*(ankle-knee),ankle,19,15,SALT)
-    for u in (.69,.75):
-        w = (ankle-knee)/abs(ankle-knee)
-        stripe = [knee+u*(ankle-knee)+w*d for d in (-19j,19j,6+19j,6-19j)]
-        p.poly([(q.real,q.imag) for q in stripe],upper(near))
-    _limb(p,hip,hip+.62*(knee-hip),45,35,INK if near else DUSK)
+def _shape(p, origin, points, colour, vector=1):
+    z = [origin+vector*complex(x,y) for x,y in points]
+    p.poly([(pt.real,pt.imag) for pt in z],colour)
+
+
+def _spot(p, c, r, colour):
+    p.dot(c.real,c.imag,r,colour)
+
+
+def _leg(p,q,near):
+    hip,knee,ankle = (q[k] for k in ('hip','knee','ankle'))
+    thigh = (knee-hip)/171
+    calf = (ankle-knee)/177
+    cloth = '#31245f' if near else '#59295f'
+    skin = '#bd5542' if near else '#822e51'
+    _limb(p,hip,knee,38,19,cloth)
+    _limb(p,knee,ankle,18,12,skin)
+    _limb(p,knee+calf*14,knee+calf*66,17,20,skin)
+    _limb(p,knee+calf*41,knee+calf*135,20,12,skin)
     if near:
-        p.line([(hip.real-28,hip.imag-2),(knee.real*.63+hip.real*.37-18,
-                 knee.imag*.63+hip.imag*.37)],'#7460a5',5)
-    _shoe(p,toe,rot,near)
-
-
-def upper(near):
-    return '#ff7240' if near else '#f64160'
-
-
-def _arm(p, shoulder, swing, near):
-    shoulder += complex(0 if near else 18,0)
-    angle = radians(11+47*swing)
-    elbow = shoulder+112*complex(-sin(angle),cos(angle))
-    fore = radians(-26+33*swing)
-    wrist = elbow+111*complex(cos(fore),sin(fore))
-    tip = elbow+145*complex(cos(fore),sin(fore))
-    skin = '#b94e44' if near else '#792847'
-    _limb(p,shoulder,elbow,26,18,skin)
-    _limb(p,elbow,wrist,18,11,skin)
-    _limb(p,wrist,tip,11,13,skin)
-    thumb = (tip-wrist)*(-.32j)
-    _limb(p,wrist+(tip-wrist)*.45+thumb,tip+thumb,7,7,skin)
+        _shape(p,knee,[(12,-16),(70,-21),(109,-13),(65,-11),(30,-10)],'#f88252',calf)
+    _limb(p,knee+calf*117,ankle,16,13,SALT if near else '#eab598')
+    for v in (113,124):
+        _shape(p,knee,[(v,-17),(v+6,-17),(v+6,17),(v,17)],'#f74f48',calf)
+    _limb(p,hip,hip+thigh*99,42,29,INK if near else DUSK)
     if near:
-        _limb(p,elbow+(wrist-elbow)*.83,elbow+(wrist-elbow)*.97,15,14,INK)
-        p.dot(wrist.real-7,wrist.imag+4,7,SALT)
-        p.dot(wrist.real-7,wrist.imag+4,4,'#ff533a')
+        _shape(p,hip,[(23,34),(101,26),(130,16),(90,15)],'#7250a1',thigh)
+        _shape(p,hip,[(8,33),(105,14),(85,13)],SALT,thigh)
+    _limb(p,knee-6*thigh,knee+8*calf,19,18,cloth)
+    # Two-colour athletic tape. The lozenge is the observed knee, not
+    # an invisible ground-truth channel.
+    _shape(p,knee,[(-4,-14),(8,-14),(4,14),(-8,14)],
+           '#c2a2ff' if near else '#9563ec',thigh)
+    _shoe(p,q['toe'],q['rot'],near)
+
+
+def _arm(p,q,near):
+    shoulder,elbow,wrist = (q[k] for k in ('shoulder','elbow','wrist'))
+    upper = (elbow-shoulder)/111
+    fore = (wrist-elbow)/103
+    skin = '#be5642' if near else '#822e51'
+    textile = '#f94440' if near else '#ae3156'
+    sleeve = '#322661' if near else '#4b2257'
+    _limb(p,shoulder,elbow,21,15,skin)
+    _limb(p,shoulder,shoulder+upper*36,24,20,textile)
+    _shape(p,shoulder,[(32,21),(32,-21),(38,-21),(38,21)],SALT if near else '#e5a17b',upper)
+    _limb(p,elbow,wrist,16,10,sleeve)
+    _limb(p,elbow-upper*13,elbow,17,16,sleeve)
+    _shape(p,elbow,[(9,-15),(65,-13),(80,-7),(31,-7)],'#66407d',fore)
+    if near:
+        _shape(p,shoulder,[(-12,-7),(5,-7),(12,7),(-5,7)],'#fff68a',upper)
+        _shape(p,elbow,[(-11,-9),(4,-9),(11,9),(-4,9)],'#47d8ff',fore)
+    else:
+        _spot(p,elbow,8,'#6688fa')
+    # Relaxed, bent fingers; the thumb follows the palm instead of
+    # standing straight out like a baton.
+    hand = fore*_direction(-8)
+    _limb(p,wrist,wrist+hand*29,10,13,skin)
+    _shape(p,wrist,[(17,-9),(34,-12),(43,-7),(42,-1),(35,11),(19,12)],skin,hand)
+    _limb(p,wrist+hand*(11-6j),wrist+hand*(24-13j),6,6,skin)
+    if near:
+        for a in (27,33):
+            _shape(p,wrist,[(a,4),(a+5,-2),(a+3,7)],'#8d3240',hand)
+        _shape(p,wrist,[(11,-9),(21,-16),(31,-12),(27,-8)],'#ef9460',hand)
+        _limb(p,wrist-8*fore,wrist+4*fore,13,12,INK)
+        _spot(p,wrist,10,INK)
+        _spot(p,wrist,7,'#ffb313')
+    else:
+        _limb(p,wrist-6*fore,wrist+4*fore,11,11,'#63345b')
+
+
+def _head(p,q,f):
+    head = q['head']
+    def shape(pts,c):
+        _shape(p,head,pts,c)
+    _spot(p,head-19-30j,27,INK)
+    _spot(p,head-5j,41,'#c65a43')
+    shape([(26,-28),(38,-16),(42,-6),(51,3),(42,6),(40,19),
+           (36,28),(27,30),(3,21)],'#c65a43')
+    shape([(21,14),(41,11),(39,16),(32,17)],'#812d40')
+    shape([(25,16),(37,13),(33,16)],SALT)
+    p.oval(head.real-5,head.imag-21,44,37,INK)
+    shape([(-42,-25),(14,-11),(2,2),(-16,15),(-29,19),(-42,8)],INK)
+    shape([(-43,-31),(-12,-43),(29,-36),(60,-22),(25,-25),(-16,-30)],'#ffb73e')
+    shape([(-43,-32),(-13,-37),(1,-36),(-42,-25)],'#fb5c3c')
+    shape([(-5,-12),(42,-11),(43,-6),(37,0),(26,2),(19,-6),(-6,-7)],INK)
+    shape([(22,-10),(39,-10),(37,-5),(28,-4)],'#73ecfc')
+    p.oval(head.real,head.imag,8,11,'#f89362')
+    _spot(p,head,5,'#95ffbb')
+    shape([(-7,-13),(17,-13),(21,-10),(-3,-9)],'#78437a')
+    _spot(p,head-42-34j,8,'#ff6236')
+    shape([(-43,-38),(-73,-51),(-117,-49-6*sin(tau*f/24)),(-79,-44),(-41,-33)],'#ffb940')
 
 
 def _runner(p, f, b, x):
-    hip = complex(x,528+21*cos(tau*(f-8)/24))
-    arm = cos(tau*(f-1)/48)
-    sh = hip+complex(52+9*sin(tau*f/48),-186)
-    _leg(p,(f+24)%48,b,hip,x,False)
-    _arm(p,sh,-arm,False)
-    # Breezy woven singlet and a high ponytail lifting out of phase.
-    a,Y=sh.real,sh.imag
-    def shape(pts,c):
-        p.poly([(a+u,Y+v) for u,v in pts],c)
-    headx,heady=a+40,Y-88
-    for i in range(17):
-        u=i/16
-        spread=38*sin(u*2.9)+12
-        px=headx-29-143*u
-        py=heady-53+49*u+24*sin(tau*(f-13*u)/24)*u
-        p.oval(px,py,spread*.94,spread,INK)
-        if i%3==0:
-            p.dot(px-7,py+spread*.83,spread*.35,INK)
-    _limb(p,sh+(21-12j),sh+(35-78j),26,23,'#9f3c3c')
-    _limb(p,hip-16j,sh,40,50,'#ea563c')
-    shape([(-99,149),(-80,69),(-50,14),(-32,-27),(-8,-41),(16,-34),
-           (48,-13),(71,34),(65,58),(27,101),(-3,157)],'#ff7538')
-    shape([(-98,150),(-72,108),(49,68),(19,109),(-68,152)],'#ffb238')
-    shape([(-43,15),(-26,-30),(0,-38),(29,-25),(42,-10),(20,1)],SALT)
-    shape([(-71,78),(-47,29),(-51,73),(-92,133)],'#e93939')
-    shape([(7,61),(52,47),(35,67),(1,78)],SALT)
-    p.line([(a-97,Y+145),(a-6,Y+153)],INK,9)
-    _leg(p,f%48,b,hip,x,True)
-    _arm(p,sh,arm,True)
-    # Head, ear, open wraparound glasses, bun tie and flyaway hairs.
-    p.oval(headx,heady,53,67,'#bc5745')
-    shape([(56,-113),(92,-101),(95,-92),(109,-78),(95,-74),
-           (88,-44),(75,-37),(40,-50)],'#bc5745')
-    shape([(72,-59),(91,-61),(88,-57),(82,-56)],INK)
-    p.oval(headx-11,heady-25,59,55,INK)
-    shape([(-23,-106),(37,-111),(19,-75),(10,-54),(-8,-66)],INK)
-    p.oval(a+32,Y-87,10,15,'#e67651')
-    p.dot(a+32,Y-74,4,SALT)
-    shape([(-9,-132),(16,-143),(85,-128),(104,-114),(59,-118),(7,-124)],'#ffb433')
-    p.line([(a+31,Y-104),(a+74,Y-98),(a+90,Y-88)],INK,7)
-    shape([(59,-102),(97,-97),(93,-81),(79,-79),(66,-87)],INK)
-    p.line([(a+74,Y-97),(a+91,Y-94)],'#66d6f3',4)
-    p.line([(a-1,Y-154),(a-16,Y-128)],'#ff603c',9)
-    p.line([(a-2,Y-148),(a-64,Y-150-12*arm),(a-95,Y-130-14*arm)],'#ff603c',6)
+    q = pose(f,b,x)
+    audit_rig(f,b,x,q)
+    head, sh, hip = q['head'],q['chest'],q['hip']
+    _leg(p,q['far'],False)
+    _arm(p,q['far'],False)
+    # The hair trails the head through a delayed arc, not a rigid translation.
+    for i in range(22):
+        t = i/21
+        r = 5+24*sin(t**.8*3.12)
+        c = head+complex(-39-142*t,-36+29*t+18*t*sin(tau*(f-10*t)/24))
+        _spot(p,c,r,INK)
+        if i in (4,9,14):
+            _spot(p,c+complex(-5, r*.53),r*.63,INK)
+    trail = [head+complex(-52-114*u,-49+28*u+15*u*sin(tau*(f-10*u)/24))
+             for u in (0, .22, .46, .6, .84, 1)]
+    p.line([(a.real,a.imag) for a in trail],'#6b3767',2)
+    _limb(p,sh+(8+3j),head+(-9+9j),18,16,'#a64540')
+    v = sh-hip
+    def body(points,c):
+        _shape(p,hip,[(a+v.real*r,v.imag*r) for a,r in points],c)
+    _limb(p,hip-18j,sh,35,40,'#d8453a')
+    body([(-38,.03),(-35,.36),(-48,.78),(-25,1.14),(-3,1.19),
+          (27,1.11),(52,.84),(50,.72),(32,.51),(42,.06)],'#ff7037')
+    body([(-37,.2),(-39,.36),(46,.76),(36,.58)],'#ffb146')
+    body([(-34,.31),(-44,.71),(-30,.99),(-22,.53)],'#f33638')
+    body([(-35,1.02),(-8,1.2),(27,1.11),(36,1.01),(0,1.06)],SALT)
+    body([(13,.72),(46,.81),(23,.7)],SALT)
+    _leg(p,q['near'],True)
+    # The running belt and its clasp move with the pelvic centre.
+    _shape(p,hip,[(-32,-51),(34,-43),(39,-13),(-39,-17)],'#f85b39')
+    _shape(p,hip,[(-42,-25),(39,-22),(41,6),(-42,9)],INK)
+    _shape(p,hip,[(-41,-10),(37,-10),(39,2),(-42,3)],'#75468a')
+    _shape(p,hip,[(-12,-6),(12,-6),(12,6),(-12,6)],'#ff3976')
+    _shape(p,hip,[(-7,-2),(7,-2),(7,2),(-7,2)],INK)
+    _arm(p,q['near'],True)
+    _head(p,q,f)
 
 
 @lru_cache(maxsize=1)

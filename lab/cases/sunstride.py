@@ -1,9 +1,13 @@
-"""Measure two shoe pads against a separately decoded track diamond."""
+"""Run independent decoded contact and projected body checks."""
 from math import atan2, degrees
 
 import numpy as np
 
 from lab.core import require
+from lab.posture.drawn import check_pose, landmarks
+
+EXTRA_INPUTS = ('lab/posture/__init__.py','lab/posture/jog.json','lab/posture/guide.py',
+                'lab/posture/drawn.py','lab/posture/slide.py','tools/reduce_jog.py')
 
 FORMAT = (1920, 1080, 360, False)
 LIMIT = 1.6
@@ -11,10 +15,10 @@ FIRST, LAST = 146, 154
 
 
 def validate(b):
-    require(all(type(b.get(k)) is int for k in ('step_px','framing_px','roll_deg')),
-            'use integer lane, framing and roll values')
+    require(all(type(b.get(k)) is int for k in ('step_px','framing_px','roll_deg','lean_px')),
+            'use integer lane, framing, roll and lean values')
     require(360 <= b['step_px'] <= 408 and 180 <= b['framing_px'] <= 280 and
-            34 <= b['roll_deg'] <= 44, 'outside the supported shot')
+            34 <= b['roll_deg'] <= 44 and 24 <= b['lean_px'] <= 36, 'outside the supported shot')
 
 
 def _point(rgb, box, kind, f):
@@ -41,7 +45,7 @@ def _sole(rgb, box, f):
     return pivot, toe, degrees(atan2(axis.imag,axis.real))
 
 
-def measure(f,b,rgb):
+def measure_contact(f,b,rgb):
     phase = f%24
     body_x = 902+b['framing_px']*(f/(b['frames']-1)-.5)
     expect = body_x+180-b['step_px']*phase/24
@@ -52,13 +56,13 @@ def measure(f,b,rgb):
     if phase>16:
         # Both shoes must clear the line; neither is meant to track a pin.
         cx = round(body_x)
-        shoes = [_sole(rgb,(cx+a,638,cx+z,865),f)[0] for a,z in ((-272,-18),(36,275))]
+        shoes = [_sole(rgb,(cx+a,590,cx+z,865),f)[0] for a,z in ((-272,-18),(36,275))]
         return dict(pin=pin.real, clearance=min(surface-u.imag for u in shoes))
     pivot, toe, angle = _sole(rgb,(x-117,776,x+49,865),f)
     return dict(pin=pin.real, surface=surface, pivot=pivot, toe=toe.real, angle=angle)
 
 
-def summarize(b,probes):
+def summarize_contact(b,probes):
     n,step = b['frames'],b['step_px']
     require(len(probes)==n, 'incomplete lane sequence')
     # Switch to the next diamond every step. Remove its world spacing before
@@ -104,7 +108,7 @@ def keyframes(b):
     return [0,8,16,20,32,150,160,b['frames']-1]
 
 
-def fault(b):
+def shoe_fault(b):
     # Displace just the low shoe strip. Ease in from the ankle to leave
     # the upper leg and the ground line in their original positions.
     def shift(px):
@@ -114,5 +118,33 @@ def fault(b):
              f"geq=lum='{shift(4)}':cb='{shift(2)}':cr='{shift(2)}'[slide];"
              f"[main][slide]overlay=734:796:repeatlast=0:eof_action=pass:enable='between(n,{FIRST},{LAST})'")
     args = ['-filter_complex_threads','2','-filter_complex',graph,'-c:v','libx264',
-            '-threads','3','-preset','veryfast','-crf','15','-pix_fmt','yuv420p']
+            '-threads','3','-preset','veryfast','-qp','0','-pix_fmt','yuv420p']
     return f'slide planted shoe out and back at F{FIRST}–{LAST}', 'isolated stance slide', args
+
+
+def measure(f,b,rgb):
+    return measure_contact(f,b,rgb), landmarks(f,b,rgb)
+
+
+def summarize(b,probes):
+    contact = summarize_contact(b,[a for a,p in probes])
+    posture = check_pose(b,[p for a,p in probes],contact)
+    return {**contact, 'posture':posture}
+
+
+def fault(b):
+    # Bend the upper silhouette, leaving the lane, both shoes and knee patches
+    # untouched. Manipulate decoded YUV, never the guide or the renderer.
+    def warp(scale):
+        y = f'({scale}*Y+100)'
+        slide = (f'(62-0.45*clip({y}-232,0,198))*clip(({y}-125)/80,0,1)'
+                 f'*clip((570-{y})/55,0,1)*clip(({scale}*X-10)/80,0,1)'
+                 f'*clip((610-{scale}*X)/70,0,1)')
+        return f'p(X-({slide})*(5-abs(N-4))/{5*scale},Y)'
+    graph = ('[0:v]split[base][body];'
+             '[body]trim=start_frame=146:end_frame=155,crop=640:480:580:100,'
+             f"geq=lum='{warp(1)}':cb='{warp(2)}':cr='{warp(2)}'[warp];"
+             "[base][warp]overlay=580:100:repeatlast=0:eof_action=pass:enable='between(n,146,154)'")
+    args = ['-filter_complex_threads','2','-filter_complex',graph,'-c:v','libx264',
+            '-threads','3','-preset','veryfast','-qp','0','-pix_fmt','yuv420p']
+    return 'shear posture above both shoes at F146–154','isolated posture shear',args

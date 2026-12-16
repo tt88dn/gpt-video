@@ -5,7 +5,7 @@ import unittest
 import numpy as np
 
 from lab.core import load, checked
-from lab.cases.sunstride import measure, summarize
+from lab.cases.sunstride import measure_contact as measure, summarize_contact as summarize
 from lab.scenes.sunstride import draw
 
 

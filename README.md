@@ -12,7 +12,7 @@ Eight original, editable studies. No borrowed footage, font downloads, sample pa
 | [Tideprint](skills/tideprint/SKILL.md) · [proof](evidence/tideprint/proof.json) | A coastal panorama parts for two rows of hand-cut lettering. 6 s · portrait · silent. | A 128-frame shift kept the two word exposures intact but collapsed their overlap from 107 frames to zero. |
 | [Orbit Cup](skills/orbitcup/SKILL.md) · [proof](evidence/orbitcup/proof.json) | A synthetic points race separates changing values from changing rank. 6 s · landscape · silent. | The leaders exchanged colours for 18 frames. First and last identities, every emblem, score and position still checked out. |
 | [Starstitch](skills/starstitch/SKILL.md) · [proof](evidence/starstitch/proof.json) | A felt fox stitches a constellation with a wand. A 60 fps camera follows the sleeve at 15 poses per second. 6 s · portrait · silent. | The sleeve missed its lift at F160–163. The camera kept moving and no adjacent frames were identical. |
-| [Sunstride](skills/sunstride/SKILL.md) · [proof](evidence/sunstride/proof.json) | A runner rolls off the toe as a coastal track scrolls by. 6 s · landscape · silent. | The shoe slid out and back at F146–154, peaking at 19.97 px. All 359 lane intervals stayed on pace. |
+| [Sunstride](skills/sunstride/SKILL.md) · [proof](evidence/sunstride/proof.json) | A runner transfers a CC0 jog rhythm to an original coastal illustration. 6 s · landscape · silent. | [A distorted torso](evidence/sunstride/control.jpg) missed the guide by 11.69° at F150. All 255 support checks still passed. A separate fault tests shoe slide. |
 | [Shelfmark](skills/shelfmark/SKILL.md) · [proof](evidence/shelfmark/proof.json) | A pointer saves an animated cat print in a fictional catalogue. 6 s · landscape · silent. | The shelf count showed one at F108–119, before the first press at F120. The button, duration and final count were correct. |
 
 <table><tr>
@@ -28,6 +28,8 @@ Eight original, editable studies. No borrowed footage, font downloads, sample pa
 <td width="25%"><a href="evidence/starstitch/sheet.jpg"><img src="evidence/starstitch/sheet.jpg" alt="A felt fox lifts a star wand to sew a golden constellation above the hills"></a></td>
 <td width="25%"><a href="evidence/shelfmark/sheet.jpg"><img src="evidence/shelfmark/sheet.jpg" alt="A yellow pointer clicks Add to shelf next to an orange cat under a full moon"></a></td>
 </tr></table>
+
+**Sunstride: [original vs revised](evidence/sunstride/revision.jpg) · [posture checks and sources](docs/posture.md).** The drawing uses a rig and visible garment details. For single-person footage, a separate offline MediaPipe screen reports visibility gaps rather than treating missing evidence as approval.
 
 These are contact sheets from **decoded delivery files**, not storyboard sketches. The eight studies cover 3,060 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
 
@@ -58,7 +60,7 @@ Change `open_at` in [the camera brief](briefs/aperture.json) from 57 to 73. Now 
 
 ## What is verified?
 
-Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these eight studies. The musical picture and score had separate authoring passes. **Python, Pillow, NumPy and FFmpeg** performed local rasterization, synthesis, encoding and analysis. No runtime model call is needed. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
+Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these eight studies. The musical picture and score had separate authoring passes. **Python, Pillow, NumPy and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The eight renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
 
 The runner checks rational presentation times, dimensions, stream origins, duration, colour tags and a full RGB decode. Each profile adds its own physical observation. For example, Resonance checks 2,880 flower states against 21 audio attacks, with zero measured sample lag on this build. No adjacent decoded RGB checksums matched. That is not proof of perfect motion or audience comprehension. Different encoders can produce different file hashes.
 

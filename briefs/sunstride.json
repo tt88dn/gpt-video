@@ -7,5 +7,6 @@
   "audio": false,
   "step_px": 384,
   "framing_px": 246,
-  "roll_deg": 40
+  "roll_deg": 40,
+  "lean_px": 30
 }
