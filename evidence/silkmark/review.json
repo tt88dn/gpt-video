@@ -1,0 +1,17 @@
+{
+  "case": "silkmark",
+  "review_date": "2026-12-17",
+  "authoring_model": "gpt-6.3-astra",
+  "reasoning_effort": "persistent",
+  "proof_sha256": "3e4a902f0d762fbe47f40725eb57fcdc8c8f8bad6848e22b562a657580f9e155",
+  "paired_sha256": "00ae51bd78bd01886d8caf90afeb9a134c2678221a70f09d6117d2784476973a",
+  "reviewed_sheets": true,
+  "review_type": "Agent inspection of both decoded nine-frame sheets, the three F98 comparisons and fifteen decoded detail pairs covering the tap, commitment, flip, second choice and return. Frame measurements throughout; not a human real-time playback test.",
+  "observation": "The exterior flower faces forward when B is applied. After the thin edge passes, the cream panel carries B. During undo the left button is already A but three red dots and the applied badge keep the old B until F200. The slow update legitimately retains A at F98.",
+  "method": "Separate selected disk, applied glyph and state icon. Fit four studs without using either inscription. Check two more studs and the camera. Rectify and read the 35 letter cells and the eight braid cells independently. No lettering read on F0-69.",
+  "checks": "Both briefs pass 300 UI frames and 230 required inserts each. The stale edit fails F96-100 despite matching hardware, interface, exterior and 20+4 filled cells. It changes four letter cells and six stitches. The other 295 frames are byte-identical after RGB decode. The mixed control reel supplies eight isolated contradictions and fourteen unknowns.",
+  "independent_cross_check": "In each of the standard, stale and pending files, direct native luma windows using the reference trajectory agree with all 9890 RGB cell reads. This check is not used to fill missing measurements.",
+  "transfer": "The standard and stale fast CRF 24 transcodes remain readable. Standard passes; stale still fails on the same five frames for both channels.",
+  "rebuild": "A clean Git index export reproduced the MP4, proof, both contact sheets, comparison and paired receipt byte for byte.",
+  "limits": "This checks a fictional mobile mock-up with fixed UI, a planar inset, known swatches and a two-letter alphabet. No live service, hidden lettering, general text recognition, real-world material or customer test."
+}

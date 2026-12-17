@@ -1,0 +1,15 @@
+{
+  "id": "silkmark",
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "frames": 300,
+  "audio": false,
+  "marks": ["A", "B"],
+  "select_b": 24,
+  "apply_b": 45,
+  "undo": 175,
+  "apply_a": 200,
+  "view": "outside to lining; fixed mobile layout",
+  "pending": "keep the applied mark"
+}
