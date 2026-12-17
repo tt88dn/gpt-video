@@ -1,0 +1,12 @@
+{
+  "id": "pipcart",
+  "width": 1920,
+  "height": 1080,
+  "frames": 288,
+  "fps": 60,
+  "audio": true,
+  "chassis": "1001",
+  "cuts": [0, 48, 96, 144, 192, 224],
+  "fourth_shot": "inspect",
+  "scope": "front wheel and brass button"
+}

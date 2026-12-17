@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| A miniature trolley assembled in close-up over clean cuts | Track a visible chassis mark, the wheel seat and its retainer. Separate chronological shots from declared exploded-view inserts. Allow a documented removal. | Five frames show a bare hub on the same unit after installation. Cut times, clicks and the final view still match. A hidden wheel seat cannot prove a dropout or a pass. |
+| Two enamel bells trade sides on a revolving toy stage | Follow each marked bell to its visible strike. Measure the signed left/right balance of its own tone in the decoded stereo mix, including one overlapping pair. Try an explicitly reversed listening perspective. | The effects stay panned to their starting sides after the bells cross. Correct attacks, mono sum and whole-mix balance can conceal both wrong sources. An obscured strike, a centred bell or an inseparable tone cannot prove direction. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.

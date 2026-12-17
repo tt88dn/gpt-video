@@ -1,0 +1,45 @@
+{
+  "case": "pipcart",
+  "review_date": "2026-12-17",
+  "authoring_model": "gpt-6.3-astra",
+  "reasoning_effort": "persistent",
+  "proof_sha256": "473bf6da352525c0e49255cb81cfeba62babe61f5ac8c78c7fb5484b1c483ffb",
+  "paired_sha256": "e0ccc11ee05c827ac9975fbee8b6d83f75331b152270c020c98b5a609ddd03ae",
+  "reviewed_sheets": true,
+  "review_type": "Agent review of three ten-frame decoded sheets, the matched comparison and 30 selected views around cuts and the rollback. Audio checked numerically. Not a real-time playback or listening test.",
+  "observation": "The four enamel stones stay red, mint, mint, red. The dark axle at F48 gets its brass star at F96. The fault exposes the mounting block between intact views at F111 and F117. In the special parts views the tray order reverses, and only the removal returns without the star at F192.",
+  "method": "Register six observed rivets using three fit points and three holdouts. Read both mount and button, plus the tray role and parts in shot four. A full rear fender obscured the rail in an early draft. The final upper arc leaves copper visible under both tyres.",
+  "checks": "All three declared fourth-shot roles pass. The five-frame wheel and button rollback is rejected on F112 through F116. The other 283 RGB frames and both AAC and decoded PCM match. One 31-exposure reel gives nine isolated rejections and 22 unknowns.",
+  "independent_cross_check": "Four native luma windows per frame agree with all 2304 wheel and button classifications. The six original foley cues show zero samples of lag on each channel.",
+  "transfer": "Fast CRF 24 leaves 45 unreadable frames for inspection and 14 for the broken cut. Neither passes. All five conflicting frames remain readable in the second transfer.",
+  "limits": "One calibrated fictional trolley, colour key and edit map. No claims about unseen actions, exact rolling dynamics, arbitrary footage or equipment safety.",
+  "native_planes": "Compared decoded Y, U and V without the RGB guard. F112 through F116 are exact copies of the corresponding F16 through F20 rectangles at (636, 282), 672 by 664 luma samples, with half coordinates and sizes for chroma. No exterior samples changed.",
+  "additional_full_clip_replays": {
+    "method": "For five compact-reel controls, replace one full frame in the inspection master with the corresponding decoded reel exposure at its declared index. Encode each 288-frame check with libx264 veryfast QP 0, two threads and copied audio. The normal verifier must report the same reason as the isolated replay. These extra checks were run at review, not by the default CLI.",
+    "button_gone": {
+      "frame": 103,
+      "reason": "button mismatch F103 (1 frames)",
+      "media_sha256": "49c14c772fca18f8f846dc1b432cd890fafe6a5bb35386e4eaf0891b7b5cf96c"
+    },
+    "under_button": {
+      "frame": 116,
+      "reason": "prerequisite mismatch F116 (1 frames)",
+      "media_sha256": "a9356d031f02c01c50440d997150dc5a99146582db2ba384b101efc19d404d96"
+    },
+    "hub_hidden": {
+      "frame": 107,
+      "reason": "unknown: wheel seat F107",
+      "media_sha256": "25964bdbd8b181624f5876bea4dad406e08ab862efc8d52a33c6ea4c95d89220"
+    },
+    "holdout": {
+      "frame": 112,
+      "reason": "unknown: independent holdout F112",
+      "media_sha256": "94582983e47c57485a025008c864e718d8e0c09440e2847db681c2ef5511168d"
+    },
+    "mark_hidden": {
+      "frame": 106,
+      "reason": "unknown: incomplete enamel mark F106",
+      "media_sha256": "620bbf91d62e8e985cdecfed808d097952201c838c5189aba2e6a4db58d8a266"
+    }
+  }
+}
