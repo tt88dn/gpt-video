@@ -1,0 +1,231 @@
+{
+  "audio": null,
+  "case": "reedcall",
+  "inputs_sha256": {
+    "briefs/reedcall.json": "f40b78893e790aecb564f96b526efb348b4a6cc58dc4ef82d6fadd81b43540b0",
+    "lab/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/__main__.py": "f5466946225d82bd4511482f36c2cf5ff5e7477949fac3b08909d8295d3dbce4",
+    "lab/cases/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/cases/reedcall.py": "8844cf1dc4811403e4e02fab87995b2b16a80081148eeed11a01d11739b152b6",
+    "lab/challenges.py": "985fe77ef3ca979aeb08181f5ad352df546f78c0befaf29b950ad13a9ad5b9ed",
+    "lab/core.py": "946692604735fc843d9a9d4ef86005c25e4cc61deaf7e3f5521c2580437672c6",
+    "lab/motion/requirements.txt": "ac5965b24e190ce78acb925a8a0aebbe0ea29fc038c5abe33bc49c4370ed08fe",
+    "lab/paint.py": "f2c45e1970571857e0aa7b0b77c6b492c9885ef2f18094b42b7c1a9a82faa11b",
+    "lab/quality.py": "cb90a19f1ccb067e00f3b43626dae296c54f15e43873354936f0969866468462",
+    "lab/scenes/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/scenes/reedcall.py": "3f0fd3de8ef67b272f02b807ac9c1a4ff16d8f7264d978e08517686a43697072",
+    "requirements.txt": "a509c49afed3ace9d354d2661e03c151c762d6c300da77c3c3b354be6a364615",
+    "skills/reedcall/SKILL.md": "3ccd877ab6ef1e779d7ff1a1e1044d0461de03c6d271c5f76a85fda9d01742a0",
+    "tools/reedcall_pair.py": "2fc9c4959795cedecacb173a45dce17af0486716fa5b6fcdba50a2f171adc274"
+  },
+  "media_bytes": 2496314,
+  "media_sha256": "720d0324bb20260c9f6a4eca315d914513dac068402f4105b076c67ca5dece86",
+  "negative_control": {
+    "mutation": "interrupt only the rose response for one frame after contact",
+    "reason": "rose_response F79 (1 samples)",
+    "rejected": true
+  },
+  "picture": {
+    "adjacent_crc_matches": 0,
+    "contact_sheet_frames": [
+      0,
+      14,
+      57,
+      75,
+      134,
+      177,
+      200,
+      239
+    ],
+    "frames_tested": 240,
+    "measurements": {
+      "east_px_per_frame": 0,
+      "events": [
+        {
+          "contacts": {
+            "gold": {
+              "after": -1.9426758928355525,
+              "before": 3.027192193333974,
+              "frame": 71
+            },
+            "rose": {
+              "after": -1.282953529264006,
+              "before": 3.75666483663656,
+              "frame": 57
+            }
+          },
+          "lights": {
+            "gold": [
+              [
+                71,
+                94
+              ]
+            ],
+            "rose": [
+              [
+                57,
+                80
+              ]
+            ]
+          },
+          "observed_order": [
+            "rose",
+            "gold"
+          ],
+          "pin": "violet",
+          "required_order": [
+            "rose",
+            "gold"
+          ],
+          "tap": 14,
+          "targets": {
+            "gold": {
+              "after": -1.9195274011007086,
+              "before": 3.073924170056557,
+              "frame": 71
+            },
+            "rose": {
+              "after": -1.304242902301553,
+              "before": 3.74946610949587,
+              "frame": 57
+            }
+          },
+          "xy": [
+            924.9742431640625,
+            503.92137145996094
+          ]
+        },
+        {
+          "contacts": {
+            "gold": {
+              "after": -1.3479569900252955,
+              "before": 3.651912173407993,
+              "frame": 177
+            },
+            "rose": {
+              "after": -1.870401832198695,
+              "before": 3.1339323018690948,
+              "frame": 191
+            }
+          },
+          "lights": {
+            "gold": [
+              [
+                177,
+                200
+              ]
+            ],
+            "rose": [
+              [
+                191,
+                214
+              ]
+            ]
+          },
+          "observed_order": [
+            "gold",
+            "rose"
+          ],
+          "pin": "blue",
+          "required_order": [
+            "gold",
+            "rose"
+          ],
+          "tap": 134,
+          "targets": {
+            "gold": {
+              "after": -1.493630139730783,
+              "before": 3.5049444711899866,
+              "frame": 177
+            },
+            "rose": {
+              "after": -1.7149766093031076,
+              "before": 3.2779415168214996,
+              "frame": 191
+            }
+          },
+          "xy": [
+            995.1543273925781,
+            575.9659576416016
+          ]
+        }
+      ],
+      "frames": 240,
+      "growth_steps": 176,
+      "light_checks": 480,
+      "limits": {
+        "growth_px": [
+          0.35,
+          0.7
+        ],
+        "origin_px": [
+          0.75,
+          1.25
+        ],
+        "radius_px": [
+          0.4,
+          0.75
+        ],
+        "skater_px": [
+          0.75,
+          1.25
+        ],
+        "tip_px": [
+          0.75,
+          1.25
+        ]
+      },
+      "minimum_crossing_margin_px": 0.6,
+      "opencv": "4.13.0",
+      "package": "opencv-python-headless 4.13.0.92",
+      "ring_frames": 178,
+      "width_range_px": [
+        6.146559715270996,
+        6.335718154907227
+      ],
+      "worst": {
+        "growth_px": {
+          "frame": 135,
+          "value": 0.0950002670288086
+        },
+        "origin_px": {
+          "frame": 135,
+          "value": 0.20184998260280904
+        },
+        "radius_px": {
+          "frame": 134,
+          "value": 0.07379436492919922
+        },
+        "skater_px": {
+          "frame": 70,
+          "value": 0.4509770483639916
+        },
+        "tip_px": {
+          "frame": 68,
+          "value": 0.2697180242519849
+        }
+      }
+    }
+  },
+  "schema": 1,
+  "sheet_sha256": "ce7fea82572af605fca48ddd59ecafba698095747690a78a6592fb91def3cf45",
+  "streams": {
+    "audio": null,
+    "color": "BT.709 limited",
+    "exact_pts": 240,
+    "fps": 60,
+    "frames": 240,
+    "height": 1080,
+    "sar": "1:1",
+    "seconds": 4.0,
+    "start_pts": 0,
+    "video": "H.264 yuv420p",
+    "width": 1920
+  },
+  "toolchain": {
+    "ffmpeg": "7.1.6-0+deb13u1",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "python": "3.12.16"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "reedcall",
+  "checks": "Both declared currents pass. A ring that follows the skater instead misses 176 centre positions and both arrival orders. The separate local edits change F79 and F177 respectively. All 239 other frame hashes match in each test. Of 24 isolated exposures one passes, five contradict the brief and 18 are unknown.",
+  "close_views": [
+    0,
+    12,
+    13,
+    14,
+    15,
+    17,
+    18,
+    25,
+    51,
+    55,
+    56,
+    57,
+    58,
+    62,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    77,
+    78,
+    79,
+    80,
+    81,
+    84,
+    89,
+    93,
+    94,
+    95,
+    101,
+    102,
+    103,
+    104,
+    110,
+    121,
+    132,
+    133,
+    134,
+    135,
+    137,
+    138,
+    166,
+    169,
+    175,
+    176,
+    177,
+    178,
+    179,
+    189,
+    190,
+    191,
+    192,
+    199,
+    200,
+    201,
+    207,
+    213,
+    214,
+    215,
+    219,
+    222,
+    223,
+    239
+  ],
+  "full_file_mask_method": "Apply the specified black, filled FFmpeg drawbox on one frame, re-encode x264 veryfast with two threads and QP 0, keep limited BT.709 YUV420p tags and 60000 time scales. Compare all decoded RGB SHA-256 digests and run the full verifier. Each mask blocks approval.",
+  "full_file_masks": {
+    "gold_heart": {
+      "box_xywh": [
+        1226,
+        530,
+        20,
+        20
+      ],
+      "changed_frames": [
+        40
+      ],
+      "frame": 40,
+      "reason": "unknown: incomplete gold",
+      "sha256": "84492dcd002c489f55a2f2209618e5d55ef9ad7561c02268473150a40f4ed4ee"
+    },
+    "rose_collar": {
+      "box_xywh": [
+        718,
+        534,
+        12,
+        12
+      ],
+      "changed_frames": [
+        57
+      ],
+      "frame": 57,
+      "reason": "unknown: bell collar",
+      "sha256": "c7c11b7e755529ca6eeff133e1dd482a81ac51eb60750b6a46bc6818dacd78e9"
+    },
+    "violet_flash": {
+      "box_xywh": [
+        916,
+        494,
+        18,
+        18
+      ],
+      "changed_frames": [
+        14
+      ],
+      "frame": 14,
+      "reason": "unknown: incomplete violet",
+      "sha256": "c7de90c308b93f98125f94a8eabb1e70939668e8598173b15a988e5a2f7ba844"
+    },
+    "wave_edge": {
+      "box_xywh": [
+        916,
+        334,
+        18,
+        18
+      ],
+      "changed_frames": [
+        40
+      ],
+      "frame": 40,
+      "reason": "unknown: broken or competing fronts",
+      "sha256": "e1561460378e5e29cf53aa51fe5d9cb4cd99ff3702dc1feb115db76f5bce2a3f"
+    }
+  },
+  "independent": "The native YUV cross-check covers five 240-frame files. It agrees on 20 arrivals and 2400 light states. Largest absolute differences from the RGB fits are below 0.108 px in x, 0.117 px in y and 0.048 px in radius.",
+  "observation": "A violet jewel leaves a ring behind at F14. Rose stays dark at F56 and lights at F57. The same ring reaches gold at F71. At F134 the skater faces left and its jewel turns blue. Gold now answers at F177 and rose at F191. The legs clear both collars on the turns. The attached-source comparison shows the opposite flower lit at F62, with the white line still the same size.",
+  "paired_sha256": "8d420270952dd76bc7c44881599438b5e2a657e5775b7e7ef92e60fb546f0bc9",
+  "proof_sha256": "c1211229bb2ec7c13fb88c0f1b9e35e9efb620b70b17e0e6124e9c26edc6b729",
+  "reasoning_effort": "persistent",
+  "reproducibility": "A fresh export of the staged source rebuilt both command paths. Five MP4s, two JPEGs, proof.json and paired.json match byte for byte on this host.",
+  "review_date": "2026-12-17",
+  "review_type": "Agent inspection of the decoded still-water, east-current and attached-source contact sheets, the paired board and 64 close views from the still-water delivery. Not human review or real-time playback.",
+  "reviewed_sheets": true,
+  "revision": "An early test let a sweeping leg cover the receiver during the turn. The shorter stroke keeps the sampled petal and collar regions readable without exempting the skater from those checks.",
+  "scope": "Fixed overhead illustration, declared current and two non-overlapping marked pulses. Not a fluid simulation, full insect anatomy, hidden motion, audience study or completed film.",
+  "transfer": "An extra x264 veryfast CRF 24 encode leaves only 50 readable views in still water and 77 with the eastward current. Neither passes. No tracking across unobserved frames."
+}

@@ -1,0 +1,2122 @@
+{
+  "case": "reedcall",
+  "checks": {
+    "east": {
+      "east_px_per_frame": 1,
+      "events": [
+        {
+          "contacts": {
+            "gold": {
+              "after": -4.57482394874512,
+              "before": 1.4225056127577318,
+              "frame": 62
+            },
+            "rose": {
+              "after": -2.737482413553437,
+              "before": 1.2450502835372959,
+              "frame": 68
+            }
+          },
+          "lights": {
+            "gold": [
+              [
+                62,
+                85
+              ]
+            ],
+            "rose": [
+              [
+                68,
+                91
+              ]
+            ]
+          },
+          "observed_order": [
+            "gold",
+            "rose"
+          ],
+          "pin": "violet",
+          "required_order": [
+            "gold",
+            "rose"
+          ],
+          "tap": 14,
+          "targets": {
+            "gold": {
+              "after": -4.577503713147792,
+              "before": 1.4127777397425803,
+              "frame": 62
+            },
+            "rose": {
+              "after": -2.729752706315253,
+              "before": 1.2497081961583376,
+              "frame": 68
+            }
+          },
+          "xy": [
+            925.0084991455078,
+            503.947265625
+          ]
+        },
+        {
+          "contacts": {
+            "gold": {
+              "after": -1.892951079489393,
+              "before": 4.100270191305242,
+              "frame": 170
+            },
+            "rose": {
+              "after": -1.221442111395561,
+              "before": 2.7807179265100785,
+              "frame": 205
+            }
+          },
+          "lights": {
+            "gold": [
+              [
+                170,
+                193
+              ]
+            ],
+            "rose": [
+              [
+                205,
+                228
+              ]
+            ]
+          },
+          "observed_order": [
+            "gold",
+            "rose"
+          ],
+          "pin": "blue",
+          "required_order": [
+            "gold",
+            "rose"
+          ],
+          "tap": 134,
+          "targets": {
+            "gold": {
+              "after": -1.8644569796861106,
+              "before": 4.11918728923078,
+              "frame": 170
+            },
+            "rose": {
+              "after": -1.2209563518347863,
+              "before": 2.7955869662770283,
+              "frame": 205
+            }
+          },
+          "xy": [
+            994.9986877441406,
+            576.1033096313477
+          ]
+        }
+      ],
+      "frames": 240,
+      "growth_steps": 176,
+      "light_checks": 480,
+      "limits": {
+        "growth_px": [
+          0.35,
+          0.7
+        ],
+        "origin_px": [
+          0.75,
+          1.25
+        ],
+        "radius_px": [
+          0.4,
+          0.75
+        ],
+        "skater_px": [
+          0.75,
+          1.25
+        ],
+        "tip_px": [
+          0.75,
+          1.25
+        ]
+      },
+      "minimum_crossing_margin_px": 0.6,
+      "opencv": "4.13.0",
+      "package": "opencv-python-headless 4.13.0.92",
+      "ring_frames": 178,
+      "width_range_px": [
+        6.184598922729492,
+        6.311149597167969
+      ],
+      "worst": {
+        "growth_px": {
+          "frame": 15,
+          "value": 0.038756370544433594
+        },
+        "origin_px": {
+          "frame": 140,
+          "value": 0.12750520264925774
+        },
+        "radius_px": {
+          "frame": 14,
+          "value": 0.039493560791015625
+        },
+        "skater_px": {
+          "frame": 19,
+          "value": 0.42107018050315204
+        },
+        "tip_px": {
+          "frame": 208,
+          "value": 0.3670763664912458
+        }
+      }
+    }
+  },
+  "comparison_sha256": "5e1ef3b74b7c4199a34a933c3adbd1e9cc7de7bc469d36f6016678d2dcd5aeef",
+  "crf24": {
+    "east": {
+      "outcome": "unknown: no interpolation across missing views",
+      "readable": 77,
+      "sha256": "e4273bcaaf380b76a3be76c2ce21b30435467d3bd82b03782ea3b7ac3542f932",
+      "unreadable": {
+        "100": "unknown: distorted lime",
+        "102": "unknown: distorted lime",
+        "104": "unknown: distorted lime",
+        "108": "unknown: distorted lime",
+        "109": "unknown: distorted lime",
+        "110": "unknown: distorted lime",
+        "111": "unknown: distorted lime",
+        "112": "unknown: distorted lime",
+        "113": "unknown: distorted lime",
+        "114": "unknown: distorted lime",
+        "115": "unknown: distorted lime",
+        "116": "unknown: distorted lime",
+        "117": "unknown: distorted lime",
+        "118": "unknown: distorted lime",
+        "120": "unknown: distorted lime",
+        "123": "unknown: distorted lime",
+        "124": "unknown: distorted lime",
+        "125": "unknown: distorted lime",
+        "126": "unknown: distorted lime",
+        "128": "unknown: distorted lime",
+        "129": "unknown: distorted lime",
+        "13": "unknown: distorted lime",
+        "130": "unknown: distorted lime",
+        "134": "unknown: broken or competing fronts",
+        "135": "unknown: front not circular",
+        "138": "unknown: distorted lime",
+        "139": "unknown: incomplete lime",
+        "14": "unknown: front thickness or eccentricity",
+        "140": "unknown: incomplete lime",
+        "141": "unknown: front not circular",
+        "142": "unknown: distorted lime",
+        "144": "unknown: broken or competing fronts",
+        "145": "unknown: distorted lime",
+        "147": "unknown: distorted lime",
+        "149": "unknown: distorted lime",
+        "150": "unknown: distorted lime",
+        "151": "unknown: front not circular",
+        "152": "unknown: distorted lime",
+        "153": "unknown: distorted lime",
+        "155": "unknown: distorted lime",
+        "156": "unknown: distorted lime",
+        "157": "unknown: distorted lime",
+        "158": "unknown: distorted lime",
+        "159": "unknown: distorted lime",
+        "16": "unknown: front not circular",
+        "161": "unknown: distorted lime",
+        "162": "unknown: distorted lime",
+        "168": "unknown: distorted lime",
+        "169": "unknown: distorted lime",
+        "170": "unknown: broken or competing fronts",
+        "171": "unknown: broken or competing fronts",
+        "172": "unknown: front not circular",
+        "173": "unknown: distorted lime",
+        "174": "unknown: distorted lime",
+        "175": "unknown: distorted lime",
+        "176": "unknown: broken or competing fronts",
+        "177": "unknown: broken or competing fronts",
+        "179": "unknown: distorted lime",
+        "18": "unknown: distorted lime",
+        "181": "unknown: distorted lime",
+        "182": "unknown: distorted lime",
+        "183": "unknown: distorted lime",
+        "184": "unknown: broken or competing fronts",
+        "185": "unknown: distorted lime",
+        "186": "unknown: distorted lime",
+        "187": "unknown: broken or competing fronts",
+        "189": "unknown: distorted lime",
+        "19": "unknown: distorted lime",
+        "191": "unknown: distorted lime",
+        "192": "unknown: distorted lime",
+        "193": "unknown: distorted lime",
+        "194": "unknown: distorted lime",
+        "196": "unknown: distorted lime",
+        "197": "unknown: bell collar",
+        "198": "unknown: broken or competing fronts",
+        "199": "unknown: distorted lime",
+        "20": "unknown: front not circular",
+        "200": "unknown: distorted lime",
+        "201": "unknown: distorted rose",
+        "202": "unknown: distorted lime",
+        "203": "unknown: distorted rose",
+        "204": "unknown: distorted lime",
+        "208": "unknown: distorted lime",
+        "214": "unknown: distorted lime",
+        "215": "unknown: distorted lime",
+        "216": "unknown: distorted lime",
+        "217": "unknown: broken or competing fronts",
+        "218": "unknown: broken or competing fronts",
+        "219": "unknown: broken or competing fronts",
+        "220": "unknown: broken or competing fronts",
+        "221": "unknown: broken or competing fronts",
+        "222": "unknown: broken or competing fronts",
+        "223": "unknown: distorted lime",
+        "225": "unknown: distorted lime",
+        "226": "unknown: distorted lime",
+        "227": "unknown: distorted lime",
+        "229": "unknown: distorted lime",
+        "23": "unknown: broken or competing fronts",
+        "230": "unknown: distorted lime",
+        "231": "unknown: distorted lime",
+        "233": "unknown: distorted lime",
+        "234": "unknown: distorted lime",
+        "235": "unknown: distorted lime",
+        "237": "unknown: distorted lime",
+        "238": "unknown: distorted lime",
+        "239": "unknown: distorted lime",
+        "24": "unknown: distorted lime",
+        "25": "unknown: distorted lime",
+        "26": "unknown: distorted lime",
+        "27": "unknown: distorted lime",
+        "28": "unknown: distorted lime",
+        "29": "unknown: distorted lime",
+        "3": "unknown: distorted lime",
+        "30": "unknown: distorted lime",
+        "31": "unknown: distorted lime",
+        "34": "unknown: distorted lime",
+        "35": "unknown: distorted lime",
+        "37": "unknown: distorted lime",
+        "38": "unknown: distorted lime",
+        "40": "unknown: distorted lime",
+        "41": "unknown: distorted lime",
+        "43": "unknown: distorted lime",
+        "45": "unknown: distorted lime",
+        "46": "unknown: distorted lime",
+        "48": "unknown: distorted lime",
+        "50": "unknown: distorted lime",
+        "51": "unknown: distorted lime",
+        "53": "unknown: distorted lime",
+        "55": "unknown: distorted lime",
+        "57": "unknown: distorted lime",
+        "59": "unknown: distorted lime",
+        "60": "unknown: front not circular",
+        "61": "unknown: distorted gold",
+        "62": "unknown: distorted lime",
+        "63": "unknown: distorted lime",
+        "65": "unknown: distorted lime",
+        "68": "unknown: distorted lime",
+        "69": "unknown: distorted lime",
+        "70": "unknown: distorted lime",
+        "74": "unknown: distorted lime",
+        "75": "unknown: distorted lime",
+        "76": "unknown: distorted lime",
+        "77": "unknown: distorted lime",
+        "78": "unknown: distorted lime",
+        "79": "unknown: broken or competing fronts",
+        "80": "unknown: distorted lime",
+        "81": "unknown: broken or competing fronts",
+        "82": "unknown: distorted lime",
+        "83": "unknown: broken or competing fronts",
+        "84": "unknown: distorted lime",
+        "85": "unknown: front not circular",
+        "86": "unknown: distorted lime",
+        "87": "unknown: distorted lime",
+        "89": "unknown: distorted lime",
+        "9": "unknown: distorted lime",
+        "90": "unknown: distorted lime",
+        "91": "unknown: distorted lime",
+        "92": "unknown: distorted lime",
+        "93": "unknown: distorted lime",
+        "95": "unknown: distorted lime",
+        "97": "unknown: distorted lime",
+        "98": "unknown: distorted lime",
+        "99": "unknown: distorted lime"
+      }
+    },
+    "still": {
+      "outcome": "unknown: no interpolation across missing views",
+      "readable": 50,
+      "sha256": "52a95230b622e8e82094472fe4e1a55156a93e58af93bb191007e8b67d6248b7",
+      "unreadable": {
+        "10": "unknown: distorted lime",
+        "100": "unknown: distorted lime",
+        "102": "unknown: broken or competing fronts",
+        "103": "unknown: distorted lime",
+        "104": "unknown: distorted lime",
+        "106": "unknown: distorted lime",
+        "108": "unknown: incomplete lime",
+        "109": "unknown: distorted lime",
+        "11": "unknown: distorted lime",
+        "113": "unknown: distorted lime",
+        "114": "unknown: distorted lime",
+        "116": "unknown: distorted lime",
+        "119": "unknown: distorted lime",
+        "120": "unknown: distorted lime",
+        "121": "unknown: distorted lime",
+        "122": "unknown: distorted lime",
+        "123": "unknown: distorted lime",
+        "125": "unknown: distorted lime",
+        "126": "unknown: distorted lime",
+        "127": "unknown: distorted lime",
+        "128": "unknown: distorted lime",
+        "129": "unknown: distorted lime",
+        "13": "unknown: distorted lime",
+        "130": "unknown: distorted lime",
+        "131": "unknown: distorted lime",
+        "132": "unknown: distorted lime",
+        "133": "unknown: distorted lime",
+        "135": "unknown: broken or competing fronts",
+        "136": "unknown: front not circular",
+        "138": "unknown: distorted lime",
+        "139": "unknown: distorted lime",
+        "14": "unknown: front thickness or eccentricity",
+        "140": "unknown: distorted lime",
+        "141": "unknown: distorted lime",
+        "142": "unknown: distorted lime",
+        "144": "unknown: distorted lime",
+        "145": "unknown: distorted lime",
+        "147": "unknown: distorted lime",
+        "148": "unknown: distorted lime",
+        "149": "unknown: distorted lime",
+        "15": "unknown: broken or competing fronts",
+        "150": "unknown: distorted lime",
+        "151": "unknown: distorted lime",
+        "152": "unknown: distorted lime",
+        "153": "unknown: distorted lime",
+        "155": "unknown: distorted lime",
+        "16": "unknown: broken or competing fronts",
+        "161": "unknown: distorted lime",
+        "163": "unknown: distorted lime",
+        "164": "unknown: distorted lime",
+        "167": "unknown: bell collar",
+        "168": "unknown: distorted lime",
+        "169": "unknown: distorted lime",
+        "17": "unknown: distorted violet",
+        "172": "unknown: distorted lime",
+        "173": "unknown: distorted lime",
+        "174": "unknown: distorted lime",
+        "175": "unknown: distorted lime",
+        "176": "unknown: distorted lime",
+        "177": "unknown: distorted lime",
+        "178": "unknown: distorted lime",
+        "179": "unknown: distorted lime",
+        "180": "unknown: distorted lime",
+        "181": "unknown: distorted lime",
+        "182": "unknown: distorted lime",
+        "183": "unknown: distorted lime",
+        "184": "unknown: distorted gold",
+        "185": "unknown: distorted gold",
+        "186": "unknown: distorted gold",
+        "187": "unknown: distorted lime",
+        "188": "unknown: distorted lime",
+        "189": "unknown: distorted lime",
+        "19": "unknown: distorted lime",
+        "190": "unknown: distorted lime",
+        "191": "unknown: distorted gold",
+        "192": "unknown: distorted lime",
+        "193": "unknown: distorted gold",
+        "194": "unknown: distorted gold",
+        "195": "unknown: distorted gold",
+        "196": "unknown: distorted lime",
+        "197": "unknown: broken or competing fronts",
+        "198": "unknown: distorted lime",
+        "199": "unknown: distorted gold",
+        "200": "unknown: distorted lime",
+        "201": "unknown: front not circular",
+        "202": "unknown: distorted lime",
+        "203": "unknown: distorted gold",
+        "204": "unknown: distorted lime",
+        "205": "unknown: distorted gold",
+        "206": "unknown: distorted lime",
+        "207": "unknown: distorted gold",
+        "208": "unknown: distorted lime",
+        "209": "unknown: distorted gold",
+        "210": "unknown: distorted gold",
+        "211": "unknown: distorted gold",
+        "212": "unknown: distorted gold",
+        "213": "unknown: distorted lime",
+        "214": "unknown: distorted lime",
+        "215": "unknown: distorted lime",
+        "216": "unknown: distorted lime",
+        "217": "unknown: distorted gold",
+        "218": "unknown: distorted lime",
+        "219": "unknown: distorted lime",
+        "22": "unknown: distorted lime",
+        "220": "unknown: distorted lime",
+        "221": "unknown: distorted gold",
+        "222": "unknown: distorted gold",
+        "223": "unknown: distorted lime",
+        "224": "unknown: distorted gold",
+        "225": "unknown: distorted lime",
+        "226": "unknown: distorted lime",
+        "227": "unknown: distorted lime",
+        "228": "unknown: distorted gold",
+        "229": "unknown: distorted gold",
+        "230": "unknown: distorted gold",
+        "231": "unknown: distorted lime",
+        "232": "unknown: distorted gold",
+        "233": "unknown: distorted gold",
+        "234": "unknown: distorted gold",
+        "235": "unknown: distorted lime",
+        "236": "unknown: distorted lime",
+        "237": "unknown: distorted lime",
+        "238": "unknown: distorted lime",
+        "239": "unknown: distorted lime",
+        "24": "unknown: front not circular",
+        "27": "unknown: distorted lime",
+        "28": "unknown: distorted lime",
+        "29": "unknown: distorted lime",
+        "3": "unknown: distorted lime",
+        "30": "unknown: front not circular",
+        "31": "unknown: distorted lime",
+        "33": "unknown: distorted lime",
+        "34": "unknown: front not circular",
+        "35": "unknown: distorted lime",
+        "36": "unknown: incomplete lime",
+        "37": "unknown: distorted lime",
+        "39": "unknown: distorted lime",
+        "40": "unknown: distorted lime",
+        "41": "unknown: distorted lime",
+        "43": "unknown: distorted lime",
+        "45": "unknown: distorted lime",
+        "46": "unknown: distorted lime",
+        "47": "unknown: distorted lime",
+        "48": "unknown: distorted lime",
+        "49": "unknown: distorted lime",
+        "51": "unknown: distorted lime",
+        "52": "unknown: distorted lime",
+        "53": "unknown: distorted lime",
+        "54": "unknown: distorted lime",
+        "55": "unknown: broken or competing fronts",
+        "56": "unknown: distorted lime",
+        "58": "unknown: distorted lime",
+        "59": "unknown: distorted lime",
+        "60": "unknown: distorted lime",
+        "62": "unknown: distorted lime",
+        "63": "unknown: distorted lime",
+        "64": "unknown: distorted lime",
+        "65": "unknown: distorted lime",
+        "66": "unknown: distorted lime",
+        "67": "unknown: broken or competing fronts",
+        "69": "unknown: front not circular",
+        "7": "unknown: distorted lime",
+        "70": "unknown: distorted gold",
+        "71": "unknown: distorted lime",
+        "72": "unknown: distorted lime",
+        "73": "unknown: distorted gold",
+        "74": "unknown: distorted lime",
+        "75": "unknown: distorted lime",
+        "76": "unknown: front not circular",
+        "77": "unknown: distorted lime",
+        "78": "unknown: distorted lime",
+        "79": "unknown: distorted lime",
+        "80": "unknown: distorted lime",
+        "81": "unknown: broken or competing fronts",
+        "82": "unknown: distorted lime",
+        "84": "unknown: distorted lime",
+        "85": "unknown: broken or competing fronts",
+        "86": "unknown: broken or competing fronts",
+        "87": "unknown: broken or competing fronts",
+        "88": "unknown: broken or competing fronts",
+        "89": "unknown: distorted lime",
+        "9": "unknown: distorted lime",
+        "90": "unknown: distorted lime",
+        "91": "unknown: distorted lime",
+        "92": "unknown: distorted lime",
+        "93": "unknown: distorted lime",
+        "94": "unknown: distorted lime",
+        "95": "unknown: distorted lime",
+        "96": "unknown: distorted lime",
+        "98": "unknown: distorted lime"
+      }
+    }
+  },
+  "deliveries": {
+    "blink": {
+      "boundary": {
+        "growth_px": [],
+        "origin_px": [],
+        "radius_px": [],
+        "skater_px": [],
+        "tip_px": []
+      },
+      "bytes": 17918397,
+      "east_px_per_frame": 0,
+      "errors": {
+        "gold_brief": [],
+        "gold_contact": [],
+        "gold_response": [],
+        "growth_px": [],
+        "order": [],
+        "origin_px": [],
+        "radius_px": [],
+        "rose_brief": [
+          79
+        ],
+        "rose_contact": [],
+        "rose_response": [
+          79
+        ],
+        "skater_px": [],
+        "tip_px": []
+      },
+      "events": [
+        {
+          "contacts": {
+            "gold": {
+              "after": -1.9426758928355525,
+              "before": 3.027192193333974,
+              "frame": 71
+            },
+            "rose": {
+              "after": -1.282953529264006,
+              "before": 3.75666483663656,
+              "frame": 57
+            }
+          },
+          "lights": {
+            "gold": [
+              [
+                71,
+                94
+              ]
+            ],
+            "rose": [
+              [
+                57,
+                78
+              ],
+              [
+                80,
+                80
+              ]
+            ]
+          },
+          "observed_order": [
+            "rose",
+            "gold"
+          ],
+          "pin": "violet",
+          "required_order": [
+            "rose",
+            "gold"
+          ],
+          "tap": 14,
+          "targets": {
+            "gold": {
+              "after": -1.9195274011007086,
+              "before": 3.073924170056557,
+              "frame": 71
+            },
+            "rose": {
+              "after": -1.304242902301553,
+              "before": 3.74946610949587,
+              "frame": 57
+            }
+          },
+          "xy": [
+            924.9742431640625,
+            503.92137145996094
+          ]
+        },
+        {
+          "contacts": {
+            "gold": {
+              "after": -1.3479569900252955,
+              "before": 3.651912173407993,
+              "frame": 177
+            },
+            "rose": {
+              "after": -1.870401832198695,
+              "before": 3.1339323018690948,
+              "frame": 191
+            }
+          },
+          "lights": {
+            "gold": [
+              [
+                177,
+                200
+              ]
+            ],
+            "rose": [
+              [
+                191,
+                214
+              ]
+            ]
+          },
+          "observed_order": [
+            "gold",
+            "rose"
+          ],
+          "pin": "blue",
+          "required_order": [
+            "gold",
+            "rose"
+          ],
+          "tap": 134,
+          "targets": {
+            "gold": {
+              "after": -1.493630139730783,
+              "before": 3.5049444711899866,
+              "frame": 177
+            },
+            "rose": {
+              "after": -1.7149766093031076,
+              "before": 3.2779415168214996,
+              "frame": 191
+            }
+          },
+          "xy": [
+            995.1543273925781,
+            575.9659576416016
+          ]
+        }
+      ],
+      "frames": 240,
+      "independent_yuv": {
+        "chroma_reference": [
+          [
+            683.8433333333334,
+            539.8233333333334
+          ],
+          [
+            1235.9959016393443,
+            540.022131147541
+          ]
+        ],
+        "collar_checks": 480,
+        "contacts_rose_gold": [
+          [
+            57,
+            71
+          ],
+          [
+            191,
+            177
+          ]
+        ],
+        "max_abs_difference_x_y_radius_px": [
+          0.10151554987976397,
+          0.08271891276046972,
+          0.04764602826297448
+        ],
+        "ring_frames": 178
+      },
+      "limits": {
+        "growth_px": [
+          0.35,
+          0.7
+        ],
+        "origin_px": [
+          0.75,
+          1.25
+        ],
+        "radius_px": [
+          0.4,
+          0.75
+        ],
+        "skater_px": [
+          0.75,
+          1.25
+        ],
+        "tip_px": [
+          0.75,
+          1.25
+        ]
+      },
+      "rejected_as_still": "rose_response F79 (1 samples)",
+      "sha256": "4c87eb5c3882c27f494d1376ba78cdd7872f40fe86b18625f66a5818697a993c",
+      "substitution": {
+        "changed_pixels": 33507,
+        "changed_rgb_frames": [
+          79
+        ],
+        "rect_xywh": [
+          576,
+          432,
+          216,
+          216
+        ],
+        "unchanged_pixels": 2040093
+      },
+      "worst": {
+        "growth_px": {
+          "frame": 135,
+          "value": 0.0950002670288086
+        },
+        "origin_px": {
+          "frame": 135,
+          "value": 0.20184998260280904
+        },
+        "radius_px": {
+          "frame": 134,
+          "value": 0.07379436492919922
+        },
+        "skater_px": {
+          "frame": 70,
+          "value": 0.4509770483639916
+        },
+        "tip_px": {
+          "frame": 68,
+          "value": 0.2697180242519849
+        }
+      }
+    },
+    "east": {
+      "boundary": {
+        "growth_px": [],
+        "origin_px": [],
+        "radius_px": [],
+        "skater_px": [],
+        "tip_px": []
+      },
+      "bytes": 2516369,
+      "east_px_per_frame": 1,
+      "errors": {
+        "gold_brief": [],
+        "gold_contact": [],
+        "gold_response": [],
+        "growth_px": [],
+        "order": [],
+        "origin_px": [],
+        "radius_px": [],
+        "rose_brief": [],
+        "rose_contact": [],
+        "rose_response": [],
+        "skater_px": [],
+        "tip_px": []
+      },
+      "events": [
+        {
+          "contacts": {
+            "gold": {
+              "after": -4.57482394874512,
+              "before": 1.4225056127577318,
+              "frame": 62
+            },
+            "rose": {
+              "after": -2.737482413553437,
+              "before": 1.2450502835372959,
+              "frame": 68
+            }
+          },
+          "lights": {
+            "gold": [
+              [
+                62,
+                85
+              ]
+            ],
+            "rose": [
+              [
+                68,
+                91
+              ]
+            ]
+          },
+          "observed_order": [
+            "gold",
+            "rose"
+          ],
+          "pin": "violet",
+          "required_order": [
+            "gold",
+            "rose"
+          ],
+          "tap": 14,
+          "targets": {
+            "gold": {
+              "after": -4.577503713147792,
+              "before": 1.4127777397425803,
+              "frame": 62
+            },
+            "rose": {
+              "after": -2.729752706315253,
+              "before": 1.2497081961583376,
+              "frame": 68
+            }
+          },
+          "xy": [
+            925.0084991455078,
+            503.947265625
+          ]
+        },
+        {
+          "contacts": {
+            "gold": {
+              "after": -1.892951079489393,
+              "before": 4.100270191305242,
+              "frame": 170
+            },
+            "rose": {
+              "after": -1.221442111395561,
+              "before": 2.7807179265100785,
+              "frame": 205
+            }
+          },
+          "lights": {
+            "gold": [
+              [
+                170,
+                193
+              ]
+            ],
+            "rose": [
+              [
+                205,
+                228
+              ]
+            ]
+          },
+          "observed_order": [
+            "gold",
+            "rose"
+          ],
+          "pin": "blue",
+          "required_order": [
+            "gold",
+            "rose"
+          ],
+          "tap": 134,
+          "targets": {
+            "gold": {
+              "after": -1.8644569796861106,
+              "before": 4.11918728923078,
+              "frame": 170
+            },
+            "rose": {
+              "after": -1.2209563518347863,
+              "before": 2.7955869662770283,
+              "frame": 205
+            }
+          },
+          "xy": [
+            994.9986877441406,
+            576.1033096313477
+          ]
+        }
+      ],
+      "frames": 240,
+      "independent_yuv": {
+        "chroma_reference": [
+          [
+            683.8433333333334,
+            539.8233333333334
+          ],
+          [
+            1235.9959016393443,
+            540.022131147541
+          ]
+        ],
+        "collar_checks": 480,
+        "contacts_rose_gold": [
+          [
+            68,
+            62
+          ],
+          [
+            205,
+            170
+          ]
+        ],
+        "max_abs_difference_x_y_radius_px": [
+          0.10735797066968189,
+          0.08460377838650857,
+          0.03371704796812125
+        ],
+        "ring_frames": 178
+      },
+      "limits": {
+        "growth_px": [
+          0.35,
+          0.7
+        ],
+        "origin_px": [
+          0.75,
+          1.25
+        ],
+        "radius_px": [
+          0.4,
+          0.75
+        ],
+        "skater_px": [
+          0.75,
+          1.25
+        ],
+        "tip_px": [
+          0.75,
+          1.25
+        ]
+      },
+      "rejected_as_still": "origin_px F16 (174 samples)",
+      "sha256": "fe6bab68898861bc8199d60336e4304d98f6b18d8cdb09957dfb26f234d1adc7",
+      "worst": {
+        "growth_px": {
+          "frame": 15,
+          "value": 0.038756370544433594
+        },
+        "origin_px": {
+          "frame": 140,
+          "value": 0.12750520264925774
+        },
+        "radius_px": {
+          "frame": 14,
+          "value": 0.039493560791015625
+        },
+        "skater_px": {
+          "frame": 19,
+          "value": 0.42107018050315204
+        },
+        "tip_px": {
+          "frame": 208,
+          "value": 0.3670763664912458
+        }
+      },
+      "wrong_current": {
+        "boundary": [
+          15,
+          135
+        ],
+        "order_misses": [
+          14
+        ],
+        "origin_misses": 174
+      }
+    },
+    "follow": {
+      "boundary": {
+        "growth_px": [],
+        "origin_px": [],
+        "radius_px": [],
+        "skater_px": [],
+        "tip_px": []
+      },
+      "bytes": 2561051,
+      "east_px_per_frame": 0,
+      "errors": {
+        "gold_brief": [
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186,
+          187,
+          188,
+          189,
+          190,
+          191,
+          192,
+          193,
+          194,
+          195,
+          196,
+          197,
+          198,
+          199,
+          200,
+          204,
+          205,
+          206,
+          207,
+          208,
+          209,
+          210,
+          211,
+          212,
+          213,
+          214,
+          215,
+          216,
+          217,
+          218,
+          219,
+          220,
+          221,
+          222,
+          223,
+          224,
+          225,
+          226,
+          227
+        ],
+        "gold_contact": [
+          52,
+          204
+        ],
+        "gold_response": [],
+        "growth_px": [],
+        "order": [
+          14,
+          134
+        ],
+        "origin_px": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186,
+          187,
+          188,
+          189,
+          190,
+          191,
+          192,
+          193,
+          194,
+          195,
+          196,
+          197,
+          198,
+          199,
+          200,
+          201,
+          202,
+          203,
+          204,
+          205,
+          206,
+          207,
+          208,
+          209,
+          210,
+          211,
+          212,
+          213,
+          214,
+          215,
+          216,
+          217,
+          218,
+          219,
+          220,
+          221,
+          222
+        ],
+        "radius_px": [],
+        "rose_brief": [
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186,
+          187,
+          188,
+          189,
+          190,
+          196,
+          197,
+          198,
+          199,
+          200,
+          201,
+          202,
+          203,
+          204,
+          205,
+          206,
+          207,
+          208,
+          209,
+          210,
+          211,
+          212,
+          213,
+          214
+        ],
+        "rose_contact": [
+          84,
+          172
+        ],
+        "rose_response": [],
+        "skater_px": [],
+        "tip_px": []
+      },
+      "events": [
+        {
+          "contacts": {
+            "gold": {
+              "after": -4.652410399760527,
+              "before": 2.9607109765655935,
+              "frame": 52
+            },
+            "rose": {
+              "after": -2.299658490625802,
+              "before": 2.661181818618843,
+              "frame": 84
+            }
+          },
+          "lights": {
+            "gold": [
+              [
+                52,
+                75
+              ]
+            ],
+            "rose": [
+              [
+                84,
+                107
+              ]
+            ]
+          },
+          "observed_order": [
+            "gold",
+            "rose"
+          ],
+          "pin": "violet",
+          "required_order": [
+            "rose",
+            "gold"
+          ],
+          "tap": 14,
+          "targets": {
+            "gold": {
+              "after": -1.904323517194996,
+              "before": 3.095676482805004,
+              "frame": 71
+            },
+            "rose": {
+              "after": -1.3353558452325842,
+              "before": 3.664644154767416,
+              "frame": 57
+            }
+          },
+          "xy": [
+            924.9429931640625,
+            504.0580291748047
+          ]
+        },
+        {
+          "contacts": {
+            "gold": {
+              "after": -2.3903251125282736,
+              "before": 2.587834397534664,
+              "frame": 204
+            },
+            "rose": {
+              "after": -4.538419741324731,
+              "before": 3.063243229383744,
+              "frame": 172
+            }
+          },
+          "lights": {
+            "gold": [
+              [
+                204,
+                227
+              ]
+            ],
+            "rose": [
+              [
+                172,
+                195
+              ]
+            ]
+          },
+          "observed_order": [
+            "rose",
+            "gold"
+          ],
+          "pin": "blue",
+          "required_order": [
+            "gold",
+            "rose"
+          ],
+          "tap": 134,
+          "targets": {
+            "gold": {
+              "after": -1.351767364821768,
+              "before": 3.648232635178232,
+              "frame": 177
+            },
+            "rose": {
+              "after": -1.867973802777442,
+              "before": 3.132026197222558,
+              "frame": 191
+            }
+          },
+          "xy": [
+            995.0048065185547,
+            575.9883270263672
+          ]
+        }
+      ],
+      "frames": 240,
+      "independent_yuv": {
+        "chroma_reference": [
+          [
+            683.8433333333334,
+            539.8233333333334
+          ],
+          [
+            1235.9959016393443,
+            540.022131147541
+          ]
+        ],
+        "collar_checks": 480,
+        "contacts_rose_gold": [
+          [
+            84,
+            52
+          ],
+          [
+            172,
+            204
+          ]
+        ],
+        "max_abs_difference_x_y_radius_px": [
+          0.07573595548933554,
+          0.11603093551377697,
+          0.03301390332988774
+        ],
+        "ring_frames": 178
+      },
+      "limits": {
+        "growth_px": [
+          0.35,
+          0.7
+        ],
+        "origin_px": [
+          0.75,
+          1.25
+        ],
+        "radius_px": [
+          0.4,
+          0.75
+        ],
+        "skater_px": [
+          0.75,
+          1.25
+        ],
+        "tip_px": [
+          0.75,
+          1.25
+        ]
+      },
+      "rejected_as_still": "origin_px F15 (176 samples)",
+      "sha256": "b59503731a5df1dbafa8902dc9085656448e1e5f424c578363090d8285fccbe3",
+      "worst": {
+        "growth_px": {
+          "frame": 15,
+          "value": 0.0460667610168457
+        },
+        "origin_px": {
+          "frame": 92,
+          "value": 146.27987915977963
+        },
+        "radius_px": {
+          "frame": 14,
+          "value": 0.052014827728271484
+        },
+        "skater_px": {
+          "frame": 155,
+          "value": 0.4639925122097109
+        },
+        "tip_px": {
+          "frame": 201,
+          "value": 0.2579884493150986
+        }
+      }
+    },
+    "late": {
+      "boundary": {
+        "growth_px": [],
+        "origin_px": [],
+        "radius_px": [],
+        "skater_px": [],
+        "tip_px": []
+      },
+      "bytes": 17920275,
+      "east_px_per_frame": 0,
+      "errors": {
+        "gold_brief": [
+          177
+        ],
+        "gold_contact": [],
+        "gold_response": [
+          177
+        ],
+        "growth_px": [],
+        "order": [],
+        "origin_px": [],
+        "radius_px": [],
+        "rose_brief": [],
+        "rose_contact": [],
+        "rose_response": [],
+        "skater_px": [],
+        "tip_px": []
+      },
+      "events": [
+        {
+          "contacts": {
+            "gold": {
+              "after": -1.9426758928355525,
+              "before": 3.027192193333974,
+              "frame": 71
+            },
+            "rose": {
+              "after": -1.282953529264006,
+              "before": 3.75666483663656,
+              "frame": 57
+            }
+          },
+          "lights": {
+            "gold": [
+              [
+                71,
+                94
+              ]
+            ],
+            "rose": [
+              [
+                57,
+                80
+              ]
+            ]
+          },
+          "observed_order": [
+            "rose",
+            "gold"
+          ],
+          "pin": "violet",
+          "required_order": [
+            "rose",
+            "gold"
+          ],
+          "tap": 14,
+          "targets": {
+            "gold": {
+              "after": -1.9195274011007086,
+              "before": 3.073924170056557,
+              "frame": 71
+            },
+            "rose": {
+              "after": -1.304242902301553,
+              "before": 3.74946610949587,
+              "frame": 57
+            }
+          },
+          "xy": [
+            924.9742431640625,
+            503.92137145996094
+          ]
+        },
+        {
+          "contacts": {
+            "gold": {
+              "after": -1.436057635793503,
+              "before": 3.651912173407993,
+              "frame": 177
+            },
+            "rose": {
+              "after": -1.870401832198695,
+              "before": 3.1339323018690948,
+              "frame": 191
+            }
+          },
+          "lights": {
+            "gold": [
+              [
+                178,
+                200
+              ]
+            ],
+            "rose": [
+              [
+                191,
+                214
+              ]
+            ]
+          },
+          "observed_order": [
+            "gold",
+            "rose"
+          ],
+          "pin": "blue",
+          "required_order": [
+            "gold",
+            "rose"
+          ],
+          "tap": 134,
+          "targets": {
+            "gold": {
+              "after": -1.5755354174972922,
+              "before": 3.5049444711899866,
+              "frame": 177
+            },
+            "rose": {
+              "after": -1.7149766093031076,
+              "before": 3.2779415168214996,
+              "frame": 191
+            }
+          },
+          "xy": [
+            995.1543273925781,
+            575.9659576416016
+          ]
+        }
+      ],
+      "frames": 240,
+      "independent_yuv": {
+        "chroma_reference": [
+          [
+            683.8433333333334,
+            539.8233333333334
+          ],
+          [
+            1235.9959016393443,
+            540.022131147541
+          ]
+        ],
+        "collar_checks": 480,
+        "contacts_rose_gold": [
+          [
+            57,
+            71
+          ],
+          [
+            191,
+            177
+          ]
+        ],
+        "max_abs_difference_x_y_radius_px": [
+          0.10151554987976397,
+          0.08271891276046972,
+          0.04764602826297448
+        ],
+        "ring_frames": 178
+      },
+      "limits": {
+        "growth_px": [
+          0.35,
+          0.7
+        ],
+        "origin_px": [
+          0.75,
+          1.25
+        ],
+        "radius_px": [
+          0.4,
+          0.75
+        ],
+        "skater_px": [
+          0.75,
+          1.25
+        ],
+        "tip_px": [
+          0.75,
+          1.25
+        ]
+      },
+      "rejected_as_still": "gold_response F177 (1 samples)",
+      "sha256": "9a49565ba9fefa74af405b7fc0947285bada3b899fee37fb5fd1539f89f76496",
+      "substitution": {
+        "changed_pixels": 53845,
+        "changed_rgb_frames": [
+          177
+        ],
+        "rect_xywh": [
+          1114,
+          418,
+          244,
+          244
+        ],
+        "unchanged_pixels": 2019755
+      },
+      "worst": {
+        "growth_px": {
+          "frame": 135,
+          "value": 0.0950002670288086
+        },
+        "origin_px": {
+          "frame": 135,
+          "value": 0.20184998260280904
+        },
+        "radius_px": {
+          "frame": 134,
+          "value": 0.07379436492919922
+        },
+        "skater_px": {
+          "frame": 70,
+          "value": 0.4509770483639916
+        },
+        "tip_px": {
+          "frame": 68,
+          "value": 0.2697180242519849
+        }
+      }
+    },
+    "still": {
+      "boundary": {
+        "growth_px": [],
+        "origin_px": [],
+        "radius_px": [],
+        "skater_px": [],
+        "tip_px": []
+      },
+      "bytes": 2496314,
+      "east_px_per_frame": 0,
+      "errors": {
+        "gold_brief": [],
+        "gold_contact": [],
+        "gold_response": [],
+        "growth_px": [],
+        "order": [],
+        "origin_px": [],
+        "radius_px": [],
+        "rose_brief": [],
+        "rose_contact": [],
+        "rose_response": [],
+        "skater_px": [],
+        "tip_px": []
+      },
+      "events": [
+        {
+          "contacts": {
+            "gold": {
+              "after": -1.9426758928355525,
+              "before": 3.027192193333974,
+              "frame": 71
+            },
+            "rose": {
+              "after": -1.282953529264006,
+              "before": 3.75666483663656,
+              "frame": 57
+            }
+          },
+          "lights": {
+            "gold": [
+              [
+                71,
+                94
+              ]
+            ],
+            "rose": [
+              [
+                57,
+                80
+              ]
+            ]
+          },
+          "observed_order": [
+            "rose",
+            "gold"
+          ],
+          "pin": "violet",
+          "required_order": [
+            "rose",
+            "gold"
+          ],
+          "tap": 14,
+          "targets": {
+            "gold": {
+              "after": -1.9195274011007086,
+              "before": 3.073924170056557,
+              "frame": 71
+            },
+            "rose": {
+              "after": -1.304242902301553,
+              "before": 3.74946610949587,
+              "frame": 57
+            }
+          },
+          "xy": [
+            924.9742431640625,
+            503.92137145996094
+          ]
+        },
+        {
+          "contacts": {
+            "gold": {
+              "after": -1.3479569900252955,
+              "before": 3.651912173407993,
+              "frame": 177
+            },
+            "rose": {
+              "after": -1.870401832198695,
+              "before": 3.1339323018690948,
+              "frame": 191
+            }
+          },
+          "lights": {
+            "gold": [
+              [
+                177,
+                200
+              ]
+            ],
+            "rose": [
+              [
+                191,
+                214
+              ]
+            ]
+          },
+          "observed_order": [
+            "gold",
+            "rose"
+          ],
+          "pin": "blue",
+          "required_order": [
+            "gold",
+            "rose"
+          ],
+          "tap": 134,
+          "targets": {
+            "gold": {
+              "after": -1.493630139730783,
+              "before": 3.5049444711899866,
+              "frame": 177
+            },
+            "rose": {
+              "after": -1.7149766093031076,
+              "before": 3.2779415168214996,
+              "frame": 191
+            }
+          },
+          "xy": [
+            995.1543273925781,
+            575.9659576416016
+          ]
+        }
+      ],
+      "frames": 240,
+      "independent_yuv": {
+        "chroma_reference": [
+          [
+            683.8433333333334,
+            539.8233333333334
+          ],
+          [
+            1235.9959016393443,
+            540.022131147541
+          ]
+        ],
+        "collar_checks": 480,
+        "contacts_rose_gold": [
+          [
+            57,
+            71
+          ],
+          [
+            191,
+            177
+          ]
+        ],
+        "max_abs_difference_x_y_radius_px": [
+          0.10151554987976397,
+          0.08271891276046972,
+          0.04764602826297448
+        ],
+        "ring_frames": 178
+      },
+      "limits": {
+        "growth_px": [
+          0.35,
+          0.7
+        ],
+        "origin_px": [
+          0.75,
+          1.25
+        ],
+        "radius_px": [
+          0.4,
+          0.75
+        ],
+        "skater_px": [
+          0.75,
+          1.25
+        ],
+        "tip_px": [
+          0.75,
+          1.25
+        ]
+      },
+      "sha256": "720d0324bb20260c9f6a4eca315d914513dac068402f4105b076c67ca5dece86",
+      "worst": {
+        "growth_px": {
+          "frame": 135,
+          "value": 0.0950002670288086
+        },
+        "origin_px": {
+          "frame": 135,
+          "value": 0.20184998260280904
+        },
+        "radius_px": {
+          "frame": 134,
+          "value": 0.07379436492919922
+        },
+        "skater_px": {
+          "frame": 70,
+          "value": 0.4509770483639916
+        },
+        "tip_px": {
+          "frame": 68,
+          "value": 0.2697180242519849
+        }
+      },
+      "wrong_current": {
+        "boundary": [
+          15,
+          135
+        ],
+        "order_misses": [
+          14
+        ],
+        "origin_misses": 174
+      }
+    }
+  },
+  "independent_yuv_frames": 1200,
+  "isolated": {
+    "results": {
+      "blue": {
+        "frame": 134,
+        "result": "unknown: distorted blue"
+      },
+      "broken_arc": {
+        "frame": 40,
+        "result": "unknown: broken or competing fronts"
+      },
+      "copy_gold": {
+        "frame": 40,
+        "result": "unknown: multiple, cut or displaced gold"
+      },
+      "copy_pin": {
+        "frame": 14,
+        "result": "unknown: multiple, cut or displaced violet"
+      },
+      "copy_rose": {
+        "frame": 40,
+        "result": "unknown: multiple, cut or displaced rose"
+      },
+      "covered_front": {
+        "frame": 40,
+        "result": "unknown: broken or competing fronts"
+      },
+      "gold": {
+        "frame": 40,
+        "result": "unknown: incomplete gold"
+      },
+      "gold_late": {
+        "frame": 177,
+        "result": "gold_response F177 (1 samples)"
+      },
+      "intact": {
+        "frame": 57,
+        "result": "pass"
+      },
+      "lost_collar": {
+        "frame": 57,
+        "result": "unknown: bell collar"
+      },
+      "lost_petal": {
+        "frame": 71,
+        "result": "unknown: petals and collar disagree"
+      },
+      "lost_strider": {
+        "frame": 74,
+        "result": "unknown: conflicting gem centres"
+      },
+      "mirrored": {
+        "frame": 40,
+        "result": "skater_px F40 (1 samples)"
+      },
+      "nested": {
+        "frame": 40,
+        "result": "unknown: broken or competing fronts"
+      },
+      "no_flash": {
+        "frame": 134,
+        "result": "unknown: missing, overlapping or unassigned pulse"
+      },
+      "on_boundary": {
+        "frame": 57,
+        "result": "unknown: unbracketed or borderline contact"
+      },
+      "origin_only": {
+        "frame": 40,
+        "result": "origin_px F40 (1 samples)"
+      },
+      "overlap": {
+        "frame": 40,
+        "result": "unknown: broken or competing fronts"
+      },
+      "radius_only": {
+        "frame": 40,
+        "result": "radius_px F40 (1 samples)"
+      },
+      "rose": {
+        "frame": 40,
+        "result": "unknown: incomplete rose"
+      },
+      "rose_late": {
+        "frame": 57,
+        "result": "rose_response F57 (1 samples)"
+      },
+      "second": {
+        "frame": 40,
+        "result": "unknown: broken or competing fronts"
+      },
+      "violet": {
+        "frame": 14,
+        "result": "unknown: distorted violet"
+      },
+      "wrong_pin": {
+        "frame": 14,
+        "result": "unknown: missing, overlapping or unassigned pulse"
+      }
+    },
+    "sha256": "a0ae21ffb971e36d8a6909212454dab7f1290617fe276462f88c8cfde3b5b032"
+  },
+  "max_follow_to_emitter_px": 0.24518811021011766,
+  "max_still_follow_radius_delta_px": 0.04148578643798828,
+  "proof_sha256": "c1211229bb2ec7c13fb88c0f1b9e35e9efb620b70b17e0e6124e9c26edc6b729"
+}

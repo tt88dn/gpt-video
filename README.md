@@ -2,7 +2,7 @@
 
 **A video skill earns its place by rendering a scene and catching a deliberately bad version.**
 
-Fifty-four original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
+Fifty-five original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
 
 | Study | What happens | What the test caught |
 |---|---|---|
@@ -60,6 +60,7 @@ Fifty-four original, editable studies. No borrowed footage, font downloads, samp
 | [Wrenlift](skills/wrenlift/SKILL.md) · [proof](evidence/wrenlift/proof.json) | A clockwork bird rides an oval cam. 4 s · landscape · silent. | [The shoulder cuts into the shoe](evidence/wrenlift/comparison.jpg) by 30.81 px at F32, although the axle, turn and all four extrema are right. A genuine narrow probe follows a different path. |
 | [Mothglass](skills/mothglass/SKILL.md) · [proof](evidence/mothglass/proof.json) | A moth follows a flower’s light through a turning glass tile. 4 s · landscape · silent. | [The spark goes the wrong way](evidence/mothglass/comparison.jpg) on all 238 tilted frames. The outside rays stay parallel and both straight crossings look right. |
 | [Lanternwheel](skills/lanternwheel/SKILL.md) · [proof](evidence/lanternwheel/proof.json) | A pair of silk lanterns slides in and out on a turning brass arm. 4 s · landscape · silent. | [The arm never speeds up](evidence/lanternwheel/comparison.jpg). Both radii and the two complete turns look right, but 230 of 239 steps miss the free-spin brief. |
+| [Reedcall](skills/reedcall/SKILL.md) · [proof](evidence/reedcall/proof.json) | A pond skater sends two ripples past a pair of reed bells. 4 s · landscape · silent. | [The wrong flower opens first](evidence/reedcall/comparison.jpg) on both trips. All 176 growth steps and all 480 local light checks still pass. |
 
 <table><tr>
 <td width="25%"><a href="evidence/seedling/sheet.jpg"><img src="evidence/seedling/sheet.jpg" alt="Droplet misses a sad planter, then a second drop makes the flower bloom"></a></td>
@@ -176,7 +177,9 @@ Fifty-four original, editable studies. No borrowed footage, font downloads, samp
 
 **Lanternwheel: [decoded frames](evidence/lanternwheel/sheet.jpg) · [two clocks](evidence/lanternwheel/comparison.jpg) · [paired readings](evidence/lanternwheel/paired.json) · [how to measure the spin](docs/complex-motion.md#lanternwheel-two-turns-two-clocks).** Run `python -m lab run lanternwheel` and `python -m tools.lanternwheel_pair`. At F64, find the violet pin. It sits almost 60° farther around the dial in the motor version. Both finish together. Uniform speed passes only when the motor is part of the brief.
 
-These are contact sheets from **decoded delivery files**, not storyboard sketches. The fifty-four studies cover 16,376 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
+**Reedcall: [decoded frames](evidence/reedcall/sheet.jpg) · [same radius, different flower](evidence/reedcall/comparison.jpg) · [paired readings](evidence/reedcall/paired.json) · [checking wave arrivals](docs/complex-motion.md#reedcall-the-right-speed-the-wrong-reed).** Run `python -m lab run reedcall` and `python -m tools.reedcall_pair`. Pause at F62. On still water the left bell is lit. If the ring follows the skater, the right one is lit instead. A known eastward current can also make the right one open first, but not at the same frame.
+
+These are contact sheets from **decoded delivery files**, not storyboard sketches. The fifty-five studies cover 16,616 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
 
 ## Run a study
 
@@ -191,7 +194,7 @@ python -m lab run resonance
 python -m lab audit resonance --local
 ```
 
-The second requirements file pins OpenCV for Bloomwork, Stillwater, Sidekick, Highwire, Inkfold, Crosslight, Umbra, Wayfinder, Upstage, Hedgerow, Heartline, Skybraid, Seaglass, Overtone, Inkfall, Fanlight, Daybeam, Windrose, Nightleaf, Turnover, Tintango, Twinrise, Slipstream, Starwake, Footlights, Larkspur, Cadenza, Frostline, Glowplay, Yolkdrop, Robinpress, Pearlwake, Silkmark, Owlight, Pipcart, Bellhop, Wrenlift, Mothglass, Lanternwheel and the full test suite. It is not needed to audit existing receipts or run the other fifteen studies. Keep the optional human-footage environment separate.
+The second requirements file pins OpenCV for Bloomwork, Stillwater, Sidekick, Highwire, Inkfold, Crosslight, Umbra, Wayfinder, Upstage, Hedgerow, Heartline, Skybraid, Seaglass, Overtone, Inkfall, Fanlight, Daybeam, Windrose, Nightleaf, Turnover, Tintango, Twinrise, Slipstream, Starwake, Footlights, Larkspur, Cadenza, Frostline, Glowplay, Yolkdrop, Robinpress, Pearlwake, Silkmark, Owlight, Pipcart, Bellhop, Wrenlift, Mothglass, Lanternwheel, Reedcall and the full test suite. It is not needed to audit existing receipts or run the other fifteen studies. Keep the optional human-footage environment separate.
 
 Open **`build/resonance/resonance.mp4`**. The same folder contains `sheet.jpg` and `proof.json`. A rerun replaces that case's local outputs only after its checks pass. It does not update the repository's reviewed evidence.
 
@@ -207,7 +210,7 @@ Change `open_at` in [the camera brief](briefs/aperture.json) from 57 to 73. Now 
 
 ## What is verified?
 
-Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these fifty-four studies. Resonance and Afterbeat used separate visual and audio authoring passes. **Python, Pillow, NumPy, OpenCV and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The fifty-four renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
+Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these fifty-five studies. Resonance and Afterbeat used separate visual and audio authoring passes. **Python, Pillow, NumPy, OpenCV and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The fifty-five renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
 
 The runner checks rational presentation times, dimensions, stream origins, duration, colour tags and a full RGB decode. Each profile adds its own physical observation. For example, Resonance checks 2,880 flower states against 21 audio attacks, with zero measured sample lag on this build. No adjacent decoded RGB checksums matched. That is not proof of perfect motion or audience comprehension. Different encoders can produce different file hashes.
 

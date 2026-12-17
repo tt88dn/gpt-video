@@ -1075,3 +1075,49 @@ The decoded path uses [OpenCV contours and ellipse fitting](https://docs.opencv.
 Tested with [opencv-python-headless 4.13.0.92](https://pypi.org/project/opencv-python-headless/4.13.0.92/) ([OpenCV 4.13.0, Apache-2.0](https://github.com/opencv/opencv/blob/4.13.0/LICENSE), MIT packaging scripts, separate bundled component licenses) and [NumPy 2.3.5, BSD-3-Clause](https://github.com/numpy/numpy/blob/v2.3.5/LICENSE.txt). No third-party art, weights or wheel is redistributed.
 
 Run `python -m lab run lanternwheel`, `python -m lab verify lanternwheel`, `python -m lab challenge lanternwheel` and `python -m tools.lanternwheel_pair`. The paired runner builds `motor.mp4`, `reverse.mp4`, `swap.mp4` and `pulse.mp4` locally. This is a timed illustration in a fixed projection, not a measurement of real masses, forces, hidden motion, safe operation or every decorative pixel.
+
+## Reedcall: the right speed, the wrong reed
+
+[Skill](../skills/reedcall/SKILL.md) · [Decoded frames](../evidence/reedcall/sheet.jpg) · [Comparison](../evidence/reedcall/comparison.jpg) · [Readings](../evidence/reedcall/paired.json) · [Verifier](../lab/cases/reedcall.py)
+
+The skater changes direction. A ring that has already left it should **not** turn with it. The two flowers make that mistake visible. Each has a coloured heart that stays put, a collar and ten petals that change light. A violet flash launches one pulse and a blue flash the next. The thin turquoise wake is decoration. The white line carries the signal.
+
+Unlike [Starwake](../skills/starwake/SKILL.md), this study asks where an effect goes **after** its birth, not how its trail fades. Unlike [Stillwater](../skills/stillwater/SKILL.md), it cannot compare two poses at a single time offset. Each receiver has its own travel time. Both can agree with the visible wave even if the wave has the wrong origin.
+
+### Three independent questions
+
+1. **Which tap?** In the central stage (columns 550–1369, rows 360–719), isolate the skater's lime, violet or blue jewel and the two permanent hearts by colour. Compare an enclosing circle with an ellipse fitted to each exposed boundary. Require at least 50 visible edge samples per gem, matching centres within 1.4 px and a solid exposed core. The measured flashes must span F14–17 and F134–137, paired one-to-one with the two continuous silver fronts at F14–102 and F134–222. Do not fill a missing view from the drawing.
+2. **Where did it travel?** Across the whole image, threshold the decoded greyscale at 232 and fit the outer and inner contours separately. Require one nested pair after excluding specks up to 8 square pixels in contour area. Both edges must be circular to within 3.15 px, their fitted diameters in each ellipse less than 1.5 px apart and their centres less than 0.6 px apart. The measured separation must be strictly between 5.6 and 9.5 px. Average the two fits. The quarter-pixel coordinate and radius offsets account for the twofold drawing grid and its inclusive stroke. Compare with a second circle built from **the measured flash position**, not the insect's subsequent positions. At age `t`, that centre has travelled `t × east_px_per_frame` pixels east and the radius must be `30 + 5t` pixels.
+3. **What answered?** For each reed and each circle, subtract the radius from the distance to the observed heart. Require positive separation followed by a single uninterrupted negative interval. The first negative frame is the arrival. Any sample within 0.60 px of zero, a tie, a second crossing or an absent bracket is unknown. Read the bell independently at 300 collar and 30 petal locations per frame. Exclude the silver stripe plus its compression margin (7 px from the centreline). Require over 70% coverage in each set, and unanimous light or dark among the sampled, exposed colours. Compare the **entire** 24-frame response, starting at contact, with both the visible front and the brief. A correct first flash cannot excuse a later gap.
+
+| Absolute error | Pass below | Fail above |
+|---|---:|---:|
+| Skater path, either heart or wave centre | 0.75 px | 1.25 px |
+| Radius | 0.40 px | 0.75 px |
+| Growth per frame | 0.35 px | 0.70 px |
+
+The interval between limits, including both boundaries, blocks approval as unknown. A disagreement in arrival frame, order or a single light state is enough to fail.
+
+### Delivery checks
+
+| File | Violet tap at F14 | Blue tap at F134 | Result |
+|---|---|---|---|
+| Still water | Rose F57, gold F71 | Gold F177, rose F191 | Both responses pass. |
+| Follow the skater | Gold F52, rose F84 | Rose F172, gold F204 | **Both orders reversed.** The centre fails on 176 of 178 ring views. Its greatest displacement from the required origin is 146.28 px. |
+| Eastward current, 1 px per frame | Gold F62, rose F68 | Gold F170, rose F205 | Both pass under this declaration. Cross-grading in either direction rejects the wrong current. |
+| One dark beat | As in still water | As in still water | Only the rose response at F79 fails. Its first and last frames still light correctly. |
+| A late opening | As in still water | As in still water | Only the gold response at F177 fails. The ring crosses on time; gold first lights at F178. |
+
+The moving-centre control recalculates both flowers from the **wrong** wave. Its 176 radial steps and all 480 local lamp checks still pass. The two local interventions each change one RGB frame and only one crop in it. The [paired runner](../tools/reedcall_pair.py) checks this against all delivered frame digests and pixel differences.
+
+The corresponding radii in the still and follow files differ by at most **0.042 px**. In the follow file the centre stays within **0.246 px** of the moving jewel. The current changes the first order legitimately. Testing either valid file under the other declaration yields 174 definite centre errors and two boundary readings. The current is not a parameter to fit after the fact.
+
+A second decoder pass checks **1,200 frames** in native YUV. It locates the stationary hearts from first-frame chroma, reads median luma around each collar and extracts the line from a three-by-three bright core. Opposing horizontal and vertical spans give the centre. The areas inside the outer and inner boundaries give two radii, without ellipse fitting. Across 890 ring views, the two methods differ by less than 0.108 px horizontally, 0.117 px vertically and 0.048 px in radius. They agree on all 20 arrivals and 2,400 collar readings. The second read is a cross-check, not a substitute for a missing observation in the main gate.
+
+The 24-picture intervention strip gives one intact pass, five contradictions and 18 unknowns. Covering the tap, copying a heart, adding a nested or overlapping front or losing the distinction between two crossing frames all block approval. Four [single-frame masks in full deliveries](../evidence/reedcall/review.json) also return unknown. An additional x264 veryfast CRF 24 encode loses 190 views in still water and 163 in the eastward current, mostly at the small lime jewel. **Neither transfer is approved.** This conservative contour check is calibrated to the lab master, not a social-media transcode.
+
+### Method and limits
+
+[OpenCV contour hierarchy, enclosing circles and ellipse fits](https://docs.opencv.org/4.13.0/d3/dc0/group__imgproc__shape.html) supply the actual `run` and `verify` measurements. A [SciPy least-squares fit](https://docs.scipy.org/doc/scipy-1.17.0/reference/generated/scipy.optimize.least_squares.html) ([BSD-3-Clause](https://github.com/scipy/scipy/blob/v1.17.0/LICENSE.txt)) could estimate the radius from points but would need separate evidence of closed edges and a unique pulse. Tested with [opencv-python-headless 4.13.0.92](https://pypi.org/project/opencv-python-headless/4.13.0.92/) ([OpenCV 4.13.0, Apache-2.0](https://github.com/opencv/opencv/blob/4.13.0/LICENSE); MIT packaging scripts and separate component terms, including FFmpeg). No weights, third-party imagery or binary dependencies are redistributed.
+
+Run `python -m lab run reedcall`, `python -m lab verify reedcall`, `python -m lab challenge reedcall` and `python -m tools.reedcall_pair`. The latter writes `east.mp4`, `follow.mp4`, `blink.mp4` and `late.mp4` under `build/reedcall/`. The profile is for this fixed view, known pulse spacing, declared current and palette. It checks marked screen geometry, not real wave propagation, the entire insect's gait, hidden detail or a soundtrack.

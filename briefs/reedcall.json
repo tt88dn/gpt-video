@@ -1,0 +1,13 @@
+{
+  "id": "reedcall",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "frames": 240,
+  "audio": false,
+  "view": "overhead",
+  "east_px_per_frame": 0,
+  "front_px_per_frame": 5,
+  "initial_radius_px": 30,
+  "light_frames": 24
+}

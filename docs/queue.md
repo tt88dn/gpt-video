@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| A pond skater taps a moving trail of ripples past two reed bells | Recover each tap location, its expanding front and both reed tips. Test the first contact and the two response frames independently. Compare still water with an explicitly declared uniform current. | A front attached to the skater instead of the water can grow at exactly the right speed yet wake the wrong reed first. Overlapping fronts, a lost tap or an unknown current cannot establish which pulse arrived. |
+| A clockwork greenhouse raises its roof when a sunlight gauge crosses the upper stop and closes only at the lower one | Read the pointer, both stops, the latch and the opening independently. Revisit the same dial reading after different excursions. Compare a declared two-stop latch with a single-threshold switch. | A switch that forgets the previous crossing can match both end poses and the total time open, yet choose the wrong state inside the band. Missing initial state, an unseen crossing or an unreadable stop cannot settle the history. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.
