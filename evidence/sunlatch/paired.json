@@ -1,0 +1,1624 @@
+{
+  "case": "sunlatch",
+  "comparison_sha256": "ad0d00b2e6b0a9dade814054224589beab6ef64d0f65ad9021e43b8cf18ae722",
+  "crf24": {
+    "latch": {
+      "errors": {},
+      "outcome": "unknown: needle F6 (count: 5)",
+      "sha256": "c8e212d5f18a7d237ce2113f186061c78053e2b7b25abbfa8cba6022f1ece548",
+      "unknown": {
+        "crown": [
+          92,
+          102,
+          236,
+          246
+        ],
+        "history": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          25,
+          26,
+          178
+        ],
+        "needle": [
+          6,
+          20,
+          25,
+          26,
+          178
+        ],
+        "opening": [
+          171,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186,
+          187,
+          188,
+          189,
+          190,
+          191,
+          192,
+          193,
+          194,
+          195,
+          196,
+          197,
+          198,
+          199,
+          200,
+          201,
+          202,
+          203,
+          204,
+          205,
+          206,
+          207,
+          208,
+          209,
+          210,
+          211,
+          212,
+          213,
+          214,
+          215,
+          216,
+          217,
+          218,
+          219,
+          220,
+          221,
+          222,
+          223,
+          224,
+          225,
+          226,
+          227,
+          228,
+          229,
+          230,
+          231,
+          232,
+          233,
+          234,
+          235
+        ],
+        "travel": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186,
+          187,
+          188,
+          189
+        ]
+      }
+    },
+    "switch": {
+      "errors": {},
+      "outcome": "unknown: needle F6 (count: 2)",
+      "sha256": "2abdbdbbcb55adc754fc3c18588acb03ed441917d6ac0a9a85a314477325903c",
+      "unknown": {
+        "crown": [
+          12,
+          13,
+          18,
+          224
+        ],
+        "history": [
+          6,
+          31
+        ],
+        "needle": [
+          6,
+          31
+        ],
+        "opening": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          90,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186,
+          187,
+          188,
+          189,
+          190,
+          191,
+          192,
+          193,
+          194,
+          195,
+          196,
+          197,
+          198,
+          199,
+          200,
+          201,
+          202,
+          203,
+          204,
+          205,
+          206,
+          207,
+          208,
+          209,
+          210,
+          211,
+          212,
+          213,
+          214,
+          215,
+          216,
+          217,
+          218,
+          219,
+          220,
+          221,
+          222,
+          223
+        ],
+        "travel": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42
+        ]
+      }
+    }
+  },
+  "deliveries": {
+    "bolt": {
+      "bytes": 6646386,
+      "diff": {
+        "box_xywh": [
+          310,
+          714,
+          312,
+          112
+        ],
+        "changed_rgb_frames": [
+          52
+        ],
+        "pixels": 17653,
+        "retained_pixels": 2055947
+      },
+      "errors": {
+        "axis_px": [],
+        "crown_px": [],
+        "latch": [
+          52
+        ],
+        "local_drive": [
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63
+        ],
+        "needle_deg": [],
+        "opening_px": [],
+        "stops_deg": []
+      },
+      "expected_latch": [
+        [
+          20,
+          91
+        ],
+        [
+          164,
+          235
+        ]
+      ],
+      "fully_open": [
+        [
+          31,
+          91
+        ],
+        [
+          175,
+          235
+        ]
+      ],
+      "independent_yuv": {
+        "frames": 288,
+        "latch_misses": [
+          52
+        ],
+        "max_delta_needle_low_high_deg": [
+          0.06727350849302383,
+          0.010659741889071483,
+          0.028657375825147824
+        ],
+        "roof_misses": []
+      },
+      "integrated_height_px_frames": 18144,
+      "observed_latch": [
+        [
+          20,
+          51
+        ],
+        [
+          53,
+          91
+        ],
+        [
+          164,
+          235
+        ]
+      ],
+      "open_frames": 143,
+      "rejected_as_two_stop": "latch F52 (count: 1)",
+      "sha256": "f5599c5492da37dcf1d1c281ed7766cb1993c8f4eca1c46b268e1fa3d1c18a48",
+      "unknown": {
+        "axis": [],
+        "axis_px": [],
+        "crown": [],
+        "crown_px": [],
+        "history": [],
+        "latch": [],
+        "lower": [],
+        "needle": [],
+        "needle_deg": [],
+        "opening": [],
+        "opening_px": [],
+        "stops_deg": [],
+        "travel": [],
+        "upper": []
+      },
+      "visits": {
+        "19": {
+          "angle_deg": 28.900908740042773,
+          "latch": false,
+          "opening": 0
+        },
+        "26": {
+          "angle_deg": 43.435557681284024,
+          "latch": true,
+          "opening": 81
+        },
+        "52": {
+          "angle_deg": 55.848372757321116,
+          "latch": false,
+          "opening": 126
+        },
+        "68": {
+          "angle_deg": 28.916587842526642,
+          "latch": true,
+          "opening": 126
+        },
+        "91": {
+          "angle_deg": -28.902213029835575,
+          "latch": true,
+          "opening": 126
+        }
+      },
+      "worst": {
+        "axis_px": {
+          "frame": 250,
+          "value": 0.0664567887230547
+        },
+        "crown_px": {
+          "frame": 24,
+          "value": 0.2501260205455011
+        },
+        "needle_deg": {
+          "frame": 26,
+          "value": 0.09371995769869557
+        },
+        "opening_px": {
+          "frame": 0,
+          "value": 0
+        },
+        "stops_deg": {
+          "frame": 0,
+          "value": 0.012859899501869165
+        }
+      }
+    },
+    "lag": {
+      "bytes": 6597091,
+      "diff": {
+        "box_xywh": [
+          848,
+          70,
+          964,
+          452
+        ],
+        "changed_rgb_frames": [
+          26
+        ],
+        "pixels": 177927,
+        "retained_pixels": 1895673
+      },
+      "errors": {
+        "axis_px": [],
+        "crown_px": [],
+        "latch": [],
+        "local_drive": [
+          26
+        ],
+        "needle_deg": [],
+        "opening_px": [
+          26
+        ],
+        "stops_deg": []
+      },
+      "expected_latch": [
+        [
+          20,
+          91
+        ],
+        [
+          164,
+          235
+        ]
+      ],
+      "fully_open": [
+        [
+          31,
+          91
+        ],
+        [
+          175,
+          235
+        ]
+      ],
+      "independent_yuv": {
+        "frames": 288,
+        "latch_misses": [],
+        "max_delta_needle_low_high_deg": [
+          0.06727350849302383,
+          0.010659741889071483,
+          0.028657375825147824
+        ],
+        "roof_misses": [
+          26
+        ]
+      },
+      "integrated_height_px_frames": 18126,
+      "observed_latch": [
+        [
+          20,
+          91
+        ],
+        [
+          164,
+          235
+        ]
+      ],
+      "open_frames": 144,
+      "rejected_as_two_stop": "opening_px F26 (count: 1)",
+      "sha256": "373d6633bf580b0149c7234e6e853a45b7bab4beb3a20a20ad37b29b6d3c81db",
+      "unknown": {
+        "axis": [],
+        "axis_px": [],
+        "crown": [],
+        "crown_px": [],
+        "history": [],
+        "latch": [],
+        "lower": [],
+        "needle": [],
+        "needle_deg": [],
+        "opening": [],
+        "opening_px": [],
+        "stops_deg": [],
+        "travel": [],
+        "upper": []
+      },
+      "visits": {
+        "19": {
+          "angle_deg": 28.900908740042773,
+          "latch": false,
+          "opening": 0
+        },
+        "26": {
+          "angle_deg": 43.435557681284024,
+          "latch": true,
+          "opening": 63
+        },
+        "52": {
+          "angle_deg": 55.848372757321116,
+          "latch": true,
+          "opening": 126
+        },
+        "68": {
+          "angle_deg": 28.916587842526642,
+          "latch": true,
+          "opening": 126
+        },
+        "91": {
+          "angle_deg": -28.902213029835575,
+          "latch": true,
+          "opening": 126
+        }
+      },
+      "worst": {
+        "axis_px": {
+          "frame": 250,
+          "value": 0.0664567887230547
+        },
+        "crown_px": {
+          "frame": 24,
+          "value": 0.2501260205455011
+        },
+        "needle_deg": {
+          "frame": 26,
+          "value": 0.09371995769869557
+        },
+        "opening_px": {
+          "frame": 26,
+          "value": 18
+        },
+        "stops_deg": {
+          "frame": 0,
+          "value": 0.012859899501869165
+        }
+      }
+    },
+    "latch": {
+      "bytes": 1286463,
+      "errors": {
+        "axis_px": [],
+        "crown_px": [],
+        "latch": [],
+        "local_drive": [],
+        "needle_deg": [],
+        "opening_px": [],
+        "stops_deg": []
+      },
+      "expected_latch": [
+        [
+          20,
+          91
+        ],
+        [
+          164,
+          235
+        ]
+      ],
+      "fully_open": [
+        [
+          31,
+          91
+        ],
+        [
+          175,
+          235
+        ]
+      ],
+      "independent_yuv": {
+        "frames": 288,
+        "latch_misses": [],
+        "max_delta_needle_low_high_deg": [
+          0.06727350849302383,
+          0.010659741889071483,
+          0.028657375825147824
+        ],
+        "roof_misses": []
+      },
+      "integrated_height_px_frames": 18144,
+      "observed_latch": [
+        [
+          20,
+          91
+        ],
+        [
+          164,
+          235
+        ]
+      ],
+      "open_frames": 144,
+      "sha256": "daa4578154307aecafcb8f448795b5d5d7e35a5e57b81d71f507b9539b556a7f",
+      "unknown": {
+        "axis": [],
+        "axis_px": [],
+        "crown": [],
+        "crown_px": [],
+        "history": [],
+        "latch": [],
+        "lower": [],
+        "needle": [],
+        "needle_deg": [],
+        "opening": [],
+        "opening_px": [],
+        "stops_deg": [],
+        "travel": [],
+        "upper": []
+      },
+      "visits": {
+        "19": {
+          "angle_deg": 28.900908740042773,
+          "latch": false,
+          "opening": 0
+        },
+        "26": {
+          "angle_deg": 43.435557681284024,
+          "latch": true,
+          "opening": 81
+        },
+        "52": {
+          "angle_deg": 55.848372757321116,
+          "latch": true,
+          "opening": 126
+        },
+        "68": {
+          "angle_deg": 28.916587842526642,
+          "latch": true,
+          "opening": 126
+        },
+        "91": {
+          "angle_deg": -28.902213029835575,
+          "latch": true,
+          "opening": 126
+        }
+      },
+      "worst": {
+        "axis_px": {
+          "frame": 250,
+          "value": 0.0664567887230547
+        },
+        "crown_px": {
+          "frame": 24,
+          "value": 0.2501260205455011
+        },
+        "needle_deg": {
+          "frame": 26,
+          "value": 0.09371995769869557
+        },
+        "opening_px": {
+          "frame": 0,
+          "value": 0
+        },
+        "stops_deg": {
+          "frame": 0,
+          "value": 0.012859899501869165
+        }
+      }
+    },
+    "switch": {
+      "also_passes": "midpoint",
+      "bytes": 7064366,
+      "errors": {
+        "axis_px": [],
+        "crown_px": [],
+        "latch": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          224,
+          225,
+          226,
+          227,
+          228,
+          229,
+          230,
+          231,
+          232,
+          233,
+          234,
+          235
+        ],
+        "local_drive": [],
+        "needle_deg": [],
+        "opening_px": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          224,
+          225,
+          226,
+          227,
+          228,
+          229,
+          230,
+          231,
+          232,
+          233,
+          234,
+          235,
+          236,
+          237,
+          238,
+          239,
+          240,
+          241,
+          242,
+          243,
+          244,
+          245,
+          246
+        ],
+        "stops_deg": []
+      },
+      "expected_latch": [
+        [
+          20,
+          91
+        ],
+        [
+          164,
+          235
+        ]
+      ],
+      "fully_open": [
+        [
+          19,
+          79
+        ],
+        [
+          163,
+          223
+        ]
+      ],
+      "independent_yuv": {
+        "frames": 288,
+        "latch_misses": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          224,
+          225,
+          226,
+          227,
+          228,
+          229,
+          230,
+          231,
+          232,
+          233,
+          234,
+          235
+        ],
+        "max_delta_needle_low_high_deg": [
+          0.06727350849302383,
+          0.010659741889071483,
+          0.028657375825147824
+        ],
+        "roof_misses": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          224,
+          225,
+          226,
+          227,
+          228,
+          229,
+          230,
+          231,
+          232,
+          233,
+          234,
+          235,
+          236,
+          237,
+          238,
+          239,
+          240,
+          241,
+          242,
+          243,
+          244,
+          245,
+          246
+        ]
+      },
+      "integrated_height_px_frames": 18144,
+      "observed_latch": [
+        [
+          8,
+          79
+        ],
+        [
+          152,
+          223
+        ]
+      ],
+      "open_frames": 144,
+      "rejected_as_two_stop": "opening_px F8 (count: 92)",
+      "sha256": "a9d60e9b033e0d9694aa50aa1fee5579decdf94d6a5554c397b580d27221768e",
+      "unknown": {
+        "axis": [],
+        "axis_px": [],
+        "crown": [],
+        "crown_px": [],
+        "history": [],
+        "latch": [],
+        "lower": [],
+        "needle": [],
+        "needle_deg": [],
+        "opening": [],
+        "opening_px": [],
+        "stops_deg": [],
+        "travel": [],
+        "upper": []
+      },
+      "visits": {
+        "19": {
+          "angle_deg": 28.900908740042773,
+          "latch": true,
+          "opening": 126
+        },
+        "26": {
+          "angle_deg": 43.435557681284024,
+          "latch": true,
+          "opening": 126
+        },
+        "52": {
+          "angle_deg": 55.848372757321116,
+          "latch": true,
+          "opening": 126
+        },
+        "68": {
+          "angle_deg": 28.916587842526642,
+          "latch": true,
+          "opening": 126
+        },
+        "91": {
+          "angle_deg": -28.902213029835575,
+          "latch": false,
+          "opening": 0
+        }
+      },
+      "worst": {
+        "axis_px": {
+          "frame": 250,
+          "value": 0.0664567887230547
+        },
+        "crown_px": {
+          "frame": 156,
+          "value": 0.26393422954271023
+        },
+        "needle_deg": {
+          "frame": 26,
+          "value": 0.09371995769869557
+        },
+        "opening_px": {
+          "frame": 19,
+          "value": 126
+        },
+        "stops_deg": {
+          "frame": 0,
+          "value": 0.012859899501869165
+        }
+      }
+    }
+  },
+  "identical_driver_frames": 288,
+  "identical_height_histogram": true,
+  "identical_rgb_endpoint_sha256": [
+    "5d5a6bb7fabadd9f59b139d049e986dee156a2b4a9e6c3fd069ede13b22c7fb6",
+    "9b826ce7aac0f7fecc20bd7469744696893bcefa45d5992442d07395cebeb53c"
+  ],
+  "independent_midpoint_sha256": "a6754defca0d0697112f1dfd4c4dea2a8f7a265e9f1f232e89c08c78c2b3d6ac",
+  "independent_yuv_frames": 1152,
+  "isolated": {
+    "results": {
+      "cover_air": {
+        "frame": 68,
+        "outcome": "unknown: opening F68 (count: 1)"
+      },
+      "cover_crown": {
+        "frame": 68,
+        "outcome": "unknown: crown F68 (count: 1)"
+      },
+      "cover_latch": {
+        "frame": 68,
+        "outcome": "unknown: latch F68 (count: 1)"
+      },
+      "cover_lower": {
+        "frame": 91,
+        "outcome": "unknown: lower F91 (count: 1)"
+      },
+      "cover_pivot": {
+        "frame": 0,
+        "outcome": "unknown: axis F0 (count: 1)"
+      },
+      "cover_pointer": {
+        "frame": 68,
+        "outcome": "unknown: needle F68 (count: 1)"
+      },
+      "cover_shaft": {
+        "frame": 68,
+        "outcome": "unknown: needle F68 (count: 1)"
+      },
+      "cover_sill": {
+        "frame": 68,
+        "outcome": "unknown: opening F68 (count: 1)"
+      },
+      "cover_upper": {
+        "frame": 19,
+        "outcome": "unknown: upper F19 (count: 1)"
+      },
+      "cover_white_edge": {
+        "frame": 68,
+        "outcome": "unknown: opening F68 (count: 1)"
+      },
+      "duplicate_bolt": {
+        "frame": 68,
+        "outcome": "unknown: latch F68 (count: 1)"
+      },
+      "duplicate_crown": {
+        "frame": 68,
+        "outcome": "unknown: crown F68 (count: 1)"
+      },
+      "duplicate_high": {
+        "frame": 68,
+        "outcome": "unknown: upper F68 (count: 1)"
+      },
+      "duplicate_low": {
+        "frame": 68,
+        "outcome": "unknown: lower F68 (count: 1)"
+      },
+      "duplicate_needle": {
+        "frame": 68,
+        "outcome": "unknown: needle F68 (count: 1)"
+      },
+      "duplicate_pivot": {
+        "frame": 68,
+        "outcome": "unknown: axis F68 (count: 1)"
+      },
+      "early": {
+        "frame": 19,
+        "outcome": "latch F19 (count: 1)"
+      },
+      "intact": {
+        "frame": 19,
+        "outcome": "pass"
+      },
+      "late_lift": {
+        "frame": 26,
+        "outcome": "opening_px F26 (count: 1)"
+      },
+      "lower_edge": {
+        "frame": 91,
+        "outcome": "unknown: history F91 (count: 1)"
+      },
+      "moved_lower": {
+        "frame": 91,
+        "outcome": "stops_deg F91 (count: 1)"
+      },
+      "moved_needle": {
+        "frame": 19,
+        "outcome": "needle_deg F19 (count: 1)"
+      },
+      "moved_upper": {
+        "frame": 19,
+        "outcome": "stops_deg F19 (count: 1)"
+      },
+      "near_edge": {
+        "frame": 19,
+        "outcome": "unknown: history F19 (count: 1)"
+      },
+      "upper_edge": {
+        "frame": 19,
+        "outcome": "unknown: history F19 (count: 1)"
+      }
+    },
+    "sha256": "02573d0061a12532a9ee4a0e59488714e9307d01f48cc5e3950fc58bc9f7cb48"
+  },
+  "masked": {
+    "excursion": {
+      "box_xywh": [
+        548,
+        376,
+        160,
+        158
+      ],
+      "changed_rgb_interval": [
+        20,
+        67
+      ],
+      "rejection": "unknown: needle F20 (count: 48)",
+      "sha256": "266810e4fb75fee0e72e3facab7c56016e7b085bc57e69d8f0298d85ed8217ec",
+      "unknown_intervals": {
+        "history": [
+          [
+            20,
+            91
+          ]
+        ],
+        "needle": [
+          [
+            20,
+            67
+          ]
+        ],
+        "travel": [
+          [
+            20,
+            102
+          ]
+        ]
+      }
+    },
+    "sill": {
+      "box_xywh": [
+        1418,
+        506,
+        14,
+        12
+      ],
+      "changed_rgb_interval": [
+        68,
+        68
+      ],
+      "rejection": "unknown: opening F68 (count: 1)",
+      "sha256": "6d8a713a08a11007de49eac213fe039d4b2b5319d85b34b2b5a3d07a7e3a667f",
+      "unknown_intervals": {
+        "opening": [
+          [
+            68,
+            68
+          ]
+        ]
+      }
+    },
+    "stop": {
+      "box_xywh": [
+        304,
+        338,
+        18,
+        18
+      ],
+      "changed_rgb_interval": [
+        80,
+        80
+      ],
+      "rejection": "unknown: lower F80 (count: 1)",
+      "sha256": "da5f576230ba6c73e848842473e60a3520dd63554b8968cefb8c86e83552e299",
+      "unknown_intervals": {
+        "history": [
+          [
+            80,
+            91
+          ]
+        ],
+        "lower": [
+          [
+            80,
+            80
+          ]
+        ],
+        "travel": [
+          [
+            80,
+            102
+          ]
+        ]
+      }
+    }
+  },
+  "midpoint": {
+    "direct": {
+      "controller": "midpoint",
+      "errors": {
+        "axis_px": [],
+        "crown_px": [],
+        "latch": [],
+        "local_drive": [],
+        "needle_deg": [],
+        "opening_px": [],
+        "stops_deg": []
+      },
+      "expected_latch": [
+        [
+          8,
+          79
+        ],
+        [
+          152,
+          223
+        ]
+      ],
+      "frames": 288,
+      "fully_open": [
+        [
+          19,
+          79
+        ],
+        [
+          163,
+          223
+        ]
+      ],
+      "guard_deg": 0.6,
+      "integrated_height_px_frames": 18144,
+      "limits": {
+        "axis_px": [
+          0.65,
+          1.25
+        ],
+        "crown_px": [
+          0.85,
+          1.5
+        ],
+        "needle_deg": [
+          0.3,
+          0.6
+        ],
+        "opening_px": [
+          0.65,
+          1.25
+        ],
+        "stops_deg": [
+          0.3,
+          0.6
+        ]
+      },
+      "lip_columns": 680,
+      "observed_latch": [
+        [
+          8,
+          79
+        ],
+        [
+          152,
+          223
+        ]
+      ],
+      "open_frames": 144,
+      "opencv": "4.13.0",
+      "package": "opencv-python-headless 4.13.0.92",
+      "response_steps_px": [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        18,
+        15,
+        12,
+        9,
+        6,
+        3
+      ],
+      "unknown": {
+        "axis": [],
+        "axis_px": [],
+        "crown": [],
+        "crown_px": [],
+        "history": [],
+        "latch": [],
+        "lower": [],
+        "needle": [],
+        "needle_deg": [],
+        "opening": [],
+        "opening_px": [],
+        "stops_deg": [],
+        "travel": [],
+        "upper": []
+      },
+      "worst": {
+        "axis_px": {
+          "frame": 250,
+          "value": 0.0664567887230547
+        },
+        "crown_px": {
+          "frame": 156,
+          "value": 0.26393422954271023
+        },
+        "needle_deg": {
+          "frame": 170,
+          "value": 0.09069817461717378
+        },
+        "opening_px": {
+          "frame": 0,
+          "value": 0
+        },
+        "stops_deg": {
+          "frame": 0,
+          "value": 0.012859899501869165
+        }
+      }
+    },
+    "switch": {
+      "controller": "midpoint",
+      "errors": {
+        "axis_px": [],
+        "crown_px": [],
+        "latch": [],
+        "local_drive": [],
+        "needle_deg": [],
+        "opening_px": [],
+        "stops_deg": []
+      },
+      "expected_latch": [
+        [
+          8,
+          79
+        ],
+        [
+          152,
+          223
+        ]
+      ],
+      "frames": 288,
+      "fully_open": [
+        [
+          19,
+          79
+        ],
+        [
+          163,
+          223
+        ]
+      ],
+      "guard_deg": 0.6,
+      "integrated_height_px_frames": 18144,
+      "limits": {
+        "axis_px": [
+          0.65,
+          1.25
+        ],
+        "crown_px": [
+          0.85,
+          1.5
+        ],
+        "needle_deg": [
+          0.3,
+          0.6
+        ],
+        "opening_px": [
+          0.65,
+          1.25
+        ],
+        "stops_deg": [
+          0.3,
+          0.6
+        ]
+      },
+      "lip_columns": 680,
+      "observed_latch": [
+        [
+          8,
+          79
+        ],
+        [
+          152,
+          223
+        ]
+      ],
+      "open_frames": 144,
+      "opencv": "4.13.0",
+      "package": "opencv-python-headless 4.13.0.92",
+      "response_steps_px": [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        18,
+        15,
+        12,
+        9,
+        6,
+        3
+      ],
+      "unknown": {
+        "axis": [],
+        "axis_px": [],
+        "crown": [],
+        "crown_px": [],
+        "history": [],
+        "latch": [],
+        "lower": [],
+        "needle": [],
+        "needle_deg": [],
+        "opening": [],
+        "opening_px": [],
+        "stops_deg": [],
+        "travel": [],
+        "upper": []
+      },
+      "worst": {
+        "axis_px": {
+          "frame": 250,
+          "value": 0.0664567887230547
+        },
+        "crown_px": {
+          "frame": 156,
+          "value": 0.26393422954271023
+        },
+        "needle_deg": {
+          "frame": 26,
+          "value": 0.09371995769869557
+        },
+        "opening_px": {
+          "frame": 0,
+          "value": 0
+        },
+        "stops_deg": {
+          "frame": 0,
+          "value": 0.012859899501869165
+        }
+      }
+    }
+  },
+  "proof_sha256": "db48d418992382625ec5294df2da055996e02c7210f16b92a44c14c0ea498455",
+  "two_stop_as_midpoint": "opening_px F8 (count: 92)"
+}

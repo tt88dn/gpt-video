@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| A clockwork greenhouse raises its roof when a sunlight gauge crosses the upper stop and closes only at the lower one | Read the pointer, both stops, the latch and the opening independently. Revisit the same dial reading after different excursions. Compare a declared two-stop latch with a single-threshold switch. | A switch that forgets the previous crossing can match both end poses and the total time open, yet choose the wrong state inside the band. Missing initial state, an unseen crossing or an unreadable stop cannot settle the history. |
+| Two lantern-shaped reservoirs pass a string of luminous drops through open air | Segment both liquid interiors by visible area, count the separate drops between their lips and follow release through landing. Compare a slow fall and a declared faster one. | A lower vessel that fills at release instead of landing can match both final levels and every visible drop path. The extra liquid only appears when material in flight is counted. A clipped or merged drop cannot settle the inventory. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.

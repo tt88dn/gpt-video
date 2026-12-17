@@ -1121,3 +1121,54 @@ The 24-picture intervention strip gives one intact pass, five contradictions and
 [OpenCV contour hierarchy, enclosing circles and ellipse fits](https://docs.opencv.org/4.13.0/d3/dc0/group__imgproc__shape.html) supply the actual `run` and `verify` measurements. A [SciPy least-squares fit](https://docs.scipy.org/doc/scipy-1.17.0/reference/generated/scipy.optimize.least_squares.html) ([BSD-3-Clause](https://github.com/scipy/scipy/blob/v1.17.0/LICENSE.txt)) could estimate the radius from points but would need separate evidence of closed edges and a unique pulse. Tested with [opencv-python-headless 4.13.0.92](https://pypi.org/project/opencv-python-headless/4.13.0.92/) ([OpenCV 4.13.0, Apache-2.0](https://github.com/opencv/opencv/blob/4.13.0/LICENSE); MIT packaging scripts and separate component terms, including FFmpeg). No weights, third-party imagery or binary dependencies are redistributed.
 
 Run `python -m lab run reedcall`, `python -m lab verify reedcall`, `python -m lab challenge reedcall` and `python -m tools.reedcall_pair`. The latter writes `east.mp4`, `follow.mp4`, `blink.mp4` and `late.mp4` under `build/reedcall/`. The profile is for this fixed view, known pulse spacing, declared current and palette. It checks marked screen geometry, not real wave propagation, the entire insect's gait, hidden detail or a soundtrack.
+
+## Sunlatch: one reading, two roof heights
+
+[Skill](../skills/sunlatch/SKILL.md) · [Decoded frames](../evidence/sunlatch/sheet.jpg) · [Two visits](../evidence/sunlatch/comparison.jpg) · [Paired readings](../evidence/sunlatch/paired.json) · [Verifier](../lab/cases/sunlatch.py)
+
+At F19, the needle reads about +29° and the glass is down. At F68 it reads about +29° and the glass is up. The missing information is **which stop was passed last**. Between visits the pointer passed gold but never returned past blue. This is hysteresis, not a delayed response to a single threshold.
+
+[Shelfmark](../skills/shelfmark/SKILL.md) checks a click and a pending interval. [Silkmark](../skills/silkmark/SKILL.md) distinguishes a requested initial from an applied one. Neither answers this question by timing the response alone. A midpoint switch and a two-stop latch can use the same twelve-frame lift, agree on every local step from bolt to roof and spend exactly the same time open.
+
+### Measure the cause and both effects
+
+1. **Dial.** Recover one red hub, one blue tip and two separate cyan and gold stops. Each coloured spot needs a solid core, an elliptical contour and a matching component centre. Require a pointer radius of 238 px and stop radii of 306 px, within 1.25 px. Fit the violet inlay between radii 85 and 202; require both endpoints within 2 px of its line and uninterrupted inner samples at 113 distances. The rotating sun can obscure the base of the shaft, so do not extend this test under its teeth. Measure clockwise degrees from vertical with the **observed hub** as origin.
+2. **Memory.** Start with an explicitly declared closed rest. Above the higher measured stop, command open. Below the lower one, command closed. Between them, retain the previous command. The alternate `midpoint` brief compares each reading with the mean of the measured stops, without retaining a command. A missing input or a reading within 0.60° of an active boundary makes the result unknown. Never use the glass, green bolt or nominal sinusoid to identify the last excursion.
+3. **Bolt.** Locate a single green square with exposed brass shoulders. Its centre must be within 0.9 px on both axes of the closed or open seat, (367, 770) or (565, 770). Compare this reading directly with the command. A wrong bolt cannot redefine the desired roof height.
+4. **Glass.** Inspect 680 columns, x = 990 through 1669, for a continuous white lip and a continuous rose sill. Reject broken edges, competing strips or a covered view through the gap. Exclude the row beside each edge and allow a little more red in the next row for subsampled chroma. Take the median clear height and check that the red glass sun has travelled with it. For the expected height, weight the last twelve commands by `3, 6, 9, 12, 15, 18, 18, 15, 12, 9, 6, 3` px. Separately apply those weights to the **visible bolt** to test local coupling. An unresolved bit anywhere in the required window blocks the corresponding prediction.
+
+| Calibrated quantity | Pass below | Fail above |
+|---|---:|---:|
+| Tip direction vs. the specified sweep, either stop vs. ±30° | 0.30° | 0.60° |
+| Hub position or lift error | 0.65 px | 1.25 px |
+| Cap ornament relative to the visible gap | 0.85 px | 1.50 px |
+
+The interval between each pair, including its boundaries, is unknown. A mismatch on one exposure blocks approval. The nominal sweep is checked independently and never supplies a missing input.
+
+### Why the shortcut fails
+
+| Decoded change | Preserved | Result |
+|---|---|---|
+| Midpoint control in the two-stop scene | First and last RGB hashes, all 288 dial crops, the entire histogram of roof heights | Bolt is early at F8–19, F80–91, F152–163 and F224–235. Glass height is wrong on 92 frames. |
+| Declare the midpoint rule instead | Same altered pictures | Pass. The original latch now fails the reverse comparison. |
+| Borrow the previous cap at F26 | Correct bolt, all 287 other frames | Only 63 px of air, not 81. The glass sun is still correctly attached. |
+| Put the bolt back at F52 | Correct roof and dial, all 287 other frames | One wrong bolt. A secondary bolt-to-roof check also disagrees across the following response window. |
+| Cover the entire high excursion at F20–67 | Both stops, bolt and roof remain in view | The command remains unknown through F91, even after the needle reappears. Blue resolves it at F92. The first fully known lift is F103. |
+
+Both controllers command open for **144 frames**, including **122 frames** of full lift, and integrate to **18,144 px·frames** of visible height. The [paired runner](../tools/sunlatch_pair.py) renders a fresh midpoint version and copies only its two output regions into the original for the differing intervals. It verifies both the direct render and the replacement under the alternate brief. A second read of the two main deliveries and two isolated faults uses native YUV, chroma centroids, white-line luma, sill chroma and seat brightness. It compares the last qualifying high and low indices, rather than propagating the previous bit. This read is a cross-check, not a fallback for missing evidence.
+
+The independent readers agree on all 1,152 bolt states and gap heights. Their pointer readings differ by less than 0.068°. A separate 25-picture H.264 strip yields one intact pass, five contradictions and 19 unknowns. Covering just the lower stop at F80 leaves the command unresolved through F91. Covering the sill at F68 instead obscures a single gap without losing any dial history. The [unit tests](../tests/test_sunlatch.py) compare 4,096 partial input sequences with the set of commands each sequence permits.
+
+### Every possible contiguous outage
+
+The [review](../evidence/sunlatch/review.json) also records a sweep on the decoded input observations. This is a **history test**, not 83,232 new encodes. For each law, remove the needle for each inclusive interval `[a, z]` in the 288-frame input. Keep the observed stops. Of the 41,616 intervals, 41,328 end before the last frame. On that first visible sample back, the two-stop command is still unknown in **12,240** cases. In **1,142** of those, there is no later decisive excursion before the end. The midpoint rule resolves on the first returning sample in all 41,328 cases. A correct measurement of the roof cannot shorten either interval.
+
+To reproduce the check, call `history` in [the verifier](../lab/cases/sunlatch.py) with tuples `(needle, lower, upper)` from the measured master. Replace just the first element by `None` in the interval. For the two-stop law, the independent reset windows are F20–67, F92–139, F164–211 and F236–283. Let `e` be the first sample **after** z in those windows, or 288 if absent. For midpoint, use `e = z + 1`. Require unknown commands on exactly `[a, e)` and unknown expected heights on `[a, min(288, e + 11))`. The interval digests hash the rows `(a, z, e, min(288, e + 11))` in ascending start then end order as four little-endian signed 16-bit integers each.
+
+An extra x264 veryfast CRF 24 encode makes at least one required observation unreadable on 70 two-stop and 143 switch frames. The opening alone is unreadable on 62 and 141 frames, respectively. Neither transfer earns approval. These are missing measurements, not proof of wrong roof motion.
+
+### Method and limits
+
+[OpenCV component statistics, fitted ellipses and line fitting](https://docs.opencv.org/4.13.0/d3/dc0/group__imgproc__shape.html) are in the decoded verification path. [SciPy component labelling](https://docs.scipy.org/doc/scipy-1.17.0/reference/generated/scipy.ndimage.label.html) ([BSD-3-Clause](https://github.com/scipy/scipy/blob/v1.17.0/LICENSE.txt)) can count marks but does not itself check the straight inlay or fit the circular faces. Tested with [opencv-python-headless 4.13.0.92](https://pypi.org/project/opencv-python-headless/4.13.0.92/) ([OpenCV 4.13.0, Apache-2.0](https://github.com/opencv/opencv/blob/4.13.0/LICENSE); MIT packaging scripts, separate third-party terms including FFmpeg). No wheels, weights or external art are redistributed.
+
+Run `python -m lab run sunlatch`, `python -m lab verify sunlatch`, `python -m lab challenge sunlatch` and `python -m tools.sunlatch_pair`. Compare `switch.mp4`, `lag.mp4` and `bolt.mp4` under `build/sunlatch/`. The method checks visible, sampled geometry on this fixed palette and view. It does not infer events between exposures, gas flow, actual mechanism behaviour, greenhouse safety or the quality of an entire film.

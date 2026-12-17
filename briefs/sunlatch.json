@@ -1,0 +1,15 @@
+{
+  "id": "sunlatch",
+  "width": 1920,
+  "height": 1080,
+  "frames": 288,
+  "audio": false,
+  "fps": 60,
+  "view": "front",
+  "controller": "two-stop",
+  "initial": "closed",
+  "stops_deg": [-30, 30],
+  "period_frames": 144,
+  "travel_px": 126,
+  "travel_frames": 12
+}
