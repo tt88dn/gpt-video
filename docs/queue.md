@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| Two lanterns slide inwards on opposite arms of a spinning tabletop carousel | Recover the hub, both radii and the unwrapped arm angle independently. Test signed angular steps against a declared free-spin model with fixed hub inertia and equal point masses. Include a deliberately motor-driven constant-speed version with its own brief. | Constant speed can preserve all lantern radii, the total angle and the first and last poses while missing the speed-up as the lanterns tuck in. A missing lantern, aliased angle or unknown drive must block a verdict. |
+| A pond skater taps a moving trail of ripples past two reed bells | Recover each tap location, its expanding front and both reed tips. Test the first contact and the two response frames independently. Compare still water with an explicitly declared uniform current. | A front attached to the skater instead of the water can grow at exactly the right speed yet wake the wrong reed first. Overlapping fronts, a lost tap or an unknown current cannot establish which pulse arrived. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.

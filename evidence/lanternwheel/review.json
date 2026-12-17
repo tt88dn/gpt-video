@@ -1,0 +1,111 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "lanternwheel",
+  "checks": "Both declared drives and counterclockwise free motion pass. Calling the motor file free fails 230 of 239 steps and 238 angles. Only F120 changes in the one-picture pulse. Exchanging F121 and F122 breaks three steps. A 29-picture control strip produces one pass, four contradictions and 24 unknowns.",
+  "close_views": [
+    0,
+    1,
+    2,
+    22,
+    23,
+    24,
+    25,
+    26,
+    62,
+    63,
+    64,
+    65,
+    66,
+    92,
+    93,
+    94,
+    95,
+    96,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    144,
+    145,
+    146,
+    174,
+    175,
+    176,
+    177,
+    178,
+    214,
+    215,
+    216,
+    237,
+    238,
+    239
+  ],
+  "full_file_mask_method": "Apply a black filled rectangle [x, y, width, height] to F120 only with FFmpeg drawbox, encode losslessly in YUV420p and check all RGB SHA-256 digests. Run the standard delivery verifier independently for each file.",
+  "full_file_masks": {
+    "counterpin": {
+      "box": [
+        572,
+        732,
+        12,
+        12
+      ],
+      "changed_frames": [
+        120
+      ],
+      "reason": "unknown: covered lime",
+      "sha256": "39f4d583e30222d1bc50fef103f38e28ab7ca57a0df5c08ce71712ed1e149b58"
+    },
+    "globe": {
+      "box": [
+        1116,
+        448,
+        12,
+        12
+      ],
+      "changed_frames": [
+        120
+      ],
+      "reason": "unknown: covered scarlet",
+      "sha256": "d3c1238858e29595cf3db65879e148985c22b575e4bab62067122419fe3fcf8f"
+    },
+    "hub": {
+      "box": [
+        954,
+        534,
+        12,
+        12
+      ],
+      "changed_frames": [
+        120
+      ],
+      "reason": "unknown: covered pearl",
+      "sha256": "8bb5db7178d000926f3edf55c5727666a2a8d550924a3b5bf8cfd4eca7201819"
+    },
+    "rail": {
+      "box": [
+        1228,
+        406,
+        14,
+        16
+      ],
+      "changed_frames": [
+        120
+      ],
+      "reason": "unknown: interrupted brass rail",
+      "sha256": "937ccec6c95061eafd995622e1308a8e78df3c92cb1b9a5edbfcb51ffc0440bf"
+    }
+  },
+  "independent": "Native YUV centroids and signed cross/dot steps checked 1200 decoded pictures. Speed ratios from the inner and outer holds are 2.3668 (free) and 1.0002 (motor).",
+  "observation": "The violet pin is below the spindle at F64 for free spin but well to its left with the motor. Both return to the same corner. The inner lanterns clear the hub. The amber key remains on one side. On the swap sheet, the violet tip steps back at F122 before it moves forward again.",
+  "paired_sha256": "5939b23aa1fa1acb079f07815c308547e4dea9b102414f72ebcd86b7a04416a7",
+  "proof_sha256": "569a432f6726a4fbb05cb2da471acbb64ae611daa9c7bdd22f57acc606f8807c",
+  "reasoning_effort": "persistent",
+  "reproducibility": "A fresh export of the staged source rebuilt both CLI commands. The five MP4s, both JPEGs, proof.json and paired.json matched byte for byte on this host.",
+  "review_date": "2026-12-17",
+  "review_type": "Agent inspection of the decoded eight-frame sheet, paired comparison and 38 close views of the arm. Not a human review or real-time playback.",
+  "reviewed_sheets": true,
+  "scope": "Fixed overhead timing study. The drive, point-mass model, hub term and sampling bound are declarations. Not real machine dynamics, hidden turns or safety certification.",
+  "transfer": "An extra CRF 24 pass leaves eight unreadable frames in free motion and five with the motor. Neither is approved."
+}

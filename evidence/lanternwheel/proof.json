@@ -1,0 +1,193 @@
+{
+  "audio": null,
+  "case": "lanternwheel",
+  "inputs_sha256": {
+    "briefs/lanternwheel.json": "9d9ba8a8d8330f3a045b4bc1897a18d69d6c805b45766ef18498e5ecc48c369a",
+    "lab/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/__main__.py": "f5466946225d82bd4511482f36c2cf5ff5e7477949fac3b08909d8295d3dbce4",
+    "lab/cases/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/cases/lanternwheel.py": "bcf5a0bdc3b27e625c9a0dc9e9dc368fe5667d43de1906c52fdea780356743ab",
+    "lab/challenges.py": "985fe77ef3ca979aeb08181f5ad352df546f78c0befaf29b950ad13a9ad5b9ed",
+    "lab/core.py": "946692604735fc843d9a9d4ef86005c25e4cc61deaf7e3f5521c2580437672c6",
+    "lab/motion/requirements.txt": "ac5965b24e190ce78acb925a8a0aebbe0ea29fc038c5abe33bc49c4370ed08fe",
+    "lab/paint.py": "f2c45e1970571857e0aa7b0b77c6b492c9885ef2f18094b42b7c1a9a82faa11b",
+    "lab/quality.py": "cb90a19f1ccb067e00f3b43626dae296c54f15e43873354936f0969866468462",
+    "lab/scenes/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/scenes/lanternwheel.py": "7f48b66145735c2d151c0bb38c15064f60645edd2a03ee93256e6c2ab8df7275",
+    "requirements.txt": "a509c49afed3ace9d354d2661e03c151c762d6c300da77c3c3b354be6a364615",
+    "skills/lanternwheel/SKILL.md": "8d114d2da1c8a18a2658d021f7f812396f604ad626f6f24d1ad094f0dc8b17b2",
+    "tools/lanternwheel_pair.py": "2870026cfaa85d23bfa421604f9ce33e7795d5f1dc5daf9f39031fff853430eb"
+  },
+  "media_bytes": 2307696,
+  "media_sha256": "2ac0dc6366dffa8987eb40dcf3f390b81970a33f2514a5a986792971e4effe66",
+  "negative_control": {
+    "mutation": "exchange two tucked frames without changing either radius or the total turn",
+    "reason": "step_deg F121 (3 samples)",
+    "rejected": true
+  },
+  "picture": {
+    "adjacent_crc_matches": 0,
+    "contact_sheet_frames": [
+      0,
+      42,
+      68,
+      94,
+      120,
+      159,
+      187,
+      239
+    ],
+    "frames_tested": 240,
+    "measurements": {
+      "drive": "free",
+      "frames": 240,
+      "limits": {
+        "lateral_px": [
+          0.65,
+          1.1
+        ],
+        "phase_deg": [
+          0.12,
+          0.22
+        ],
+        "position_px": [
+          0.75,
+          1.2
+        ],
+        "step_deg": [
+          0.085,
+          0.145
+        ],
+        "turn_error_deg": [
+          0.1,
+          0.18
+        ]
+      },
+      "max_key_error_px": 0.5015781951800363,
+      "max_registration_px": 0.33367895988426466,
+      "max_tip_error_px": 0.30305670173828503,
+      "opencv": "4.13.0",
+      "package": "opencv-python-headless 4.13.0.92",
+      "relative_momentum_range": [
+        0.9855563320929864,
+        1.0121688587227846
+      ],
+      "samples": [
+        {
+          "blue_px": 316.02844443545166,
+          "expected_deg": null,
+          "frame": 0,
+          "red_px": 315.9517303733816,
+          "step_deg": null,
+          "unwrapped_deg": -29.99386616433908
+        },
+        {
+          "blue_px": 295.57664643125514,
+          "expected_deg": 2.0590244867137146,
+          "frame": 42,
+          "red_px": 295.39502360959733,
+          "step_deg": 2.046573604330888,
+          "unwrapped_deg": 48.78635806794256
+        },
+        {
+          "blue_px": 224.0544603729058,
+          "expected_deg": 3.228786942025477,
+          "frame": 68,
+          "red_px": 223.8758645646682,
+          "step_deg": 3.2259193031214153,
+          "unwrapped_deg": 115.95049170285624
+        },
+        {
+          "blue_px": 183.94243972509216,
+          "expected_deg": 4.365047737862565,
+          "frame": 94,
+          "red_px": 184.1370100787339,
+          "step_deg": 4.368723427780111,
+          "unwrapped_deg": 218.67236027278506
+        },
+        {
+          "blue_px": 183.92464715176175,
+          "expected_deg": 4.366059684799897,
+          "frame": 120,
+          "red_px": 184.1236814177862,
+          "step_deg": 4.3914567159284275,
+          "unwrapped_deg": 332.20226155519043
+        },
+        {
+          "blue_px": 196.56349844908294,
+          "expected_deg": 3.994600099817723,
+          "frame": 159,
+          "red_px": 196.5879429423217,
+          "step_deg": 3.982515458440787,
+          "unwrapped_deg": 500.5231433660526
+        },
+        {
+          "blue_px": 270.50748636123467,
+          "expected_deg": 2.427626856931812,
+          "frame": 187,
+          "red_px": 270.53205268851696,
+          "step_deg": 2.438055408592618,
+          "unwrapped_deg": 588.9676806212933
+        },
+        {
+          "blue_px": 315.96317994758994,
+          "expected_deg": 1.8447049157136373,
+          "frame": 239,
+          "red_px": 315.93868720656246,
+          "step_deg": 1.8497957670763299,
+          "unwrapped_deg": 690.0089986025332
+        }
+      ],
+      "steps": 239,
+      "total_turn_deg": [
+        719.9906629962392,
+        720.0150710404071,
+        720.0028647668723
+      ],
+      "turns_clockwise": 2,
+      "worst": {
+        "lateral_px": {
+          "frame": 194,
+          "value": 0.3335071224987399
+        },
+        "phase_deg": {
+          "frame": 77,
+          "value": 0.04009881122112802
+        },
+        "position_px": {
+          "frame": 167,
+          "value": 0.40278084604500464
+        },
+        "step_deg": {
+          "frame": 162,
+          "value": 0.04791154428566147
+        },
+        "turn_error_deg": {
+          "frame": 239,
+          "value": 0.015071040407065084
+        }
+      }
+    }
+  },
+  "schema": 1,
+  "sheet_sha256": "50bec3b59810b52882de361448181f3afdac7ff6f998f9b83b54069149723066",
+  "streams": {
+    "audio": null,
+    "color": "BT.709 limited",
+    "exact_pts": 240,
+    "fps": 60,
+    "frames": 240,
+    "height": 1080,
+    "sar": "1:1",
+    "seconds": 4.0,
+    "start_pts": 0,
+    "video": "H.264 yuv420p",
+    "width": 1920
+  },
+  "toolchain": {
+    "ffmpeg": "7.1.6-0+deb13u1",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "python": "3.12.16"
+  }
+}

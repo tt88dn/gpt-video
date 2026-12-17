@@ -1019,3 +1019,59 @@ An additional [full-file replay](../evidence/mothglass/review.json) replaces jus
 [OpenCV component statistics and line fitting](https://docs.opencv.org/4.13.0/d3/dc0/group__imgproc__shape.html) provide both connected support and orthogonal line directions. [SciPy labelling](https://docs.scipy.org/doc/scipy-1.17.0/reference/generated/scipy.ndimage.label.html) ([BSD-3-Clause](https://github.com/scipy/scipy/blob/v1.17.0/LICENSE.txt)) would identify islands but still needs a line estimator. The verification path requires [opencv-python-headless 4.13.0.92](https://pypi.org/project/opencv-python-headless/4.13.0.92/) with [OpenCV 4.13.0, Apache-2.0](https://github.com/opencv/opencv/blob/4.13.0/LICENSE). The packaging scripts are MIT; bundled third-party components have separate terms. No wheel, model weights or third-party art are included.
 
 Use `python -m lab run mothglass`, `python -m lab verify mothglass`, `python -m lab challenge mothglass` and `python -m tools.mothglass_pair`. The last command builds `haze.mp4`, `reverse.mp4` and `drop.mp4` locally. This is a calibrated illustration in a fixed view with the same outside medium on both sides. It does not recover real material properties, depth, dispersion, forces or light intensity. A missing face, grazing view or unsupported colour is not a successful measurement.
+
+## Lanternwheel: two turns, two clocks
+
+[Skill](../skills/lanternwheel/SKILL.md) · [Profile](../lab/cases/lanternwheel.py) · [Decoded sheet](../evidence/lanternwheel/sheet.jpg) · [Comparison](../evidence/lanternwheel/comparison.jpg) · [Paired measurements](../evidence/lanternwheel/paired.json)
+
+A pair of lanterns slides towards the middle of a brass arm, rests against the inner stops, then slides back out. **Should the arm speed up?** Not enough information. First specify what drives it. Here both versions turn exactly twice in 239 steps, from F0 through F239. The violet pin is at +103.4° in the free version at F64, but already at +162.8° with the motor.
+
+[Moonchime](../skills/moonchime/SKILL.md) checks orbital direction across a join. [Bloomwork](../skills/bloomwork/SKILL.md) checks the phase of two gears. [Pearlwake](../skills/pearlwake/SKILL.md) resolves a single impact into normal and tangential motion. Their results do not tell us whether the clock of **one** rotor correctly follows its **changing inertia** throughout a shot.
+
+### What moves and what stays put
+
+1. Locate the white hub and two different-sized pearls on the fixed bezel. They fix the centre and the handedness of the overhead view. Find the independent violet and lime tip pins, both 432 px from the hub. The off-axis amber key must be 421 px along the violet arm and 42 px to its clockwise side. This also catches a reflection of just the turning part.
+2. Locate the scarlet and ice caps separately. They must stay on their own sides. Measure each radius from the observed hub. Sample each lit shell along 300 directions between radii 41 and 63 px and the two exposed brass edges of each rail. An intact cap alone cannot excuse missing silk or a broken rail.
+3. Observe three signed angles: hub to violet, lime to hub, and lime to violet. Use clockwise-positive image coordinates. Unwrap each series separately and compare **all three**. Never get arm phase from a globe or a motion table. Require the fixed view, unambiguous marks, continuous observations and a trusted bound of **less than 15°** per exposure interval. A measured step at or above that bound is unverified. Sampled images cannot rule out a hidden extra revolution without a prior bound.
+4. Check radial timing. Each globe starts at 316 px, travels to 184 px along a cosine ease from F24 to F94, stays in through F145 and returns to 316 px at F215. The two radii are checked separately even though the intended travel is symmetric.
+
+### The declared model
+
+The [conservation of angular momentum](https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum) motivates the free version. Two equal point masses slide on the rotor without external torque about its axis. Divide inertia by one mass: the fixed assembly contributes 28,800 px². Add the squares of **both measured radii** at each frame. The explicit discrete convention here is:
+
+- Average the two endpoint inertias for each interval. Give it weight equal to the reciprocal of that mean for free motion, or **one** for the constant-speed motor.
+- Normalize all 239 weights to the **declared** signed travel, +720° or −720°. Check each signed step, the accumulated angle starting at −30° and the measured end-to-end turn. A bad local step cannot cancel with a later one.
+- A motor can exchange angular momentum with the assembly. Even in the free model the radial drive can do work. Neither constant energy nor a real motor torque is inferred.
+
+| Absolute residual | Must be below | Definite failure above |
+|---|---:|---:|
+| Either radius | 0.75 px | 1.20 px |
+| Lateral displacement from either rail | 0.65 px | 1.10 px |
+| Any signed step | 0.085° | 0.145° |
+| Unwrapped angle | 0.12° | 0.22° |
+| Signed total | 0.10° | 0.18° |
+
+The interval between each pair of limits, **including its endpoints**, is unverified. One unknown or failure blocks approval. The limits are specific to these cap sizes, inks and raster.
+
+### Delivered counterexamples
+
+| Test | Decoded result |
+|---|---|
+| Free, clockwise | All 240 views and 239 steps pass. Maximum step error 0.04792° or less. The independent speed ratio between the inner and outer holds is 2.3668, versus 2.3685 predicted. |
+| Motor, clockwise | Pass under the motor brief. Speed ratio 1.0002. Under free motion, **230 steps fail**, five more land in the guard band and 238 positions in angle fail. Worst angle error 59.42° at F176, rounded. |
+| Free file under motor brief | Also 230 bad steps and 238 bad angles. Both endpoint angles still pass. Across the two files no corresponding radius differs by more than 0.348 px. |
+| Counterclockwise free motion | Pass when specified; the observed arm turns −719.996° to three decimals. All 239 signed steps fail under the clockwise brief. No artwork is reflected. |
+| Exchange F121 and F122 | Only those two RGB hashes change. Steps ending F121–123 are +8.72°, −4.36°, +8.73°. The total turn, radial schedule and dwell speed ratio survive. |
+| Substitute the motor picture only at F120 | The other 239 RGB hashes match. The two affected steps become +3.69° and +5.06°. Only the F120 angle fails. |
+
+The [paired runner](../tools/lanternwheel_pair.py) also reads all **1,200 frames** a second way. It uses native luma and chroma centroids without an RGB conversion or contour fit. Successive vectors give the signed step through the cross and dot products, without unwrapping. The maximum disagreement is below 0.114 px per hub coordinate, 0.381 px per radius and 0.053° per step. The separate speed ratio uses mean signed steps over F0–24 and F94–145 only; it is not a substitute for local checks.
+
+A short H.264 strip supplies **29 single-picture interventions** at F120: one intact match, four contradictions and 24 unknowns. Hiding a shell, exchanging keys, copying a cap or reflecting only the rotor blocks approval. The 17° perturbation breaks the sampling bound. In the encoded half-turn exposure, the scarlet cap is already unreadable; the separate analytic test exercises alias rejection with all marks present. Four [full-file masks](../evidence/lanternwheel/review.json) each change F120 only. A second x264 veryfast CRF 24 encode loses eight free views and five motor views. Neither transfer earns approval; do not connect angles across a missing observation.
+
+### Method and scope
+
+The decoded path uses [OpenCV contours and ellipse fitting](https://docs.opencv.org/4.13.0/d3/dc0/group__imgproc__shape.html) to check circular support, not just colour centroids. [SciPy centres of mass](https://docs.scipy.org/doc/scipy-1.17.0/reference/generated/scipy.ndimage.center_of_mass.html) ([BSD-3-Clause](https://github.com/scipy/scipy/blob/v1.17.0/LICENSE.txt)) alone could keep the same centre after the interior was erased. [NumPy unwrap](https://numpy.org/doc/2.3/reference/generated/numpy.unwrap.html) handles the ±180° seam **after** establishing identity; its default half-period rule does not enforce a smaller physical bound. The verifier checks that separately.
+
+Tested with [opencv-python-headless 4.13.0.92](https://pypi.org/project/opencv-python-headless/4.13.0.92/) ([OpenCV 4.13.0, Apache-2.0](https://github.com/opencv/opencv/blob/4.13.0/LICENSE), MIT packaging scripts, separate bundled component licenses) and [NumPy 2.3.5, BSD-3-Clause](https://github.com/numpy/numpy/blob/v2.3.5/LICENSE.txt). No third-party art, weights or wheel is redistributed.
+
+Run `python -m lab run lanternwheel`, `python -m lab verify lanternwheel`, `python -m lab challenge lanternwheel` and `python -m tools.lanternwheel_pair`. The paired runner builds `motor.mp4`, `reverse.mp4`, `swap.mp4` and `pulse.mp4` locally. This is a timed illustration in a fixed projection, not a measurement of real masses, forces, hidden motion, safe operation or every decorative pixel.

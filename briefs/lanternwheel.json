@@ -1,0 +1,14 @@
+{
+  "id": "lanternwheel",
+  "width": 1920,
+  "height": 1080,
+  "frames": 240,
+  "fps": 60,
+  "audio": false,
+  "view": "overhead",
+  "drive": "free",
+  "turns_clockwise": 2,
+  "hub_inertia_per_mass_px2": 28800,
+  "mass_ratio": 1,
+  "step_bound_deg": 15
+}
