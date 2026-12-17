@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| A wooden porter balances two unequal parcels while lifting one shoe | Read the articulated body, both grips, parcel emblems and sole contacts in a fixed side view. During declared stationary balances only, project the mass-weighted centre onto the measured supporting foot or feet. Include two genuine load plans. | A heavy parcel at the wrong wrist can leave the pose, footprints and parcel sizes unchanged but put the centre outside the supporting sole. A lifted shoe cannot widen the support. A hidden grip, unclear contact or unsteady hold cannot establish static balance. |
+| A miniature projector advances painted film behind a rotating shutter | Read the strip's perforations, frame identity, shutter opening and light at the screen separately. Test registration on every exposed picture, with two legitimate shutter schedules. | The strip starts moving one frame before darkness. Its total travel, final alignment, light duration and film order still agree. An unreadable perforation, shutter edge or light patch cannot establish exposure timing. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.

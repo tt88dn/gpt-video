@@ -1,0 +1,57 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "oakstep",
+  "close_views": "F38, 41, 44, 54, 66, 80, 115, 157, 172, 184, 190, 201. Look at the legs on departure and return, the lighter case and its grip during the transfer, and the five-dot case at F115.",
+  "controls": "Only the seals change on F113-117. At F115 the centre moves from x = 854.18 to 996.58. The true support ends at 919. At F11 a separate exchange is inside by 112.02 px but breaks the manifest. A one-frame elbow displacement gives 8.16 px link error while the other twelve pins remain unchanged.",
+  "decoded_occlusions": {
+    "east": {
+      "results_sha256": "8a2bb8693d4be8150e27f20fcf9fffb3e858b1ab081ed034f51b8bc8098057a6",
+      "sha256": "f6c8c2fe7ae9ab9dcf24d31226607b1c0cca95a6ee496161af077926eb4af44a",
+      "tested": {
+        "grip": 960,
+        "pivot": 3120,
+        "seal": 480,
+        "shaft": 1920,
+        "sole": 480
+      },
+      "unknown": {
+        "grip": 960,
+        "pivot": 3120,
+        "seal": 480,
+        "shaft": 1920,
+        "sole": 480
+      }
+    },
+    "west": {
+      "results_sha256": "ed4ad45b2575ec84aad11bd826ada52a5c70085d229b009eaae0403622d0b71f",
+      "sha256": "1b28560b99541c7bda1b86747cb2cb83c1fba5f9e99a10c2d61feef756e8d19d",
+      "tested": {
+        "grip": 960,
+        "pivot": 3120,
+        "seal": 480,
+        "shaft": 1920,
+        "sole": 480
+      },
+      "unknown": {
+        "grip": 960,
+        "pivot": 3120,
+        "seal": 480,
+        "shaft": 1920,
+        "sole": 480
+      }
+    }
+  },
+  "independent": "An alternate tally reads bright dots instead of the badge colours. Quarter-unit endpoint loads give the same signed support margins within 1e-9 px across 605 observations using shared joint, rim and shoe positions.",
+  "observation": "The ruby case hangs lower during the lift. The free sole is clearly separated from the blue edge by F80. The light case changes hands in the exchange but the raised knee stays on the right. The planted left shoe cannot support the full projected load in that picture. At F11 both shoes still touch the platform.",
+  "occlusion_scope": "13,920 individual in-memory component probes on the two decoded renders, separate from the 27-picture H.264 intervention strip. See the complex motion notes for the procedure and digest order.",
+  "paired_sha256": "24de425cb32c4a7c52b199ad4815dc77eef685ece8e5a122c9ac2f7e1096d59b",
+  "proof_sha256": "8c4a9e57e358bff93c400433ad977009a0ffafea871fc75412d0d02cb158a048",
+  "reasoning_effort": "persistent",
+  "reproduced": "A fresh source export on the same host reproduced all five local MP4s, both JPEGs, proof.json and paired.json byte for byte.",
+  "review_date": "2026-12-17",
+  "review_type": "Agent inspection of eight decoded frames, four matched views, the elbow edit, and twelve close views of each valid plan. No real-time playback or human viewing test.",
+  "reviewed_sheets": true,
+  "revision": "The elbow came too close to the upper rim on the first pass. Increase the reach and narrow the two cases equally. Check the wood between the pins and withhold the measurement when any of the eight sampled links is covered.",
+  "scope": "Silent planar toy. Static projection is graded only on 121 held frames. The other 119 retain identity, geometry, visibility and motion checks, not a dynamic balance claim. The assumed masses and sampled 2D centres cannot establish grip forces, physical safety, human posture or the contents of a real parcel.",
+  "transfer": "Re-encoding at CRF 24 makes 127 west, 184 east and 133 exchanged pictures unreadable for at least one required feature. All three are unknown."
+}

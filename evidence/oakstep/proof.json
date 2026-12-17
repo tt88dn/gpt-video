@@ -1,0 +1,219 @@
+{
+  "audio": null,
+  "case": "oakstep",
+  "inputs_sha256": {
+    "briefs/oakstep.json": "61ce6d6460b5a707e94eff4022c14b29530e36ec354427f40547cc3947123e0c",
+    "lab/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/__main__.py": "f5466946225d82bd4511482f36c2cf5ff5e7477949fac3b08909d8295d3dbce4",
+    "lab/cases/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/cases/oakstep.py": "ad541847a4e2ae4756167ffa5e4be1e21c149d8f5d9315f0e27f652d2a2a4e61",
+    "lab/challenges.py": "985fe77ef3ca979aeb08181f5ad352df546f78c0befaf29b950ad13a9ad5b9ed",
+    "lab/core.py": "946692604735fc843d9a9d4ef86005c25e4cc61deaf7e3f5521c2580437672c6",
+    "lab/motion/requirements.txt": "ac5965b24e190ce78acb925a8a0aebbe0ea29fc038c5abe33bc49c4370ed08fe",
+    "lab/paint.py": "f2c45e1970571857e0aa7b0b77c6b492c9885ef2f18094b42b7c1a9a82faa11b",
+    "lab/quality.py": "cb90a19f1ccb067e00f3b43626dae296c54f15e43873354936f0969866468462",
+    "lab/scenes/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/scenes/oakstep.py": "2997687079996d4b396ec7f94b71451e5c2e5726c1b635e9098d670cd946a016",
+    "requirements.txt": "a509c49afed3ace9d354d2661e03c151c762d6c300da77c3c3b354be6a364615",
+    "skills/oakstep/SKILL.md": "1b087ae42eac46052c86cc57420d78d0a1b53907c81e1781d127df51a2017b19",
+    "tools/oakstep_pair.py": "0ac9164f0ed82fcbcfb325b8cb91fda3cb934d185b22dc0fb87ae5444cb2ecde"
+  },
+  "media_bytes": 1474446,
+  "media_sha256": "1b28560b99541c7bda1b86747cb2cb83c1fba5f9e99a10c2d61feef756e8d19d",
+  "negative_control": {
+    "mutation": "exchange only the two seals",
+    "reason": "outside support F113 (count: 5)",
+    "rejected": true
+  },
+  "picture": {
+    "adjacent_crc_matches": 0,
+    "contact_sheet_frames": [
+      0,
+      45,
+      61,
+      82,
+      115,
+      149,
+      176,
+      239
+    ],
+    "frames_tested": 240,
+    "measurements": {
+      "excluded_intervals": [
+        [
+          24,
+          81
+        ],
+        [
+          150,
+          210
+        ]
+      ],
+      "geometry": {
+        "body": {
+          "at": 43,
+          "peak_px": 0.34139
+        },
+        "foot": {
+          "at": 174,
+          "peak_px": 1.31176
+        },
+        "grip": {
+          "at": 31,
+          "peak_px": 2.03313
+        },
+        "limb": {
+          "at": 192,
+          "peak_px": 0.65554
+        }
+      },
+      "grip_spurs": 960,
+      "holds": [
+        {
+          "centre_range_px": [
+            888.4774,
+            888.4774
+          ],
+          "count": 24,
+          "interval": [
+            0,
+            23
+          ],
+          "margin_range_px": [
+            112.4774,
+            112.4774
+          ],
+          "sole_gap_px_at_start": [
+            0,
+            0
+          ],
+          "spread_px": 0.0,
+          "support_range_px": [
+            [
+              776,
+              776
+            ],
+            [
+              1143,
+              1143
+            ]
+          ]
+        },
+        {
+          "centre_range_px": [
+            854.17931,
+            854.1872
+          ],
+          "count": 68,
+          "interval": [
+            82,
+            149
+          ],
+          "margin_range_px": [
+            64.8128,
+            64.82069
+          ],
+          "sole_gap_px_at_start": [
+            0,
+            124
+          ],
+          "spread_px": 0.05886,
+          "support_range_px": [
+            [
+              776,
+              776
+            ],
+            [
+              919,
+              919
+            ]
+          ]
+        },
+        {
+          "centre_range_px": [
+            888.45686,
+            888.58311
+          ],
+          "count": 29,
+          "interval": [
+            211,
+            239
+          ],
+          "margin_range_px": [
+            112.45686,
+            112.58311
+          ],
+          "sole_gap_px_at_start": [
+            0,
+            0
+          ],
+          "spread_px": 0.5,
+          "support_range_px": [
+            [
+              776,
+              776
+            ],
+            [
+              1143,
+              1143
+            ]
+          ]
+        }
+      ],
+      "limits": {
+        "air_gap_px": 8,
+        "contact_gap_px": 0,
+        "drift_px": 1.25,
+        "edge_guard_px": 5,
+        "grip_px": 2.25,
+        "link_px": 1.0,
+        "sole_attachment_px": 1.8,
+        "step_px": 5.5
+      },
+      "manifest": "west",
+      "max_step_px": 4.8861,
+      "opencv": "4.13.0",
+      "outside": [],
+      "package": "opencv-python-headless 4.13.0.92",
+      "parcels": 480,
+      "pivots": 3120,
+      "soles": 480,
+      "static_frames": 121,
+      "transition_frames_excluded": 119,
+      "transition_small_gaps": [
+        41,
+        42,
+        43,
+        44,
+        186,
+        187,
+        188,
+        189
+      ],
+      "wood_samples": 17280,
+      "wrong_foot": [],
+      "wrong_seal": []
+    }
+  },
+  "schema": 1,
+  "sheet_sha256": "c3c3c6f1ba9754129f52eec27237a5d615c86276e70d2b9e167cc602328d604d",
+  "streams": {
+    "audio": null,
+    "color": "BT.709 limited",
+    "exact_pts": 240,
+    "fps": 60,
+    "frames": 240,
+    "height": 1080,
+    "sar": "1:1",
+    "seconds": 4.0,
+    "start_pts": 0,
+    "video": "H.264 yuv420p",
+    "width": 1920
+  },
+  "toolchain": {
+    "ffmpeg": "7.1.6-0+deb13u1",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "python": "3.12.16"
+  }
+}

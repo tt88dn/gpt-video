@@ -2,7 +2,7 @@
 
 **A video skill earns its place by rendering a scene and catching a deliberately bad version.**
 
-Fifty-eight original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
+Fifty-nine original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
 
 | Study | What happens | What the test caught |
 |---|---|---|
@@ -64,6 +64,7 @@ Fifty-eight original, editable studies. No borrowed footage, font downloads, sam
 | [Sunlatch](skills/sunlatch/SKILL.md) · [proof](evidence/sunlatch/proof.json) | A sunlight gauge lifts the glass roof over six tulips. 4.8 s · landscape · silent. | [A switch forgets the last stop](evidence/sunlatch/comparison.jpg). Both bolts stay open for 144 frames, yet disagree on 48. The glass is at the wrong height on 92 frames. |
 | [Honeyfall](skills/honeyfall/SKILL.md) · [proof](evidence/honeyfall/proof.json) | Nine bright drops fall between two nectar lamps. 4.8 s · portrait · silent. | [The lower lamp fills at release](evidence/honeyfall/comparison.jpg) instead of arrival. Both endpoints and all 432 airborne observations match, but the inventory is wrong on 244 frames. |
 | [Silverloop](skills/silverloop/SKILL.md) · [proof](evidence/silverloop/proof.json) | A silver shuttle circles two enamel buttons and returns to its notch. 4.88 s · landscape · silent. | [Swapping the middle loops](evidence/silverloop/comparison.jpg) reuses every one of the 293 decoded pictures and keeps both net turn counts at zero. The order is wrong. |
+| [Oakstep](skills/oakstep/SKILL.md) · [proof](evidence/oakstep/proof.json) | A wooden porter lifts one shoe as a train passes. 4 s · landscape · silent. | [Exchanging the seals](evidence/oakstep/comparison.jpg) moves the centre of mass 77.58 px beyond the planted shoe. Every joint and both grips stay put. |
 
 <table><tr>
 <td width="25%"><a href="evidence/seedling/sheet.jpg"><img src="evidence/seedling/sheet.jpg" alt="Droplet misses a sad planter, then a second drop makes the flower bloom"></a></td>
@@ -188,7 +189,9 @@ Fifty-eight original, editable studies. No borrowed footage, font downloads, sam
 
 **Silverloop: [decoded frames](evidence/silverloop/sheet.jpg) · [two routes at F110](evidence/silverloop/comparison.jpg) · [paired measurements](evidence/silverloop/paired.json) · [reading the order](docs/complex-motion.md#silverloop-zero-turns-two-routes).** Run `python -m lab run silverloop` and `python -m tools.silverloop_pair`. Follow the gold tip, not the end of its trail. In the second loop it passes the jade button on the right. The undo edit already takes it back around the rose button on the left.
 
-These are contact sheets from **decoded delivery files**, not storyboard sketches. The fifty-eight studies cover 17,485 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
+**Oakstep: [decoded frames](evidence/oakstep/sheet.jpg) · [one foot or two](evidence/oakstep/comparison.jpg) · [paired measurements](evidence/oakstep/paired.json) · [which shoe carries the load](docs/complex-motion.md#oakstep-which-shoe-carries-the-load).** Run `python -m lab run oakstep` and `python -m tools.oakstep_pair`. At F115 the five-dot case belongs on the left. Switching it to the right upsets the balance. At F11 the same mistake breaks the load plan, but both feet are down and the centre is still inside the support.
+
+These are contact sheets from **decoded delivery files**, not storyboard sketches. The fifty-nine studies cover 17,725 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
 
 ## Run a study
 
@@ -203,7 +206,7 @@ python -m lab run resonance
 python -m lab audit resonance --local
 ```
 
-The second requirements file pins OpenCV for Bloomwork, Stillwater, Sidekick, Highwire, Inkfold, Crosslight, Umbra, Wayfinder, Upstage, Hedgerow, Heartline, Skybraid, Seaglass, Overtone, Inkfall, Fanlight, Daybeam, Windrose, Nightleaf, Turnover, Tintango, Twinrise, Slipstream, Starwake, Footlights, Larkspur, Cadenza, Frostline, Glowplay, Yolkdrop, Robinpress, Pearlwake, Silkmark, Owlight, Pipcart, Bellhop, Wrenlift, Mothglass, Lanternwheel, Reedcall, Sunlatch, Honeyfall, Silverloop and the full test suite. It is not needed to audit existing receipts or run the other fifteen studies. Keep the optional human-footage environment separate.
+The second requirements file pins OpenCV for Bloomwork, Stillwater, Sidekick, Highwire, Inkfold, Crosslight, Umbra, Wayfinder, Upstage, Hedgerow, Heartline, Skybraid, Seaglass, Overtone, Inkfall, Fanlight, Daybeam, Windrose, Nightleaf, Turnover, Tintango, Twinrise, Slipstream, Starwake, Footlights, Larkspur, Cadenza, Frostline, Glowplay, Yolkdrop, Robinpress, Pearlwake, Silkmark, Owlight, Pipcart, Bellhop, Wrenlift, Mothglass, Lanternwheel, Reedcall, Sunlatch, Honeyfall, Silverloop, Oakstep and the full test suite. It is not needed to audit existing receipts or run the other fifteen studies. Keep the optional human-footage environment separate.
 
 Open **`build/resonance/resonance.mp4`**. The same folder contains `sheet.jpg` and `proof.json`. A rerun replaces that case's local outputs only after its checks pass. It does not update the repository's reviewed evidence.
 
@@ -219,7 +222,7 @@ Change `open_at` in [the camera brief](briefs/aperture.json) from 57 to 73. Now 
 
 ## What is verified?
 
-Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these fifty-eight studies. Resonance and Afterbeat used separate visual and audio authoring passes. **Python, Pillow, NumPy, OpenCV and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The fifty-eight renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
+Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these fifty-nine studies. Resonance and Afterbeat used separate visual and audio authoring passes. **Python, Pillow, NumPy, OpenCV and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The fifty-nine renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
 
 The runner checks rational presentation times, dimensions, stream origins, duration, colour tags and a full RGB decode. Each profile adds its own physical observation. For example, Resonance checks 2,880 flower states against 21 audio attacks, with zero measured sample lag on this build. No adjacent decoded RGB checksums matched. That is not proof of perfect motion or audience comprehension. Different encoders can produce different file hashes.
 

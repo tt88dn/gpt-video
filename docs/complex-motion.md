@@ -1266,3 +1266,61 @@ The [regressions](../tests/test_silverloop.py) also exercise every permutation o
 [OpenCV component statistics, contours and ellipse fitting](https://docs.opencv.org/4.13.0/d3/dc0/group__imgproc__shape.html) are required by the decoded verifier. [SciPy labelling](https://docs.scipy.org/doc/scipy-1.17.0/reference/generated/scipy.ndimage.label.html) ([BSD-3-Clause](https://github.com/scipy/scipy/blob/v1.17.0/LICENSE.txt)) could isolate colour regions but would need a separate rim check and geometric fit. The tested [headless wheel 4.13.0.92](https://pypi.org/project/opencv-python-headless/4.13.0.92/) uses [OpenCV 4.13.0, Apache-2.0](https://github.com/opencv/opencv/blob/4.13.0/LICENSE). The packaging scripts are MIT; third-party components including FFmpeg have separate terms. No external art, wheels or models are bundled.
 
 Run `python -m lab run silverloop`, `python -m lab verify silverloop`, `python -m lab challenge silverloop` and `python -m tools.silverloop_pair`. Compare `undo.mp4`, `exchange.mp4`, `nested.mp4` and `slip.mp4` in `build/silverloop/`. The gold tip is the only moving landmark graded here. The silver prongs, decorative stars and fading trail are not measured as independent bodies.
+
+## Oakstep: which shoe carries the load?
+
+[Skill](../skills/oakstep/SKILL.md) · [Decoded comparison](../evidence/oakstep/comparison.jpg) · [Measurements](../evidence/oakstep/paired.json) · [Profile](../lab/cases/oakstep.py)
+
+At F115 the right shoe is **124 px clear of the platform**. Its mass still counts. Its footprint does not. Exchanging the two seals puts the projected centre between the shoes, where a test that used both footprints would accept it.
+
+### Define the toy before seeing the result
+
+The illustration is a fixed, orthographic elevation. The camera looks squarely at the plane of motion. Coordinates are pixel centres, x increasing rightwards. Use a uniform downward field, locked links during holds, level full-width soles and upward contact reactions only. These are assumptions about a drawing. They are not measurements of physical forces.
+
+| Part | Assigned mass units | Horizontal position read from the picture |
+|---|---:|---|
+| Head | 2 | Cap pin |
+| Torso | 4 | Mean of both shoulder and both hip pins |
+| Four arm segments | 0.5 each | Midpoint of each adjacent pair of joints |
+| Four leg segments | 1 each | Midpoint of each adjacent pair of joints |
+| Two shoes | 1 each | Centre of each cyan sole, whether down or raised |
+| Ruby and iris cases | 5 and 1 | Centres of the two gold frames, assigned by the seals |
+
+The [centre of mass](https://openstax.org/books/university-physics-volume-1/pages/9-6-center-of-mass) is `sum(mass × x) / 20`. For [static equilibrium](https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium), the forces and moments must balance. In this model the line of the resultant upward reaction must lie between the extreme contact pixels. If the loaded centre is outside them, no combination of nonnegative reactions there can balance it. This is a necessary check, not proof of stability.
+
+### Read the decoded picture
+
+- Find the cap pin and twelve pivots from their enamel shapes and intact centres. Associate the ankles with the observed soles and the hips with the measured shoulders. Check the articulated lengths against 150 px for each arm segment and 134 px for each leg segment, and the torso against its fixed dimensions. Allow 1 px. Sample nine points from 40% to 56% of the length of **each** wooden link, away from crossing handles. A valid pair of pins does not excuse a missing shaft.
+- Read the two gold case rims and four handle ends separately. Require continuous bands along the straight sections, handle registration within 2.25 px of the wrists, and each seal within 2 px of its measured case centre. Check both its colour and its cream dots. The west manifest puts the heavy case on the left. East changes the load, lean, arm heights and supporting shoe. Never choose a manifest from the video.
+- Read both cyan soles, including interior fill, bottom-row coverage and their offsets from the ankles (1.8 px limit). Find the blue platform edge along the entire width. During holds only, zero empty rows means contact, eight or more means clear. Anything in between, penetration, no support, a hidden part or an unreliable observation blocks approval. Use the outermost pixels of the **contacting** soles. Compute the smaller signed distance to those two extremes. More than 5 px inside passes; more than 5 px outside fails; the closed interval from −5 to +5 px is unknown.
+- Require each observed coordinate to span at most 1.25 px within each stationary hold. Grade both feet down at F0–23 and F211–239, one foot at F82–149. That is **121 of 240** frames. Exclude F24–81 and F150–210 from static grading. Both valid renders have small, ambiguous transition gaps at F41–44 and F186–189. Still check geometry, identity and a 5.5 px per-frame step bound for the pins and case centres throughout the shot. The moving train does not count as body motion.
+
+### Try the controls
+
+| Decoded picture | Result |
+|---|---|
+| West, F115 | Centre 854.18, support [776, 919]. Inside by 64.82 px. |
+| Only exchange the seals, F113–117 | At F115 the centre is 996.58, **77.58 px outside**. Both the load and support checks fail on all five frames. |
+| East, F115 | Centre 1065.12, support [1000, 1143]. Inside by 65.12 px. Both valid plans fail the other manifest. |
+| Exchange the seals only at F11 | Centre 1030.98, support [776, 1143]. Wrong load, but inside by 112.02 px. |
+| Shift only the left elbow patch at F115 | The same loads, soles and other twelve pins remain. A link misses its length by 8.16 px on one frame. |
+
+[The paired runner](../tools/oakstep_pair.py) compares the full decoded geometry on each of the two seal edits against the original. It also compares RGB hashes outside the two 96 px squares plus a two-pixel perimeter on edited frames. Every other picture must be identical. A separate calculation counts bright dots without the colour keys. With those loads, distribute the segment masses onto their endpoints in quarter units and sum signed moments about each support edge. Divide the smaller moment by total mass. All 605 readings across the five files agree with the direct margin to within 0.000000001 px. The two calculations share decoded geometry. This is a consistency check, not a second pose detector.
+
+A 27-picture H.264 diagnostic strip supplies individual substitutions at F115. It tests the unchanged picture, missing or duplicate details, a shifted hold and uncertain contact. Three more stance probes in the same strip use **individually** re-posed legs, not replacement animations. Moving the supporting ankle to x = 924, 936 and 948 gives margins of +10.39, +0.08 and −10.04 px. Their spatial results are inside, unknown and outside, respectively. No one-frame probe can establish a steady hold on its own.
+
+The [review](../evidence/oakstep/review.json) records an additional in-memory occlusion sweep. In both decoded renders, test one feature at a time and restore it before the next. In each frame, in order:
+
+1. Visit each pin in profile order. Blank an 11 × 11 square in the pin mask at its rounded centroid and recheck all the inlays.
+2. In RGB, blank an 11 × 11 square at the midpoint of each link, in shoulder, elbow, hip and knee order per side, left side first. Recheck the shafts.
+3. Cover 13 × 13 pixels 21 rows below each handle tip, left to right. Check the hardware. Cover 11 × 11 at each case centre and test that seal. Cover 9 × 9 at each sole midpoint seven rows above its bottom and check the shoes.
+
+Round coordinates to the nearest integer, ties to even. The per-render digest hashes lines `frame key x y unknown` with LF endings and single spaces. Keys are `pivot`, `shaft`, `grip`, `seal` and `sole`. All 13,920 individual probes withheld the affected reading. These are component checks on decoded pixels, not extra encodes.
+
+### Method and limits
+
+[OpenCV contours and connected-component statistics](https://docs.opencv.org/4.13.0/d3/dc0/group__imgproc__shape.html) supply part counts, bounding boxes, areas and centroids in the actual decoded verifier. [SciPy label](https://docs.scipy.org/doc/scipy-1.17.0/reference/generated/scipy.ndimage.label.html) ([BSD-3-Clause](https://github.com/scipy/scipy/blob/v1.17.0/LICENSE.txt)) can identify connected regions; OpenCV also handles the outline and colour operations in the existing environment. A human landmark model would not identify a toy's cap, case emblems, arm links and sole edges. The verifier requires the [headless wheel 4.13.0.92](https://pypi.org/project/opencv-python-headless/4.13.0.92/) with [OpenCV 4.13.0, Apache-2.0](https://github.com/opencv/opencv/blob/4.13.0/LICENSE). The packaging scripts are MIT. Third-party components including FFmpeg retain separate terms. No external artwork, model or wheel is bundled.
+
+Run `python -m lab run oakstep`, `python -m lab verify oakstep`, `python -m lab challenge oakstep` and `python -m tools.oakstep_pair`. Inspect the comparison and the five local files in `build/oakstep/`. These checks apply to this palette, camera, visibility and load model. They do not verify actual mass, grip force, every painted pixel, unsampled motion, inertia, depth, contact pressure or real-world safety.
+
+As a transfer check, x264 veryfast CRF 24 re-encodes lose at least one required reading on 127 west, 184 east and 133 exchanged frames. All three are unknown, not approved and not diagnosed as a change in balance. Use the calibrated master for the comparison.

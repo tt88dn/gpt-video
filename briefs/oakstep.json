@@ -1,0 +1,12 @@
+{
+  "id": "oakstep",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "frames": 240,
+  "audio": false,
+  "camera": "fixed side elevation",
+  "manifest": "west",
+  "units": {"ruby": 5, "iris": 1},
+  "static_holds": [[0, 23], [82, 149], [211, 239]]
+}
