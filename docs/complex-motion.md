@@ -938,3 +938,40 @@ Run `python -m lab run bellhop`, `python -m lab verify bellhop`, `python -m lab 
 [OpenCV connected components](https://docs.opencv.org/4.13.0/d3/dc0/group__imgproc__shape.html) identify duplicate and incomplete markers before any local measurement. Tested with [opencv-python-headless 4.13.0.92](https://pypi.org/project/opencv-python-headless/4.13.0.92/) ([OpenCV Apache 2.0](https://github.com/opencv/opencv/blob/4.13.0/LICENSE); MIT wrapper, separate bundled-component terms). [NumPy least squares](https://numpy.org/doc/2.3/reference/generated/numpy.linalg.lstsq.html) returns the rank and singular values alongside both channels' gains ([2.3.5, BSD-3-Clause](https://github.com/numpy/numpy/blob/v2.3.5/LICENSE.txt)). A [SciPy short-time Fourier transform](https://docs.scipy.org/doc/scipy-1.17.0/reference/generated/scipy.signal.stft.html) ([BSD-3-Clause](https://github.com/scipy/scipy/blob/v1.17.0/LICENSE.txt)) could show pitch activity, but peak-bin energy alone cannot assign shared harmonics reliably. No extra package, model, sampled instrument or third-party recording is distributed.
 
 The result is limited to the supplied two synthetic timbres, fixed camera, known score, marked toy and near-dry stereo routing. It is not a separation model for arbitrary recordings, a localization or listening study, or a test of the toy's hidden mechanism.
+
+## Wrenlift: where does the shoe rest?
+
+[Skill](../skills/wrenlift/SKILL.md) · [Picture gate](../lab/cases/wrenlift.py) · [Decoded frames](../evidence/wrenlift/sheet.jpg) · [Comparison](../evidence/wrenlift/comparison.jpg) · [Paired results](../evidence/wrenlift/paired.json)
+
+At F32 the little blue slider is about 100 px left of the axle. The mint rim reaches that spot **before** it reaches the centre of the red shoe. A broad face cannot sink down to the centre-column radius. A 24 px tip can go lower, but only until its own left edge touches. The camera, glowing inks and square-on view are part of the test.
+
+[Bloomwork](../skills/bloomwork/SKILL.md) checks the phase of teeth at an engagement and [Robinpress](../skills/robinpress/SKILL.md) checks the orientation of a transfer. Neither gives a changing support point on a non-circular shape. The rose stone makes one full clockwise turn while the bird rises twice. The same oval appears 120 frames apart with the stone on the opposite side. Shape alone does not establish phase.
+
+### Measure four things separately
+
+1. **View and phase.** Recover three fixed violet studs, a gold axle and one rose stone. The studs must agree with the registered view within 1 px. Check the axle against the decoded ellipse and the 96 px arm against its measured major axis. The stone must be within 1 px of the signed phase at every frame. The bird's eye glint, both feet, central stem and blue slider must remain legible.
+2. **Rim.** Find the inner and outer contours of the mint ring. Fit the **sides and lower arc** of the outer contour, withholding the upper 65 px. Correct the fitted semiaxes by 0.6 px for the thresholded pixel centres; the fitted centre and semiaxes must agree with the calibrated view within 1 px. Check every outer sample, including the withheld shoulder, to less than 2.35 px radial error. Test six interior depths at 1,440 angles for uninterrupted colour. The edge has its own green channel even where the warm shoe crosses it.
+3. **Actual footprint.** Recover both red ends, continuity and thickness from the delivered picture. Integrate the red transition over six rows per edge and reject a broken or tilted face. Do not infer a 272 px face just because the brief says `flat`. Use the observed endpoints even when the brief is wrong.
+4. **Support.** With y increasing downwards, let `Q = R diag(a²,d²) Rᵀ` for the **measured** ellipse. Its uppermost horizontal tangent is at `x = centre_x − Qxy / sqrt(Qyy)`. Clamp that coordinate to the observed face interval and solve the upper ellipse branch there. The blue slider must match this x within 1 px. The highest actual contour row inside the face must agree with the computed height to less than 1.65 px, with an exposed rim sample near the contact. On near-touches an additional light trace checks for a dark slit.
+
+Signed depth is the observed underside y minus support y. Absolute error **below 0.60 px** passes this test, **above 1.25 px** fails, and the intervening band including the limits is **unverified**. Positive means overlap. A single unverified frame blocks approval. These thresholds are calibrated to this artwork and delivery.
+
+### What survives the wrong path?
+
+| Delivery | Decoded result |
+|---|---|
+| Wide shoe and declared narrow probe | Both pass all 240 frames. Maximum absolute errors are 0.2832 px and 0.3893 px respectively. Swapping their briefs fails all 240 widths in both directions. |
+| Wide shoe riding the centre radius | All four extrema (F0, F60, F120, F180), the axle, phase and blue slider still agree. The centre-column check stays within 1.36 px, yet 209 frames overlap beyond tolerance and 14 lie in the guard band. F32 reads +30.81 px; the largest overlap is +30.82 px at F152. |
+| Whole follower lifted by 8 px on F60 | Only F60 fails, at −8.10 px. The other 239 decoded RGB frames are byte-identical, as are the rows from y=482 down on F60. |
+
+The [paired check](../tools/wrenlift_pair.py) also scans for consecutive mint pixels inside the observed width and compares the crest with the lift inferred from a separate bright eye patch. This uses neither the fitted ellipse nor the slider. It agrees with the primary signed reading within 1.38 px across **960 decoded frames**, including the broken deliveries.
+
+A short H.264 reel supplies **27 isolated F32 exposures**, not 27 full films. One intact frame passes. Five contradictions fail: a nine-pixel slider slip, a one-frame lag, half a turn, a narrow face under the wide brief and the centre-radius shortcut. The other 21 are not verified. They include missing or duplicate jewels, a one-row dark slit, an obscured probe, a squeezed mechanism with the camera studs intact and a missing stem.
+
+**Compression is a separate test.** On a second x264 veryfast CRF 24 encode, the intact delivery has 191 unverified eye readings. The shortcut loses 101 eye readings and four face readings. It still shows 124 clear overlaps. Neither transfer passes. Returning an unknown on a damaged highlight is safer here than reporting a successful contact without checking that the bird moved with it. This gate is not calibrated for arbitrary transcodes.
+
+### Why OpenCV?
+
+[OpenCV component statistics, contours and ellipse fitting](https://docs.opencv.org/4.13.0/d3/dc0/group__imgproc__shape.html) give separate measurements for identity, visible boundary and fitted conic in the same headless dependency. [SciPy labelling](https://docs.scipy.org/doc/scipy-1.17.0/reference/generated/scipy.ndimage.label.html) ([BSD-3-Clause](https://github.com/scipy/scipy/blob/v1.17.0/LICENSE.txt)) can separate islands but does not by itself fit the rim. Tested with [opencv-python-headless 4.13.0.92](https://pypi.org/project/opencv-python-headless/4.13.0.92/) and [OpenCV 4.13.0, Apache-2.0](https://github.com/opencv/opencv/blob/4.13.0/LICENSE). The packaging scripts are MIT; bundled components have separate terms. No wheel, weights, sample images or external art are redistributed.
+
+Run `python -m lab run wrenlift`, `python -m lab verify wrenlift`, `python -m lab challenge wrenlift` and `python -m tools.wrenlift_pair`. The last command produces `probe.mp4`, `centre.mp4` and `raised.mp4` locally. This tests the visible geometry of an illustrated toy, not hidden depth, forces, wear or the safety of any physical mechanism.

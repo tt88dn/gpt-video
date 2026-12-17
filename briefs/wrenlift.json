@@ -1,0 +1,12 @@
+{
+  "id": "wrenlift",
+  "width": 1920,
+  "height": 1080,
+  "frames": 240,
+  "fps": 60,
+  "audio": false,
+  "view": "front",
+  "semiaxes": [240, 132],
+  "turn": "clockwise",
+  "follower": "flat"
+}

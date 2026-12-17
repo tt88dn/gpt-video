@@ -1,0 +1,102 @@
+{
+  "case": "wrenlift",
+  "review_date": "2026-12-17",
+  "authoring_model": "gpt-6.3-astra",
+  "reasoning_effort": "persistent",
+  "proof_sha256": "8afa06fccc98dfb27db497037ccc63e773240b76f3fdc5329ef9408f884f983c",
+  "paired_sha256": "338d59fff917b411bd92cbc82c316028d7b26eea047bb50022a1c70613724c33",
+  "reviewed_sheets": true,
+  "review_type": "Agent review of the decoded ten-frame sheet, the comparison and 30 additional close views of the moving contact. Numerical measurements on all frames, not human or real-time playback.",
+  "close_views": [
+    0,
+    1,
+    22,
+    23,
+    24,
+    25,
+    26,
+    31,
+    32,
+    33,
+    58,
+    59,
+    60,
+    61,
+    62,
+    88,
+    89,
+    90,
+    91,
+    92,
+    119,
+    120,
+    121,
+    179,
+    180,
+    181,
+    216,
+    217,
+    238,
+    239
+  ],
+  "observation": "The blue slider is near the left end at F24, central as the crest rises at F60, and on the right at F90. At F32 the wrong face cuts through the mint line, leaving a pale streak. The small probe instead meets the rising rim on its left corner.",
+  "checks": "All 240 frames of each declared face pass. The shortcut fails 209 overlaps and leaves 14 near-boundary measurements unverified. Its worst overlap is 30.82 px at F152. Lifting just the first crest by 8 px gives a single 8.10 px gap at F60.",
+  "controls": "The isolated F32 reel has one pass, five contradictions and 21 unverified exposures, including a single dark row across the seam. Each swapped brief fails 240 widths. The two CRF 24 transfers lose evidence on 191 and 105 frames; neither is approved.",
+  "cross_check": "960 independent vertical scans and eye readings agree with signed depth to within 1.38 px. The centre shortcut stays within 1.36 px of a centre-only test.",
+  "revisions": "An early bird crest clipped the window. It now clears the frame. A lower-half-only fit extrapolated too far; the fit now excludes the top 65 px and checks it independently. A moving ornament once biased the red baseline at F76 in the faulty file. Local coverage integration and a tighter spread limit recover the overlap.",
+  "reproducibility": "A second run and paired check from a clean source archive reproduced all four H.264 files, both JPEG images and both reports byte for byte on this toolchain.",
+  "limits": "Calibrated front-view illustration only. No general shape inference, missing-surface reconstruction, force model, depth measurement, human perceptual review or physical safety claim.",
+  "extra_full_file_replays": {
+    "method": "Additional normal CLI checks separate from the paired command. Apply each FFmpeg vf to the default master with libx264 veryfast QP 0, two threads and the same BT.709, yuv420p and timescale tags. RGB bounds include chroma bleed. Each edit changes only decoded F32; the other 239 frame SHA-256 digests match.",
+    "probe": "The probe rebuilt from the edited brief using the normal run command is byte-identical to the paired probe. Its own challenge rejects the raised crest. With the flat brief the very same probe fails every width.",
+    "results": {
+      "cursor": {
+        "changed_rgb_frames": [
+          32
+        ],
+        "changed_rgb_inclusive_bounds_xyxy": [
+          844,
+          436,
+          883,
+          467
+        ],
+        "reason": "FAILED: index F32 (1 frames)",
+        "sha256": "61d7916d4bd3fe5a517fa6489ed9638faaf179035c691cecd8b55f03ebde21e0",
+        "vf": "split[a][s];[s]crop=32:32:844:436[index];[a]drawbox=844:436:8:32:color=0x09202a:t=fill:enable='eq(n,32)'[track];[track][index]overlay=852:436:enable='eq(n,32)'"
+      },
+      "gap_row": {
+        "changed_rgb_frames": [
+          32
+        ],
+        "changed_rgb_inclusive_bounds_xyxy": [
+          856,
+          520,
+          865,
+          521
+        ],
+        "reason": "FAILED: unknown: hidden seam F32",
+        "sha256": "451c0c9a39bb0381523e3e1f8473169192c9493ba4a3b1e9186baed8bd2a32b4",
+        "vf": "drawbox=856:521:9:1:color=black:t=fill:enable='eq(n,32)'"
+      },
+      "missing_width": {
+        "changed_rgb_frames": [
+          32
+        ],
+        "changed_rgb_inclusive_bounds_xyxy": [
+          820,
+          500,
+          839,
+          523
+        ],
+        "reason": "FAILED: unknown: obscured or foreshortened shoe F32",
+        "sha256": "d35c59943ab3983cf7b05b628a9d118c34abde0cb04e9139f27ddc99350411bd",
+        "vf": "drawbox=821:500:18:24:color=black:t=fill:enable='eq(n,32)'"
+      },
+      "undeclared_probe": {
+        "reason": "FAILED: width F0 (240 frames)",
+        "sha256": "3e9fd00e36135fde07f8f9363ba1e6edc6b4afe19e0cbea5bae9f47a7bd80f68",
+        "vf": null
+      }
+    }
+  }
+}

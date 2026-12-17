@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| An oval cam lifts a toy bird on a flat shoe | Read the rim independently of the shoe. Test its highest visible support and off-centre tangency as the cam turns. Contrast a deliberately narrow centre probe, with its own documented contact rule. | A flat shoe follows the centre-column radius and cuts through the raised shoulder between identical extrema. The pivot, spin and highest and lowest poses all match. A hidden rim, foreshortened shoe or ambiguous contact width cannot prove the lift. |
+| A painted ray crosses a turning clear tile in a tabletop light show | Recover both parallel faces of the tile and all three visible ray segments separately. Check entry, exit and signed sideways displacement under a declared index ratio. Include a second legitimate material with a different bend. | The outgoing ray stays parallel to the incoming one and meets the right point at normal incidence, yet slides the wrong way as the tile turns. Hidden boundaries or only a straight-on view cannot establish a material. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.
