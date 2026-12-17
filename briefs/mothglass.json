@@ -1,0 +1,12 @@
+{
+  "id": "mothglass",
+  "width": 1920,
+  "height": 1080,
+  "frames": 240,
+  "fps": 60,
+  "audio": false,
+  "view": "bench",
+  "swing_deg": 36,
+  "thickness_px": 352,
+  "index_ratio": 1.5
+}

@@ -975,3 +975,47 @@ A short H.264 reel supplies **27 isolated F32 exposures**, not 27 full films. On
 [OpenCV component statistics, contours and ellipse fitting](https://docs.opencv.org/4.13.0/d3/dc0/group__imgproc__shape.html) give separate measurements for identity, visible boundary and fitted conic in the same headless dependency. [SciPy labelling](https://docs.scipy.org/doc/scipy-1.17.0/reference/generated/scipy.ndimage.label.html) ([BSD-3-Clause](https://github.com/scipy/scipy/blob/v1.17.0/LICENSE.txt)) can separate islands but does not by itself fit the rim. Tested with [opencv-python-headless 4.13.0.92](https://pypi.org/project/opencv-python-headless/4.13.0.92/) and [OpenCV 4.13.0, Apache-2.0](https://github.com/opencv/opencv/blob/4.13.0/LICENSE). The packaging scripts are MIT; bundled components have separate terms. No wheel, weights, sample images or external art are redistributed.
 
 Run `python -m lab run wrenlift`, `python -m lab verify wrenlift`, `python -m lab challenge wrenlift` and `python -m tools.wrenlift_pair`. The last command produces `probe.mp4`, `centre.mp4` and `raised.mp4` locally. This tests the visible geometry of an illustrated toy, not hidden depth, forces, wear or the safety of any physical mechanism.
+
+
+## Mothglass: which way does the spark move?
+
+[Skill](../skills/mothglass/SKILL.md) · [Decoded sheet](../evidence/mothglass/sheet.jpg) · [Angle and contact tests](../lab/cases/mothglass.py) · [Side by side](../evidence/mothglass/comparison.jpg) · [Paired report](../evidence/mothglass/paired.json)
+
+The night flower sends out a horizontal stroke. As the clear tile swings, the stroke bends twice. At F60, look at the **end of the ivory stroke**, not the direction of the pink one. The spark belongs below the flower. The wrong drawing moves it above the flower without breaking either join.
+
+[Windrose](../skills/windrose/SKILL.md) registers a print under perspective, [Tintango](../skills/tintango/SKILL.md) tests the order of translucent inks, and [Twinrise](../skills/twinrise/SKILL.md) checks signed displacement between two eyes. Here there is just **one** square-on view. Neither a homography, a colour mixture nor a disparity sign predicts how far the spark should move through a turning plate.
+
+### Read the picture before applying the brief
+
+1. Find the two violet dial stones and the spark. Separate the two cyan faces and the gold, ivory and rose sections by colour and connected area. The two faces share one ink, **not** a fitted slope. Fit each of the five centre lines separately. Refit away from the ends; a slanted cut otherwise biases the direction. On the outside sections, measure coverage above the local background on either side of the line before fitting. A binary chroma edge alone moved the estimated axis by nearly a row in early tests.
+2. Inspect finite strips. Check five tracks through the central band, cut positions, width and presence of light at both joins. A line cannot continue through an erased patch just because the rest fits. The 14 px cyan strokes sit in front of the ray. Account for their half-width along the measured ray, not as a fixed horizontal gap.
+3. Recover the tile centre and both end-to-end lengths from the face pixels. The centres of the 640 px faces must be 352 px apart along the normal, within 1.5 px. Require less than 1.7 px tangential skew and a normal mismatch below 0.002 in sine. Compare the measured front normal to a signed 36° sinusoidal swing. The beam origin, lit spark and both face intersections must agree with the recovered path.
+4. Test **each interface** using [Snell’s law](https://openstax.org/books/university-physics-volume-3/pages/1-3-refraction). For each face tangent T, the outside ray direction dotted with T should equal the declared inside/outside ratio times the middle direction dotted with T. Both directions are unit vectors. No absolute values are taken until **after** subtraction.
+5. Predict the exit independently of the painted middle line. Divide the incident tangential component by the declared ratio and choose the forward normal component that gives unit length. Intersect that direction from the measured entry with the **second observed face**. Project the displacement perpendicular to the measured incident ray, with positive pointing down the screen. Compare this signed distance with that from the observed outgoing segment.
+
+To pass, absolute errors must be **below** 0.85 px for either join and for displacement, 0.004 for each tangent residual and 0.12° for outside parallelism. Errors **above** 1.5 px, 0.007 and 0.22° respectively fail. The intervals between, including the bounds, are unverified. A single unverified frame blocks approval. Require at least 52 views of **each** tilt sign at 25° incidence or greater before checking the ratio. Both accepted files have 61 in each direction. F0 and F120 alone cannot distinguish the materials.
+
+### Check the counterexamples
+
+| Decoded delivery | Result |
+|---|---|
+| Ratio 1.50 | 240 frames pass. F60: +85.59 px, predicted +85.52 px. Worst absolute offset error 0.444 px. The off-axis angle ratios range from 1.4974 to 1.5024, rounded outwards. |
+| Ratio 1.25 | 240 frames pass under the other brief. F60: +54.93 px, predicted +55.11 px. Worst error 0.491 px or less. The off-axis ratios stay between 1.2479 and 1.2522. |
+| Reversed shift | The incident and emerging sections remain parallel within 0.069°. Both joins agree within 0.55 px, and both straight views agree. Yet the spark is on the wrong side on **all 238 tilted frames**. Both bend tests and the signed displacement independently flag those frames. The largest miss is 171.01 px at F59. |
+| Exit lowered by 10 px at F120 | Only F120 changes in decoded RGB. The two directions still agree; the second join misses by 10.30 px. The offset and the spark position also disagree. |
+
+The [paired runner](../tools/mothglass_pair.py) checks both valid files under the other brief. The 1.50 file fails 234 offsets under 1.25; the 1.25 file fails 230 under 1.50. Both swaps fail 230 tests at **each** bend. Counts can overlap and are not added.
+
+A separate method reads two horizontal cuts through both faces and four vertical cuts through the three strokes. It recovers an angle from each pair of crossing positions and predicts displacement with the scalar formula: thickness times sin(incidence minus internal angle), divided by cos(internal angle). Across **960 decoded pictures**, these local readings agree with the primary method within 0.19° for the faces and middle, 1.10 px for observed shift and 0.38 px for predicted shift. They are not a substitute for full-length visibility checks.
+
+The short control reel contains **28 isolated exposures**, not 28 films. An intact frame and a straight-on frame from the second material pass inside the original sequence. Six contradictions fail: an undeclared material at a tilt, reversal, lag, opposite phase, a detached entry and an angled exit. Twenty exposures lack usable evidence, including a missing face, duplicate stripe, two-pixel hole, one-column slit, skewed tile and displaced dial. A separate ledger containing only straight views is unverified.
+
+An additional [full-file replay](../evidence/mothglass/review.json) replaces just F60 with the **actual decoded frame** of the other accepted file. All 239 other RGB digests match. The standard verifier reports a bend error at F60 only. Covering one face, cutting a 2 × 9 px hole in the inner ray or duplicating part of the outgoing ray on that same frame gives unverified evidence instead.
+
+**Transfer is not assumed.** A second x264 veryfast CRF 24 encode of the correct file leaves 114 unreadable frames and another at a guard band. The reversed copy loses 57 frames but still has 182 clear offset errors. Neither transfer earns a pass. The centre-band tests look for continuous painted support, not the integrity of every antialiased fringe.
+
+### Method and limits
+
+[OpenCV component statistics and line fitting](https://docs.opencv.org/4.13.0/d3/dc0/group__imgproc__shape.html) provide both connected support and orthogonal line directions. [SciPy labelling](https://docs.scipy.org/doc/scipy-1.17.0/reference/generated/scipy.ndimage.label.html) ([BSD-3-Clause](https://github.com/scipy/scipy/blob/v1.17.0/LICENSE.txt)) would identify islands but still needs a line estimator. The verification path requires [opencv-python-headless 4.13.0.92](https://pypi.org/project/opencv-python-headless/4.13.0.92/) with [OpenCV 4.13.0, Apache-2.0](https://github.com/opencv/opencv/blob/4.13.0/LICENSE). The packaging scripts are MIT; bundled third-party components have separate terms. No wheel, model weights or third-party art are included.
+
+Use `python -m lab run mothglass`, `python -m lab verify mothglass`, `python -m lab challenge mothglass` and `python -m tools.mothglass_pair`. The last command builds `haze.mp4`, `reverse.mp4` and `drop.mp4` locally. This is a calibrated illustration in a fixed view with the same outside medium on both sides. It does not recover real material properties, depth, dispersion, forces or light intensity. A missing face, grazing view or unsupported colour is not a successful measurement.

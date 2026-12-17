@@ -1,0 +1,124 @@
+{
+  "case": "mothglass",
+  "review_date": "2026-12-17",
+  "authoring_model": "gpt-6.3-astra",
+  "reasoning_effort": "persistent",
+  "proof_sha256": "5ca9769ef92eafece0aef579a1e775e9ae7e06728c57c157f94c7c051eeb9b9b",
+  "paired_sha256": "a7cc64937bfbe4959dfe5b189f6174bb44e67fefd3293ee9353d47540a4fc689",
+  "reviewed_sheets": true,
+  "review_type": "Agent inspection of the decoded eight-frame sheet and the three-way comparison, with 30 additional close views of the two interfaces and nine views of the spark and moth. Not human or real-time playback.",
+  "close_views": [
+    0,
+    1,
+    2,
+    28,
+    29,
+    30,
+    31,
+    32,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    238,
+    239
+  ],
+  "spark_views": "F60, F120 and F180 of the two declared materials and the reverse control.",
+  "observation": "The two cyan edges cross the gold and ivory strokes without gaps. The downward kink at F60 takes the spark and moth lower in the 1.50 file than in the 1.25 file. The reverse spark instead rises. All three are level at F120. In the separate drop control, the pink start sits visibly below the ivory end at that crossing.",
+  "checks": "Each declared material passes 240 frames. At 61 oblique views per side their implied ratios separate. On a swap each bend test fails 230 frames in each direction. The wrong direction fails both bends and the offset on all 238 tilted frames; the straight views and outside directions still agree. A one-frame drop at F120 gives a 10.30 px exit error.",
+  "cross_check": "A separate set of horizontal and vertical cuts through 960 decoded pictures agrees within 0.19 degrees for the inner ray and normals, 1.10 px for measured shift and 0.38 px for projected shift.",
+  "step_check": "Taking successive differences around the full 240-frame loop, the largest absolute change in signed offset error is 0.604 px for 1.50 and 0.681 px or less for 1.25. The broken join produces a 10.06 px change on the way out of F120. This is a supplementary numerical check, not a perception test.",
+  "controls": "28 isolated exposures: two matches, six contradictions and 20 unverified views. A ledger made entirely from the first straight frame cannot identify the material.",
+  "transfer": {
+    "dense": {
+      "outcome": "not verified",
+      "unreadable": 114,
+      "counts": {
+        "bend_in": 0,
+        "bend_out": 0,
+        "boundary": 1,
+        "entry": 0,
+        "exit": 0,
+        "lamp": 0,
+        "missing": 114,
+        "offset": 0,
+        "parallel": 0,
+        "phase": 0,
+        "spark": 0
+      }
+    },
+    "reverse": {
+      "outcome": "not verified",
+      "unreadable": 57,
+      "counts": {
+        "bend_in": 182,
+        "bend_out": 182,
+        "boundary": 4,
+        "entry": 0,
+        "exit": 0,
+        "lamp": 0,
+        "missing": 57,
+        "offset": 182,
+        "parallel": 0,
+        "phase": 0,
+        "spark": 0
+      }
+    }
+  },
+  "revisions": "The red end initially blended into the copper spark. The spark now has distinct ink. A binary chroma mask biased a few fitted slopes, so the outside fits now integrate local channel coverage. Early foliage crossed the border and was moved inside.",
+  "reproducibility": "A second run and paired check from an independent clean checkout of the staged inputs reproduced all four MP4s, both JPEGs and both JSON receipts byte for byte. A separate run with the edited 1.25 brief exactly reproduced haze.mp4. Each correct file also passed its standalone verify and rejected its own one-frame challenge.",
+  "limits": "Side-on synthetic geometry and calibrated ink visibility only. No real material identification, spectral calculation, hidden path reconstruction, depth inference or assessment of biological flight.",
+  "extra_full_file_replays": {
+    "method": "Apply each FFmpeg filter to the reviewed master. The brief switch uses the 1.25 file as input 1 and filter_complex. Use libx264, QP 0, veryfast, two encoder threads and the original delivery tags and time scales. CLI verify rejects all four files. Compare SHA-256 of every decoded RGB frame to the master; only F60 changes. For the switch the inserted F60 matches that exact alternate frame.",
+    "results": {
+      "brief_switch": {
+        "changed_rgb_frames": [
+          60
+        ],
+        "filter": "[0:v][1:v]overlay=0:0:enable='eq(n,60)'",
+        "reason": "FAILED: bend_in F60 (1 frames)",
+        "sha256": "acf18d2e9a026fabb2ffcc04b251e169d7d67be417366938db0f306e3134887a"
+      },
+      "duplicate_exit": {
+        "changed_rgb_frames": [
+          60
+        ],
+        "filter": "split[a][b];[b]crop=180:28:1288:612[copy];[a][copy]overlay=1288:500:enable='eq(n,60)'",
+        "reason": "FAILED: unknown: missing or duplicate emergent F60",
+        "sha256": "0cac64368de97fff7dc0a3b90928ab2b35128afa4a547c0d6968d18b10c27353"
+      },
+      "inside_erasure": {
+        "changed_rgb_frames": [
+          60
+        ],
+        "filter": "drawbox=x=966:y=587:w=2:h=9:color=black:t=fill:enable='eq(n,60)'",
+        "reason": "FAILED: unknown: interrupted middle F60",
+        "sha256": "9c8eb48d523fa0f685fae0eba534d7374c8e177d3e655e94453473c16082dd06"
+      },
+      "missing_front": {
+        "changed_rgb_frames": [
+          60
+        ],
+        "filter": "drawbox=x=804:y=420:w=29:h=36:color=black:t=fill:enable='eq(n,60)'",
+        "reason": "FAILED: unknown: missing or duplicate face F60",
+        "sha256": "f94a1720bb759500b05f9e8eb5c0c7a13d115dc70b2420d20a72edfeda8a8dae"
+      }
+    }
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "audio": null,
+  "case": "mothglass",
+  "inputs_sha256": {
+    "briefs/mothglass.json": "7ee5f43275a6e630f5a903974997c2676807a5fd5fa922b41583666b874ce64f",
+    "lab/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/__main__.py": "f5466946225d82bd4511482f36c2cf5ff5e7477949fac3b08909d8295d3dbce4",
+    "lab/cases/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/cases/mothglass.py": "e527a5fe477e9a1172d3e0119d8ecbcb691bd28a0a8252c6d7e72fe671aa7f66",
+    "lab/challenges.py": "985fe77ef3ca979aeb08181f5ad352df546f78c0befaf29b950ad13a9ad5b9ed",
+    "lab/core.py": "946692604735fc843d9a9d4ef86005c25e4cc61deaf7e3f5521c2580437672c6",
+    "lab/motion/requirements.txt": "ac5965b24e190ce78acb925a8a0aebbe0ea29fc038c5abe33bc49c4370ed08fe",
+    "lab/paint.py": "f2c45e1970571857e0aa7b0b77c6b492c9885ef2f18094b42b7c1a9a82faa11b",
+    "lab/quality.py": "cb90a19f1ccb067e00f3b43626dae296c54f15e43873354936f0969866468462",
+    "lab/scenes/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/scenes/mothglass.py": "da7049db50e8173be54067783c205cb0848c8a9596610defe0a8be34a5590357",
+    "requirements.txt": "a509c49afed3ace9d354d2661e03c151c762d6c300da77c3c3b354be6a364615",
+    "skills/mothglass/SKILL.md": "44f8e04fab9a1c288216e4a2f909d3385eb8930745aefca40e97dd92c60f8248",
+    "tools/mothglass_pair.py": "f66374e55741667b7c058f70707c6f9d440d174b3c6146622e118dd723071499"
+  },
+  "media_bytes": 2297708,
+  "media_sha256": "a2904a176dfc69eaf0a8ac77e0fcdd6085d14015e64c3fc07b761c7e49f14737",
+  "negative_control": {
+    "mutation": "drop only the emergent stripe by 10 px at the second straight view",
+    "reason": "exit F120 (1 frames)",
+    "rejected": true
+  },
+  "picture": {
+    "adjacent_crc_matches": 0,
+    "contact_sheet_frames": [
+      0,
+      30,
+      60,
+      90,
+      120,
+      150,
+      180,
+      239
+    ],
+    "frames_tested": 240,
+    "measurements": {
+      "frames": 240,
+      "index_ratio": 1.5,
+      "limits": {
+        "contacts_px": [
+          0.85,
+          1.5
+        ],
+        "offset_px": [
+          0.85,
+          1.5
+        ],
+        "parallel_deg": [
+          0.12,
+          0.22
+        ],
+        "tangent_residual": [
+          0.004,
+          0.007
+        ]
+      },
+      "max_bend_in_error": 0.0012404144357107683,
+      "max_bend_out_error": 0.0013718432826918259,
+      "max_entry_error_px": 0.25250902015317045,
+      "max_exit_error_px": 0.5279900733298735,
+      "max_face_length_px_error": 2.0234699595075654,
+      "max_normal_difference_deg": 0.015531828206724718,
+      "max_offset_error_px": 0.44395310492096485,
+      "max_parallel_error_deg": 0.06801639849485695,
+      "max_phase_error_deg": 0.039159354628712784,
+      "max_registration_px": 0.45306606567175306,
+      "max_skew_px": 0.921472761132208,
+      "max_spark_error_px": 0.45745484809185655,
+      "max_thickness_px_error": 0.7900586952724211,
+      "max_tile_centre_px": 1.0098590328207786,
+      "off_axis_ratio_range": [
+        1.497451503420851,
+        1.5023444334590863
+      ],
+      "opencv": "4.13.0",
+      "package": "opencv-python-headless 4.13.0.92",
+      "samples": [
+        {
+          "frame": 0,
+          "front_deg": -0.002524665574679017,
+          "middle_deg": 0.0,
+          "observed_px": -0.04628093682726066,
+          "predicted_px": 0.006175992638113217
+        },
+        {
+          "frame": 30,
+          "front_deg": 25.462785726747683,
+          "middle_deg": 8.808773613510931,
+          "observed_px": 55.98206774660536,
+          "predicted_px": 56.18804257273875
+        },
+        {
+          "frame": 60,
+          "front_deg": 36.003241319428206,
+          "middle_deg": 12.953331871299744,
+          "observed_px": 85.58811021158209,
+          "predicted_px": 85.51922942009233
+        },
+        {
+          "frame": 90,
+          "front_deg": 25.464281226902727,
+          "middle_deg": 8.80100588049616,
+          "observed_px": 55.83126911163051,
+          "predicted_px": 56.190994787133235
+        },
+        {
+          "frame": 120,
+          "front_deg": -0.005550439152825178,
+          "middle_deg": 0.0,
+          "observed_px": 0.07849071889895427,
+          "predicted_px": -0.0019823415945832397
+        },
+        {
+          "frame": 150,
+          "front_deg": -25.46635103853509,
+          "middle_deg": -8.805068999295358,
+          "observed_px": -56.02992353586297,
+          "predicted_px": -56.17025723327451
+        },
+        {
+          "frame": 180,
+          "front_deg": -36.00720466122813,
+          "middle_deg": -12.955322566460534,
+          "observed_px": -85.41950922724493,
+          "predicted_px": -85.50788661395428
+        },
+        {
+          "frame": 239,
+          "front_deg": -0.9425908908307767,
+          "middle_deg": -0.3331303548503665,
+          "observed_px": -1.968153002196268,
+          "predicted_px": -1.9165594144222096
+        }
+      ],
+      "strips": 1200,
+      "tilts_at_least_25_deg_positive_negative": [
+        61,
+        61
+      ]
+    }
+  },
+  "schema": 1,
+  "sheet_sha256": "65e1538cf99b39acb25312dda8a9cdbeb56f9d5b7cc8593b4e1208c17247768b",
+  "streams": {
+    "audio": null,
+    "color": "BT.709 limited",
+    "exact_pts": 240,
+    "fps": 60,
+    "frames": 240,
+    "height": 1080,
+    "sar": "1:1",
+    "seconds": 4.0,
+    "start_pts": 0,
+    "video": "H.264 yuv420p",
+    "width": 1920
+  },
+  "toolchain": {
+    "ffmpeg": "7.1.6-0+deb13u1",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "python": "3.12.16"
+  }
+}

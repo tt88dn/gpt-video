@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| A painted ray crosses a turning clear tile in a tabletop light show | Recover both parallel faces of the tile and all three visible ray segments separately. Check entry, exit and signed sideways displacement under a declared index ratio. Include a second legitimate material with a different bend. | The outgoing ray stays parallel to the incoming one and meets the right point at normal incidence, yet slides the wrong way as the tile turns. Hidden boundaries or only a straight-on view cannot establish a material. |
+| Two lanterns slide inwards on opposite arms of a spinning tabletop carousel | Recover the hub, both radii and the unwrapped arm angle independently. Test signed angular steps against a declared free-spin model with fixed hub inertia and equal point masses. Include a deliberately motor-driven constant-speed version with its own brief. | Constant speed can preserve all lantern radii, the total angle and the first and last poses while missing the speed-up as the lanterns tuck in. A missing lantern, aliased angle or unknown drive must block a verdict. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.
