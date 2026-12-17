@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| Two lantern-shaped reservoirs pass a string of luminous drops through open air | Segment both liquid interiors by visible area, count the separate drops between their lips and follow release through landing. Compare a slow fall and a declared faster one. | A lower vessel that fills at release instead of landing can match both final levels and every visible drop path. The extra liquid only appears when material in flight is counted. A clipped or merged drop cannot settle the inventory. |
+| A silver shuttle loops around two fixed enamel buttons before returning home | Read the moving tip and both buttons in every exposure. Record directed crossings of two separate outward rays. Cancel adjacent inverse crossings and compare the remaining ordered pattern. Test both an interleaved route and a declared undo route. | One clockwise and one counterclockwise visit around each button give zero net turns in both versions. Undoing each loop immediately need not trace the same route as interleaving them. A hidden tip, a near hit on a pin or an ambiguous crossing cannot settle the pattern. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.

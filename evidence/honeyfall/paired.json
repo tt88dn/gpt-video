@@ -1,0 +1,857 @@
+{
+  "case": "honeyfall",
+  "comparison_sha256": "f6d7099b8fe1cf6d16981555b306722d860b23d20e536f2d236a6094188dcd2f",
+  "crf24": {
+    "fast": {
+      "errors": {},
+      "outcome": "unknown: donor F109 (count: 2)",
+      "sha256": "53ccbbc54b45f6f9e88a917460a48c4c8dced12cd5aaed767d267b90744d5582",
+      "unknown": {
+        "air": [
+          [
+            65,
+            65
+          ],
+          [
+            142,
+            142
+          ],
+          [
+            219,
+            219
+          ]
+        ],
+        "donor": [
+          [
+            109,
+            109
+          ],
+          [
+            246,
+            246
+          ]
+        ],
+        "receiver": [
+          [
+            210,
+            224
+          ]
+        ],
+        "track": [
+          [
+            65,
+            65
+          ],
+          [
+            142,
+            142
+          ],
+          [
+            219,
+            219
+          ]
+        ]
+      }
+    },
+    "normal": {
+      "errors": {},
+      "outcome": "unknown: donor F231 (count: 1)",
+      "sha256": "84673c70e5e0cd43e066a743fd498c45891071d8722f75ae2b7339b330086fb3",
+      "unknown": {
+        "air": [
+          [
+            216,
+            216
+          ]
+        ],
+        "donor": [
+          [
+            231,
+            231
+          ]
+        ],
+        "receiver": [
+          [
+            85,
+            85
+          ],
+          [
+            166,
+            249
+          ]
+        ],
+        "track": [
+          [
+            216,
+            216
+          ]
+        ]
+      }
+    }
+  },
+  "deliveries": {
+    "early": {
+      "bytes": 17177293,
+      "errors": {
+        "inventory_px2": [
+          [
+            20,
+            263
+          ]
+        ],
+        "landing_px2": [
+          [
+            20,
+            20
+          ],
+          [
+            41,
+            41
+          ],
+          [
+            63,
+            63
+          ],
+          [
+            68,
+            68
+          ],
+          [
+            89,
+            89
+          ],
+          [
+            94,
+            94
+          ],
+          [
+            111,
+            111
+          ],
+          [
+            118,
+            118
+          ],
+          [
+            141,
+            142
+          ],
+          [
+            166,
+            166
+          ],
+          [
+            170,
+            170
+          ],
+          [
+            189,
+            189
+          ],
+          [
+            193,
+            193
+          ],
+          [
+            216,
+            216
+          ],
+          [
+            218,
+            218
+          ],
+          [
+            241,
+            241
+          ],
+          [
+            264,
+            264
+          ]
+        ],
+        "receiver_px2": [
+          [
+            20,
+            263
+          ]
+        ]
+      },
+      "independent_luma": {
+        "frames": 288,
+        "individual_drops": 432,
+        "inventory_over_1000_px2": [
+          [
+            20,
+            263
+          ]
+        ],
+        "max_difference_px2": {
+          "chamber": 5,
+          "drop": 123
+        },
+        "tank_reads": 576
+      },
+      "ledger_px2": {
+        "0": {
+          "donor": 110400,
+          "drops": [],
+          "receiver": 17600,
+          "total": 128000
+        },
+        "287": {
+          "donor": 16800,
+          "drops": [],
+          "receiver": 111200,
+          "total": 128000
+        },
+        "65": {
+          "donor": 79200,
+          "drops": [
+            15197,
+            5570,
+            10381
+          ],
+          "receiver": 48799,
+          "total": 159147
+        },
+        "68": {
+          "donor": 79202,
+          "drops": [
+            15205,
+            5580
+          ],
+          "receiver": 48799,
+          "total": 148786
+        },
+        "88": {
+          "donor": 79199,
+          "drops": [
+            15183,
+            5585
+          ],
+          "receiver": 48798,
+          "total": 148765
+        },
+        "89": {
+          "donor": 79199,
+          "drops": [
+            15188
+          ],
+          "receiver": 48800,
+          "total": 143187
+        },
+        "90": {
+          "donor": 79199,
+          "drops": [
+            15186
+          ],
+          "receiver": 48800,
+          "total": 143185
+        }
+      },
+      "observed_drop_frames": 432,
+      "outcome": "inventory_px2 F20 (count: 244)",
+      "releases_landings_rows": [
+        [
+          20,
+          68,
+          26
+        ],
+        [
+          41,
+          89,
+          14
+        ],
+        [
+          63,
+          111,
+          38
+        ],
+        [
+          94,
+          142,
+          14
+        ],
+        [
+          118,
+          166,
+          38
+        ],
+        [
+          141,
+          189,
+          26
+        ],
+        [
+          170,
+          218,
+          38
+        ],
+        [
+          193,
+          241,
+          26
+        ],
+        [
+          216,
+          264,
+          14
+        ]
+      ],
+      "sha256": "4698c9bb86c571461396fdfee109518d0e646f9fe3c5f34a26f949a35c04d29e",
+      "worst": {
+        "donor_px2": {
+          "frame": 279,
+          "value": 5
+        },
+        "inventory_px2": {
+          "frame": 67,
+          "value": 31164
+        },
+        "landing_px2": {
+          "frame": 63,
+          "value": 15200
+        },
+        "path_px": {
+          "frame": 52,
+          "value": 0.7475125470944627
+        },
+        "receiver_px2": {
+          "frame": 63,
+          "value": 31200
+        },
+        "release_px2": {
+          "frame": 94,
+          "value": 20
+        }
+      }
+    },
+    "fast": {
+      "bytes": 2820533,
+      "errors": {},
+      "independent_luma": {
+        "frames": 288,
+        "individual_drops": 288,
+        "inventory_over_1000_px2": [],
+        "max_difference_px2": {
+          "chamber": 5,
+          "drop": 118
+        },
+        "tank_reads": 576
+      },
+      "ledger_px2": {
+        "0": {
+          "donor": 110400,
+          "drops": [],
+          "receiver": 17600,
+          "total": 128000
+        },
+        "287": {
+          "donor": 16801,
+          "drops": [],
+          "receiver": 111200,
+          "total": 128001
+        },
+        "65": {
+          "donor": 79201,
+          "drops": [
+            15190,
+            5569
+          ],
+          "receiver": 28000,
+          "total": 127960
+        },
+        "68": {
+          "donor": 79202,
+          "drops": [
+            15193,
+            5576
+          ],
+          "receiver": 28002,
+          "total": 127973
+        },
+        "88": {
+          "donor": 79201,
+          "drops": [
+            15185
+          ],
+          "receiver": 33597,
+          "total": 127983
+        },
+        "89": {
+          "donor": 79200,
+          "drops": [
+            15186
+          ],
+          "receiver": 33599,
+          "total": 127985
+        },
+        "90": {
+          "donor": 79200,
+          "drops": [
+            15186
+          ],
+          "receiver": 33597,
+          "total": 127983
+        }
+      },
+      "observed_drop_frames": 288,
+      "outcome": "pass",
+      "releases_landings_rows": [
+        [
+          20,
+          52,
+          26
+        ],
+        [
+          41,
+          73,
+          14
+        ],
+        [
+          63,
+          95,
+          38
+        ],
+        [
+          94,
+          126,
+          14
+        ],
+        [
+          118,
+          150,
+          38
+        ],
+        [
+          141,
+          173,
+          26
+        ],
+        [
+          170,
+          202,
+          38
+        ],
+        [
+          193,
+          225,
+          26
+        ],
+        [
+          216,
+          248,
+          14
+        ]
+      ],
+      "sha256": "01d749ff65496bf83497ab7434a40244503eb151ccb5bd78247a66ff68868a1a",
+      "worst": {
+        "donor_px2": {
+          "frame": 230,
+          "value": 5
+        },
+        "inventory_px2": {
+          "frame": 49,
+          "value": 57
+        },
+        "landing_px2": {
+          "frame": 126,
+          "value": 26
+        },
+        "path_px": {
+          "frame": 47,
+          "value": 0.7273272807957947
+        },
+        "receiver_px2": {
+          "frame": 87,
+          "value": 5
+        },
+        "release_px2": {
+          "frame": 94,
+          "value": 18
+        }
+      }
+    },
+    "miss": {
+      "bytes": 17089670,
+      "errors": {
+        "inventory_px2": [
+          [
+            89,
+            89
+          ]
+        ],
+        "landing_px2": [
+          [
+            89,
+            90
+          ]
+        ],
+        "receiver_px2": [
+          [
+            89,
+            89
+          ]
+        ]
+      },
+      "independent_luma": {
+        "frames": 288,
+        "individual_drops": 432,
+        "inventory_over_1000_px2": [
+          [
+            89,
+            89
+          ]
+        ],
+        "max_difference_px2": {
+          "chamber": 5,
+          "drop": 123
+        },
+        "tank_reads": 576
+      },
+      "ledger_px2": {
+        "0": {
+          "donor": 110400,
+          "drops": [],
+          "receiver": 17600,
+          "total": 128000
+        },
+        "287": {
+          "donor": 16800,
+          "drops": [],
+          "receiver": 111200,
+          "total": 128000
+        },
+        "65": {
+          "donor": 79200,
+          "drops": [
+            15197,
+            5570,
+            10381
+          ],
+          "receiver": 17599,
+          "total": 127947
+        },
+        "68": {
+          "donor": 79202,
+          "drops": [
+            15205,
+            5580
+          ],
+          "receiver": 27999,
+          "total": 127986
+        },
+        "88": {
+          "donor": 79199,
+          "drops": [
+            15183,
+            5585
+          ],
+          "receiver": 27999,
+          "total": 127966
+        },
+        "89": {
+          "donor": 79199,
+          "drops": [
+            15188
+          ],
+          "receiver": 27999,
+          "total": 122386
+        },
+        "90": {
+          "donor": 79199,
+          "drops": [
+            15186
+          ],
+          "receiver": 33597,
+          "total": 127982
+        }
+      },
+      "observed_drop_frames": 432,
+      "outcome": "inventory_px2 F89 (count: 1)",
+      "releases_landings_rows": [
+        [
+          20,
+          68,
+          26
+        ],
+        [
+          41,
+          89,
+          14
+        ],
+        [
+          63,
+          111,
+          38
+        ],
+        [
+          94,
+          142,
+          14
+        ],
+        [
+          118,
+          166,
+          38
+        ],
+        [
+          141,
+          189,
+          26
+        ],
+        [
+          170,
+          218,
+          38
+        ],
+        [
+          193,
+          241,
+          26
+        ],
+        [
+          216,
+          264,
+          14
+        ]
+      ],
+      "sha256": "f189be8fd5b04b57bfef9f406e24dbdcc427a7363bbe84657a2d6affcaa69902",
+      "worst": {
+        "donor_px2": {
+          "frame": 279,
+          "value": 5
+        },
+        "inventory_px2": {
+          "frame": 89,
+          "value": 5614
+        },
+        "landing_px2": {
+          "frame": 90,
+          "value": 5598
+        },
+        "path_px": {
+          "frame": 52,
+          "value": 0.7475125470944627
+        },
+        "receiver_px2": {
+          "frame": 89,
+          "value": 5601
+        },
+        "release_px2": {
+          "frame": 94,
+          "value": 20
+        }
+      }
+    },
+    "normal": {
+      "bytes": 2825514,
+      "errors": {},
+      "independent_luma": {
+        "frames": 288,
+        "individual_drops": 432,
+        "inventory_over_1000_px2": [],
+        "max_difference_px2": {
+          "chamber": 5,
+          "drop": 123
+        },
+        "tank_reads": 576
+      },
+      "ledger_px2": {
+        "0": {
+          "donor": 110400,
+          "drops": [],
+          "receiver": 17600,
+          "total": 128000
+        },
+        "287": {
+          "donor": 16800,
+          "drops": [],
+          "receiver": 111200,
+          "total": 128000
+        },
+        "65": {
+          "donor": 79200,
+          "drops": [
+            15197,
+            5570,
+            10381
+          ],
+          "receiver": 17599,
+          "total": 127947
+        },
+        "68": {
+          "donor": 79202,
+          "drops": [
+            15205,
+            5580
+          ],
+          "receiver": 27999,
+          "total": 127986
+        },
+        "88": {
+          "donor": 79199,
+          "drops": [
+            15183,
+            5585
+          ],
+          "receiver": 27999,
+          "total": 127966
+        },
+        "89": {
+          "donor": 79199,
+          "drops": [
+            15188
+          ],
+          "receiver": 33598,
+          "total": 127985
+        },
+        "90": {
+          "donor": 79199,
+          "drops": [
+            15186
+          ],
+          "receiver": 33597,
+          "total": 127982
+        }
+      },
+      "observed_drop_frames": 432,
+      "outcome": "pass",
+      "releases_landings_rows": [
+        [
+          20,
+          68,
+          26
+        ],
+        [
+          41,
+          89,
+          14
+        ],
+        [
+          63,
+          111,
+          38
+        ],
+        [
+          94,
+          142,
+          14
+        ],
+        [
+          118,
+          166,
+          38
+        ],
+        [
+          141,
+          189,
+          26
+        ],
+        [
+          170,
+          218,
+          38
+        ],
+        [
+          193,
+          241,
+          26
+        ],
+        [
+          216,
+          264,
+          14
+        ]
+      ],
+      "sha256": "ab48afa3add91cd1321be4b0204edb00406eb2aa4febf375d526baea738a84b4",
+      "worst": {
+        "donor_px2": {
+          "frame": 279,
+          "value": 5
+        },
+        "inventory_px2": {
+          "frame": 216,
+          "value": 73
+        },
+        "landing_px2": {
+          "frame": 189,
+          "value": 24
+        },
+        "path_px": {
+          "frame": 52,
+          "value": 0.7475125470944627
+        },
+        "receiver_px2": {
+          "frame": 53,
+          "value": 4
+        },
+        "release_px2": {
+          "frame": 94,
+          "value": 20
+        }
+      }
+    }
+  },
+  "endpoint_rgb_sha256": [
+    "cb6b8aef540feb8ddf11d73775da43214a10b8ed9bee0719498ff1416377de57",
+    "47f220503e3f04bc0831a141b541b8736c5a9d37d0d9f1102de83c3cbe698f0d"
+  ],
+  "isolated": {
+    "frame": 65,
+    "results": {
+      "balanced_wrong_tanks": "donor_px2 F65 (count: 1)",
+      "clipped": "unknown: air F65 (count: 1)",
+      "cover_large_centre": "unknown: air F65 (count: 1)",
+      "cover_lower_glass": "unknown: receiver F65 (count: 1)",
+      "cover_lower_liquid": "unknown: receiver F65 (count: 1)",
+      "cover_lower_mouth": "unknown: lips F65 (count: 1)",
+      "cover_medium_edge": "unknown: air F65 (count: 1)",
+      "cover_small_centre": "unknown: air F65 (count: 1)",
+      "cover_upper_glass": "unknown: donor F65 (count: 1)",
+      "cover_upper_liquid": "unknown: donor F65 (count: 1)",
+      "cover_upper_mouth": "unknown: lips F65 (count: 1)",
+      "cover_whole_small": "unknown: track F65 (count: 1)",
+      "drift": "path_px F65 (count: 1)",
+      "duplicate_size": "unknown: air F65 (count: 1)",
+      "loose_white_glint": "pass",
+      "merged": "unknown: air F65 (count: 1)",
+      "one_row_lost": "inventory_px2 F65 (count: 1)",
+      "original": "pass",
+      "size_order_swap": "path_px F65 (count: 1)",
+      "unclassified_orange": "unknown: air F65 (count: 1)",
+      "wrong_size": "unknown: air F65 (count: 1)"
+    },
+    "sha256": "9873e9b39f082e035de0afe1ad341f83f087c51d691751c48584de45ee57f160"
+  },
+  "proof_sha256": "57fd762a95aee09982fccc2e2479ae44a0e38eebeeca0d4b347bbb70ae9ef368",
+  "rechecked": {
+    "early": "inventory_px2 F20 (count: 244)",
+    "fast": "pass",
+    "fast_as_normal": "duration F20 (count: 9)",
+    "miss": "inventory_px2 F89 (count: 1)",
+    "normal_as_fast": "duration F20 (count: 9)"
+  },
+  "substitutions": {
+    "early": {
+      "changed_rgb_frames": [
+        [
+          20,
+          263
+        ]
+      ],
+      "identical_drop_observations": 432,
+      "identical_outside_receiver": 288
+    },
+    "miss": {
+      "changed_rgb_frames": [
+        [
+          89,
+          89
+        ]
+      ],
+      "identical_drop_observations": 432,
+      "identical_outside_receiver": 288
+    }
+  }
+}

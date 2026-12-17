@@ -1,0 +1,46 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "honeyfall",
+  "close_views": "For every release a and arrival z, inspect the upper window and outlet at a-1 and a and the inlet and lower window at z-1 and z. Repeat for both clocks.",
+  "controls": "Crediting the receiver before landing changes precisely F20 through F263. Delaying the second arrival changes only F89. Both preserve all 288 outside-window RGB hashes and 432 measured drop observations. Interchanging the 32- and 48-frame briefs rejects all nine durations in both directions.",
+  "decoded_occlusions": [
+    {
+      "file": "honeyfall.mp4",
+      "results_sha256": "cc27df5417ab4282b137cc1be3cfbb8debb0c86e0a3e3c0cc584d8d92e061aa7",
+      "sha256": "ab48afa3add91cd1321be4b0204edb00406eb2aa4febf375d526baea738a84b4",
+      "total_unknown": 1584,
+      "unknown": {
+        "donor": 288,
+        "drop": 432,
+        "inlet": 288,
+        "outlet": 288,
+        "receiver": 288
+      }
+    },
+    {
+      "file": "fast.mp4",
+      "results_sha256": "4ffe2849af29e12d4e308a65181a849b39d5cd3dba736a9ac2f90a09667594f1",
+      "sha256": "01d749ff65496bf83497ab7434a40244503eb151ccb5bd78247a66ff68868a1a",
+      "total_unknown": 1440,
+      "unknown": {
+        "donor": 288,
+        "drop": 288,
+        "inlet": 288,
+        "outlet": 288,
+        "receiver": 288
+      }
+    }
+  ],
+  "independent": "A luma pass checks 2304 chamber readings and 1584 individual drops over the four files. The maximum differences from RGB are 5 and 123 square pixels, respectively. It confirms both large error intervals without granting approval.",
+  "observation": "Three unequal pearls are visible at F65. The largest is just below the top mouth. The medium one is almost at the lower mouth. In the first flight the bottom level rises at F68. In the faster one this happens at F52. Both lips are still visible in the contact views. The tiny white stars stay outside the measured pearls.",
+  "paired_sha256": "f4c789d995c814f88cb35ab8ae303e6a6a6f1340abdde6fd2f1ae84ca6498bf7",
+  "proof_sha256": "57fd762a95aee09982fccc2e2479ae44a0e38eebeeca0d4b347bbb70ae9ef368",
+  "reasoning_effort": "persistent",
+  "reproduced": "A fresh source checkout reproduced four MP4s, two JPEGs and both proof and paired JSON files byte for byte on this host.",
+  "review_date": "2026-12-17",
+  "review_type": "Agent inspection of the nine decoded stills, 36 close views on each of the two flights and the matched F65/F89 comparisons. Not real-time playback or a human viewing study.",
+  "reviewed_sheets": true,
+  "revision": "An initial broad colour key lost part of the rippling surface and admitted reflected dial marks. The final chamber and flight keys are separate. The flight reader checks the red-to-blue difference, rim, interior and size. The first comparison used a superscript missing from the default font. The replacement spells out square pixels and was regenerated and inspected.",
+  "scope": "This short silent illustration checks visible projected area, timing and the shape of a fixed flight. It does not infer physical volume, hidden flow, motion between samples or the accuracy of the ornamental moths.",
+  "transfer": "A second x264 veryfast CRF 24 pass lost required evidence on 85 frames of the 48-frame flight and 19 of the faster one. Both are unknown."
+}

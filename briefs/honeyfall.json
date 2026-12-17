@@ -1,0 +1,13 @@
+{
+  "id": "honeyfall",
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "frames": 288,
+  "audio": false,
+  "view": "front",
+  "flight_frames": 48,
+  "release_frames": [20, 41, 63, 94, 118, 141, 170, 193, 216],
+  "drop_rows": [26, 14, 38, 14, 38, 26, 38, 26, 14],
+  "initial_rows": [276, 44]
+}

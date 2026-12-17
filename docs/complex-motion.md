@@ -1172,3 +1172,52 @@ An extra x264 veryfast CRF 24 encode makes at least one required observation unr
 [OpenCV component statistics, fitted ellipses and line fitting](https://docs.opencv.org/4.13.0/d3/dc0/group__imgproc__shape.html) are in the decoded verification path. [SciPy component labelling](https://docs.scipy.org/doc/scipy-1.17.0/reference/generated/scipy.ndimage.label.html) ([BSD-3-Clause](https://github.com/scipy/scipy/blob/v1.17.0/LICENSE.txt)) can count marks but does not itself check the straight inlay or fit the circular faces. Tested with [opencv-python-headless 4.13.0.92](https://pypi.org/project/opencv-python-headless/4.13.0.92/) ([OpenCV 4.13.0, Apache-2.0](https://github.com/opencv/opencv/blob/4.13.0/LICENSE); MIT packaging scripts, separate third-party terms including FFmpeg). No wheels, weights or external art are redistributed.
 
 Run `python -m lab run sunlatch`, `python -m lab verify sunlatch`, `python -m lab challenge sunlatch` and `python -m tools.sunlatch_pair`. Compare `switch.mp4`, `lag.mp4` and `bolt.mp4` under `build/sunlatch/`. The method checks visible, sampled geometry on this fixed palette and view. It does not infer events between exposures, gas flow, actual mechanism behaviour, greenhouse safety or the quality of an entire film.
+
+## Honeyfall: what is still in the air?
+
+[Skill](../skills/honeyfall/SKILL.md) · [Two lamps at the same instant](../evidence/honeyfall/comparison.jpg) · [Decoded profile](../lab/cases/honeyfall.py) · [Control results](../evidence/honeyfall/paired.json)
+
+At F65 the top lamp has already given up three portions. The bottom lamp should show **none of that increase**. The three pearls between the mouths still contain it. In the altered file the lower lamp is 31,200 square pixels fuller at this instant. Compare their opening and closing pictures instead and the two files are indistinguishable.
+
+### Account for unequal portions
+
+1. Read the two 400 × 320 windows separately. Require one bottom-connected amber area per window, with 400 uninterrupted columns, a continuous rippling surface and exposed blue glass above. Measure the area of each component, not the level at a convenient point. Reject cuts, holes and unsupported colours. Allow up to six stray non-glass pixels outside the two-row surface fringe.
+2. Check both mint lips. Between them, find connected amber components in the central 292 × 640 lane. Ignore colour flecks up to 16 pixels, not arbitrary small objects. A detached white star is not amber. Require a unique size, a complete near-circular rim and a bright interior. Count the pixels enclosed by each observed contour, including its reflections. Do **not** use a fitted circle as replacement material behind a cover.
+3. The three classes are 5,600, 10,400 and 15,200 px². Allow less than 75 px² deviation to identify a class. At most one of each class can be in flight. Read contiguous runs by size. Check a departure under the top lip and a last observation just above the lower lip. The first absent exposure after that is the arrival. A missing middle picture is not two successful trips. Grade the nine release cues, their order, duration and curved paths separately. The analytic path is evaluated on each **measured** clock; it does not locate missing pearls.
+4. Add both measured lamp areas and the actual contour areas in every complete picture. The budget is 128,000 px². Compare each lamp's change with the measured area that just appeared or disappeared. Check both running balances against the nominal portions of the observed trips as well. This catches mistakes that cancel in the total. If a track is unresolved, block the result; never balance the books with an expected but unseen pearl.
+
+| Absolute residual | Pass below | Fail above | Worst in the original |
+|---|---:|---:|---:|
+| Both lamps plus flight, px² | 155 | 255 | 73 |
+| Individual lamp, px² | 24 | 60 | 5 |
+| Change at release or arrival, px² | 80 | 140 | 24 |
+| Position of an individual centre, px | 1.10 | 1.80 | 0.748 |
+
+Values from the first boundary through the second, including both ends, are **unknown**. The limits apply to these colours, windows, sizes and camera. They leave room for the decoded boundary error while blocking even one missing 400-pixel row. The flight duration is exact, not a range.
+
+### What the controls separate
+
+| Delivered pictures | What is preserved | Result |
+|---|---|---|
+| Original, 48 airborne pictures per pearl | Nine trips and 432 separate observations | Pass. The first landing is F68. |
+| Faster, 32 per pearl | Same releases, portions and endpoints of each arc | Pass under its declared brief. First landing F52. Swapping briefs rejects all nine durations both ways. |
+| Credit on release, not arrival | All 288 RGB hashes outside the receiving window, including every drop. Both full endpoint hashes. | Extra inventory F20–263. The largest excess is 31,164 px² at F67. |
+| Borrow the previous receiver at F89 | Other 287 RGB pictures and the entire flight | Missing 5,614 px² at F89. The landing check flags F89 and the catch-up at F90. |
+
+[The paired runner](../tools/honeyfall_pair.py) checks all four files again in native luma. Counting bright pixels in each window and in vertically separated runs is independent of the RGB colour key and ellipse fitting. The two reads agree on the size classes of all 1,584 individual observations. Chamber counts differ by at most 5 px², drop areas by at most 123 px². This coarser cross-check finds the same two large defects at a 1,000 px² threshold. It is not a substitute for the stricter gate.
+
+An additional 21-picture H.264 strip changes F65 one property at a time. Two pictures pass, including a loose white glint. A missing row, a shifted pearl, two exchanged sizes and two compensating lamp errors are rejected. The last two preserve the total. Fifteen views are unknown, including merged drops, clips and covered mouths. The [tests](../tests/test_honeyfall.py) also remove each of the 720 individual observations of the two **analytical** flights in turn. All 720 absences block approval. These are not 720 separate encoded deliveries.
+
+The [review](../evidence/honeyfall/review.json) records a separate visibility sweep on the **decoded RGB** of the two valid files. All 3,024 individual occlusions return unknown. To reproduce it, read both files with `frames` in the paired runner. Keep the original profile observations. In each picture, apply one black rectangle to a fresh copy and replace only that row with `measure` before calling `outcome`:
+
+- Visit airborne drops in top-to-bottom order. For each, centre a square at the rounded measured centre. Use half-width `ceil(sqrt(400 * size / pi)) + 4`, including both ends. This yields 432 and 288 separate trials.
+- Then test 12 × 6 px blocks at these top left coordinates, one per trial: outlet (517,632), inlet (517,1282), donor (544,525), receiver (544,1670). This adds 1,152 trials per file.
+- For the per-file digest, concatenate UTF-8 lines in frame and test order: `frame label x y width height outcome`, single spaces, LF after every line. The airborne label is `drop`. The sweep modifies pixels in memory, not 3,024 re-encoded files.
+
+A second x264 veryfast CRF 24 encode loses direct observations on 85 frames in the original and 19 in the fast version. Neither copy is approved. Lost detail is not evidence of wrong timing.
+
+### Method and scope
+
+[OpenCV component statistics, external contours and ellipse fitting](https://docs.opencv.org/4.13.0/d3/dc0/group__imgproc__shape.html) are in the normal decoded path. [SciPy labelling](https://docs.scipy.org/doc/scipy-1.17.0/reference/generated/scipy.ndimage.label.html) ([BSD-3-Clause](https://github.com/scipy/scipy/blob/v1.17.0/LICENSE.txt)) could identify connected regions but does not itself fit a rim or extract its exterior. Tested with [opencv-python-headless 4.13.0.92](https://pypi.org/project/opencv-python-headless/4.13.0.92/) and [OpenCV 4.13.0, Apache-2.0](https://github.com/opencv/opencv/blob/4.13.0/LICENSE). The packaging scripts are MIT; additional components such as FFmpeg have separate terms. No wheels, weights, fonts or third-party artwork are distributed here.
+
+Run `python -m lab run honeyfall`, `python -m lab verify honeyfall`, `python -m lab challenge honeyfall` and `python -m tools.honeyfall_pair`. Inspect `early.mp4`, `miss.mp4` and `fast.mp4` in `build/honeyfall/`. Only the two illustrated windows, mouth bands and central flight lane are graded. The ornamental moths and foliage are not tracked. This is an area convention for discrete exposures, not a model of liquids, real volume, forces or hidden motion.
