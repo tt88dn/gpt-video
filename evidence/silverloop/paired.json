@@ -1,0 +1,907 @@
+{
+  "case": "silverloop",
+  "comparison_sha256": "2df0c8974fc32d11541aa4693c5e409eed43f44be2fda7e65ae2265b674c3565",
+  "crf24": {
+    "original": {
+      "missing": {
+        "jade": [],
+        "rose": [],
+        "tip": [
+          5,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          23,
+          25,
+          27,
+          28,
+          29,
+          30,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          57,
+          62,
+          63,
+          65,
+          66,
+          67,
+          68,
+          72,
+          74,
+          78,
+          81,
+          82,
+          83,
+          85,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          99,
+          100,
+          101,
+          102,
+          104,
+          106,
+          107,
+          108,
+          110,
+          111,
+          112,
+          113,
+          115,
+          117,
+          118,
+          119,
+          123,
+          124,
+          125,
+          127,
+          128,
+          129,
+          131,
+          134,
+          135,
+          136,
+          137,
+          138,
+          141,
+          142,
+          143,
+          144,
+          146,
+          148,
+          149,
+          150,
+          151,
+          155,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          189,
+          192,
+          194,
+          197,
+          198,
+          199,
+          200,
+          201,
+          202,
+          203,
+          204,
+          205,
+          206,
+          211,
+          215,
+          216,
+          217,
+          218,
+          219,
+          220,
+          223,
+          224,
+          225,
+          226,
+          227,
+          228,
+          229,
+          230,
+          231,
+          232,
+          234,
+          235,
+          236,
+          239,
+          240,
+          241,
+          242,
+          244,
+          245,
+          246,
+          249,
+          255,
+          257,
+          258,
+          259,
+          262,
+          263,
+          266,
+          267,
+          268,
+          270,
+          271,
+          272,
+          273,
+          274,
+          275,
+          276,
+          277,
+          280,
+          281,
+          282,
+          287,
+          288,
+          292
+        ]
+      },
+      "outcome": "unknown: tip F5",
+      "sha256": "b8691823a346a7694602186423dc1eb9528b6f415a1f18b04035c018d7307e0a"
+    },
+    "undo": {
+      "missing": {
+        "jade": [],
+        "rose": [],
+        "tip": [
+          5,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          23,
+          25,
+          27,
+          28,
+          29,
+          30,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          57,
+          62,
+          63,
+          65,
+          66,
+          72,
+          73,
+          74,
+          77,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          91,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          102,
+          103,
+          104,
+          108,
+          109,
+          110,
+          116,
+          119,
+          120,
+          121,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          135,
+          136,
+          139,
+          140,
+          142,
+          144,
+          154,
+          155,
+          156,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186,
+          190,
+          191,
+          192,
+          193,
+          194,
+          196,
+          197,
+          198,
+          199,
+          202,
+          216,
+          217,
+          218,
+          219,
+          220,
+          221,
+          222,
+          223,
+          224,
+          225,
+          226,
+          227,
+          228,
+          230,
+          233,
+          234,
+          235,
+          236,
+          238,
+          239,
+          241,
+          242,
+          243,
+          246,
+          248,
+          249,
+          255,
+          257,
+          258,
+          259,
+          262,
+          263,
+          266,
+          267,
+          268,
+          270,
+          271,
+          272,
+          273,
+          274,
+          275,
+          276,
+          277,
+          280,
+          281,
+          282,
+          287,
+          288,
+          292
+        ]
+      },
+      "outcome": "unknown: tip F5",
+      "sha256": "ce265a7235592d16c413d74e491beaca876cb4fcd7a0849be82e48de2b8487dd"
+    }
+  },
+  "deliveries": {
+    "exchange": {
+      "bytes": 6519419,
+      "crossings": [
+        [
+          36,
+          37,
+          36.49796,
+          "A"
+        ],
+        [
+          109,
+          110,
+          109.50053,
+          "a"
+        ],
+        [
+          182,
+          183,
+          182.5021,
+          "B"
+        ],
+        [
+          255,
+          256,
+          255.49536,
+          "b"
+        ]
+      ],
+      "cue_errors": [],
+      "decoded_sequence_sha256": "6bda379eddc822dcccafd525335465d0a01a492c7820dee5861a9f5388cd4d9b",
+      "letters": "AaBb",
+      "max_endpoint_error_px": 0.17045,
+      "max_pin_error_px": 0.39748,
+      "max_step_px": 44.13866,
+      "min_clearance_px": 339.55977,
+      "native_chroma": {
+        "centres": 879,
+        "letters": "AaBb",
+        "max_disagreement_px": 0.23132,
+        "net_turns": [
+          0,
+          0
+        ],
+        "turns_by_visit": [
+          [
+            1.000051,
+            -5.1e-05
+          ],
+          [
+            -1.000015,
+            1.5e-05
+          ],
+          [
+            -5.9e-05,
+            1.000059
+          ],
+          [
+            -3e-06,
+            -1.000033
+          ]
+        ]
+      },
+      "net_turns": [
+        0,
+        0
+      ],
+      "outcome": "pattern empty not ABab",
+      "phase_errors": [],
+      "profile": "interleave",
+      "reduced": "",
+      "sha256": "c2be3d1f08872f21276d1d224602a541812263d1fa849d59ddab82f8eb8ab098",
+      "target": "ABab",
+      "visit_count_error": false,
+      "worst_phase": {
+        "frame": 260,
+        "px": 0.64414
+      },
+      "wrong_pattern": true
+    },
+    "nested": {
+      "bytes": 8169808,
+      "crossings": [
+        [
+          36,
+          37,
+          36.49796,
+          "A"
+        ],
+        [
+          109,
+          110,
+          109.5021,
+          "B"
+        ],
+        [
+          182,
+          183,
+          182.49536,
+          "b"
+        ],
+        [
+          255,
+          256,
+          255.50053,
+          "a"
+        ]
+      ],
+      "cue_errors": [],
+      "decoded_sequence_sha256": "5c41d962947285ef27100318a75bc4ba1864f05b18ec38e1d440734df5d30fb3",
+      "letters": "ABba",
+      "max_endpoint_error_px": 0.17045,
+      "max_pin_error_px": 0.39748,
+      "max_step_px": 44.13866,
+      "min_clearance_px": 339.55977,
+      "native_chroma": {
+        "centres": 879,
+        "letters": "ABba",
+        "max_disagreement_px": 0.23132,
+        "net_turns": [
+          0,
+          0
+        ],
+        "turns_by_visit": [
+          [
+            1.000036,
+            -3.6e-05
+          ],
+          [
+            -5.9e-05,
+            1.000059
+          ],
+          [
+            7.4e-05,
+            -1.000074
+          ],
+          [
+            -1.000077,
+            4.2e-05
+          ]
+        ]
+      },
+      "net_turns": [
+        0,
+        0
+      ],
+      "outcome": "visits ABba not AaBb",
+      "phase_errors": [],
+      "profile": "undo",
+      "reduced": "",
+      "sha256": "2d50ae35efccaca069d13b50fccde4b466abd2edd9ac975d0e0e4bebaeceb435",
+      "target": "",
+      "visit_count_error": false,
+      "worst_phase": {
+        "frame": 187,
+        "px": 0.64414
+      },
+      "wrong_pattern": false
+    },
+    "original": {
+      "bytes": 1419557,
+      "crossings": [
+        [
+          36,
+          37,
+          36.49796,
+          "A"
+        ],
+        [
+          109,
+          110,
+          109.5021,
+          "B"
+        ],
+        [
+          182,
+          183,
+          182.50053,
+          "a"
+        ],
+        [
+          255,
+          256,
+          255.49536,
+          "b"
+        ]
+      ],
+      "cue_errors": [],
+      "decoded_sequence_sha256": "4c9818ec50a0a36cfb0374084c09156200f0f77d7f925f8d9d505cf8b24b50d5",
+      "letters": "ABab",
+      "max_endpoint_error_px": 0.17045,
+      "max_pin_error_px": 0.39748,
+      "max_step_px": 44.13866,
+      "min_clearance_px": 339.55977,
+      "native_chroma": {
+        "centres": 879,
+        "letters": "ABab",
+        "max_disagreement_px": 0.23132,
+        "net_turns": [
+          0,
+          0
+        ],
+        "turns_by_visit": [
+          [
+            1.000036,
+            -3.6e-05
+          ],
+          [
+            1.5e-05,
+            0.999985
+          ],
+          [
+            -1.000074,
+            7.4e-05
+          ],
+          [
+            -3e-06,
+            -1.000033
+          ]
+        ]
+      },
+      "net_turns": [
+        0,
+        0
+      ],
+      "outcome": "pass",
+      "phase_errors": [],
+      "profile": "interleave",
+      "reduced": "ABab",
+      "sha256": "276431f2e996d4757343c00a6272eabb2f4fffde5507a42f5f3e7083aabb558b",
+      "target": "ABab",
+      "visit_count_error": false,
+      "worst_phase": {
+        "frame": 260,
+        "px": 0.64414
+      },
+      "wrong_pattern": false
+    },
+    "slip": {
+      "bytes": 6177542,
+      "crossings": [
+        [
+          36,
+          37,
+          36.49796,
+          "A"
+        ],
+        [
+          109,
+          110,
+          109.5021,
+          "B"
+        ],
+        [
+          182,
+          183,
+          182.50053,
+          "a"
+        ],
+        [
+          255,
+          256,
+          255.49536,
+          "b"
+        ]
+      ],
+      "cue_errors": [],
+      "decoded_sequence_sha256": "043831bbd58a9f7523e3c87bc1628d14a906db1544b3982581252d48b9d0a780",
+      "letters": "ABab",
+      "max_endpoint_error_px": 0.17045,
+      "max_pin_error_px": 0.39748,
+      "max_step_px": 44.13866,
+      "min_clearance_px": 339.55977,
+      "native_chroma": {
+        "centres": 879,
+        "letters": "ABab",
+        "max_disagreement_px": 0.23132,
+        "net_turns": [
+          0,
+          0
+        ],
+        "turns_by_visit": [
+          [
+            1.000036,
+            -3.6e-05
+          ],
+          [
+            1.5e-05,
+            0.999985
+          ],
+          [
+            -1.000074,
+            7.4e-05
+          ],
+          [
+            -3e-06,
+            -1.000033
+          ]
+        ]
+      },
+      "net_turns": [
+        0,
+        0
+      ],
+      "outcome": "phase_errors F79 (count: 2)",
+      "phase_errors": [
+        79,
+        80
+      ],
+      "profile": "interleave",
+      "reduced": "ABab",
+      "sha256": "e9b191ee538c642364b6b12748f5a16c8042e777738a2e67cdb11983d533e298",
+      "target": "ABab",
+      "visit_count_error": false,
+      "worst_phase": {
+        "frame": 79,
+        "px": 14.35881
+      },
+      "wrong_pattern": false
+    },
+    "undo": {
+      "bytes": 1417528,
+      "crossings": [
+        [
+          36,
+          37,
+          36.49796,
+          "A"
+        ],
+        [
+          109,
+          110,
+          109.49924,
+          "a"
+        ],
+        [
+          182,
+          183,
+          182.5021,
+          "B"
+        ],
+        [
+          255,
+          256,
+          255.49536,
+          "b"
+        ]
+      ],
+      "cue_errors": [],
+      "decoded_sequence_sha256": "01aa2df43a23ad87e94d4ccaed0ad96d97aa31ffc8b072e9e1846a4b1158db4c",
+      "letters": "AaBb",
+      "max_endpoint_error_px": 0.17045,
+      "max_pin_error_px": 0.39748,
+      "max_step_px": 44.22776,
+      "min_clearance_px": 339.60264,
+      "native_chroma": {
+        "centres": 879,
+        "letters": "AaBb",
+        "max_disagreement_px": 0.263978,
+        "net_turns": [
+          0,
+          0
+        ],
+        "turns_by_visit": [
+          [
+            1.000019,
+            -1.9e-05
+          ],
+          [
+            -1.000055,
+            5.5e-05
+          ],
+          [
+            5.3e-05,
+            0.999947
+          ],
+          [
+            -4.4e-05,
+            -0.999992
+          ]
+        ]
+      },
+      "net_turns": [
+        0,
+        0
+      ],
+      "outcome": "pass",
+      "phase_errors": [],
+      "profile": "undo",
+      "reduced": "",
+      "sha256": "4aec45efed92eb94a57f5e2e6201abdaa5e7cd806feab185c1790c2df7a965c5",
+      "target": "",
+      "visit_count_error": false,
+      "worst_phase": {
+        "frame": 260,
+        "px": 0.64414
+      },
+      "wrong_pattern": false
+    }
+  },
+  "endpoint_rgb_sha256": [
+    "7d5be72ae3910b4564567d7c295a63d8ea89c9c58ddcc940b0b10f41d26c7172",
+    "3efe6297deca57f3538d872777c25b25058f7e92c9d489746dc9d44ca0072173"
+  ],
+  "isolated": {
+    "frame": 37,
+    "results": {
+      "cover_jade": "unknown: jade F37",
+      "cover_rose": "unknown: rose F37",
+      "cover_tip": "unknown: tip F37",
+      "duplicate_jade": "unknown: jade F37",
+      "duplicate_rose": "unknown: rose F37",
+      "duplicate_tip": "unknown: tip F37",
+      "exchange_pins": "unknown: jade F37",
+      "long_chord": "unknown: sampling bound F37 (count: 2)",
+      "loose_white_glint": "pass",
+      "near_cut": "unknown: uncertain ray A F37 (count: 1)",
+      "near_pin": "unknown: near button F37 (count: 1)",
+      "notch_jade": "unknown: jade F37",
+      "notch_rose": "unknown: rose F37",
+      "notch_tip": "unknown: tip F37",
+      "on_cut": "unknown: uncertain ray A F37 (count: 1)",
+      "original": "pass",
+      "radial_slip": "phase_errors F37 (count: 1)"
+    },
+    "sha256": "57c07231e04e3804d8e382c60df6f5613d5d556be5175b8e80846f4da30d4a15"
+  },
+  "permutations": {
+    "exchange": {
+      "changed_at_original_index": 146,
+      "identical_rgb_at_remapped_index": 293,
+      "same_endpoints": true,
+      "source_intervals_half_open": [
+        [
+          0,
+          73
+        ],
+        [
+          146,
+          219
+        ],
+        [
+          73,
+          146
+        ],
+        [
+          219,
+          293
+        ]
+      ]
+    },
+    "nested": {
+      "changed_at_original_index": 146,
+      "identical_rgb_at_remapped_index": 293,
+      "same_endpoints": true,
+      "source_intervals_half_open": [
+        [
+          0,
+          146
+        ],
+        [
+          219,
+          292
+        ],
+        [
+          146,
+          219
+        ],
+        [
+          292,
+          293
+        ]
+      ]
+    },
+    "slip": {
+      "changed_at_original_index": 2,
+      "identical_rgb_at_remapped_index": 293,
+      "same_endpoints": true,
+      "source_intervals_half_open": [
+        [
+          0,
+          79
+        ],
+        [
+          80,
+          81
+        ],
+        [
+          79,
+          80
+        ],
+        [
+          81,
+          293
+        ]
+      ]
+    }
+  },
+  "proof_sha256": "8c3559fa378267e27e8a3644525e674e84a48e7a8e83abd5af989ab03cea0ebc",
+  "rechecked": {
+    "exchange_under_original": "pattern empty not ABab",
+    "exchange_under_undo": "pass",
+    "nested_under_undo": "visits ABba not AaBb",
+    "original_under_undo": "pattern ABab not empty",
+    "slip": "phase_errors F79 (count: 2)",
+    "undo": "pass",
+    "undo_under_original": "pattern empty not ABab"
+  }
+}

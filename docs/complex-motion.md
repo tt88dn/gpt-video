@@ -1221,3 +1221,48 @@ A second x264 veryfast CRF 24 encode loses direct observations on 85 frames in t
 [OpenCV component statistics, external contours and ellipse fitting](https://docs.opencv.org/4.13.0/d3/dc0/group__imgproc__shape.html) are in the normal decoded path. [SciPy labelling](https://docs.scipy.org/doc/scipy-1.17.0/reference/generated/scipy.ndimage.label.html) ([BSD-3-Clause](https://github.com/scipy/scipy/blob/v1.17.0/LICENSE.txt)) could identify connected regions but does not itself fit a rim or extract its exterior. Tested with [opencv-python-headless 4.13.0.92](https://pypi.org/project/opencv-python-headless/4.13.0.92/) and [OpenCV 4.13.0, Apache-2.0](https://github.com/opencv/opencv/blob/4.13.0/LICENSE). The packaging scripts are MIT; additional components such as FFmpeg have separate terms. No wheels, weights, fonts or third-party artwork are distributed here.
 
 Run `python -m lab run honeyfall`, `python -m lab verify honeyfall`, `python -m lab challenge honeyfall` and `python -m tools.honeyfall_pair`. Inspect `early.mp4`, `miss.mp4` and `fast.mp4` in `build/honeyfall/`. Only the two illustrated windows, mouth bands and central flight lane are graded. The ornamental moths and foliage are not tracked. This is an area convention for discrete exposures, not a model of liquids, real volume, forces or hidden motion.
+
+## Silverloop: zero turns, two routes
+
+[Skill](../skills/silverloop/SKILL.md) · [Second visit and local slip](../evidence/silverloop/comparison.jpg) · [Decoded profile](../lab/cases/silverloop.py) · [Measured permutations](../evidence/silverloop/paired.json)
+
+At F110 the shuttle should be outside the jade button, heading down. In the other cut it is outside the rose button, also heading down. Both journeys start and finish at the same notch. Each visits both buttons once clockwise and once counterclockwise. Counting turns loses the distinction.
+
+### Separate three questions
+
+1. **Which route remains after undoing adjacent moves?** Measure the rose and jade pins and the gold tip independently in every picture. Draw a horizontal ray left from rose (A) and right from jade (B). Intersect successive tip chords with those rays, not with their entire supporting lines. Screen y increases down, so an upward crossing on the left and a downward one on the right are clockwise. Use upper case for clockwise and lower case for its reverse. Cancel a letter only against its immediate inverse, repeating as needed. `ABab` survives. `AaBb` and `ABba` both become empty. Do not sort the letters, or cancel across the start and end of a based path.
+2. **Which visits were requested?** Reducing a path deliberately forgets retracing. The undo brief requires `AaBb`, not just an empty result. There must be one crossing per 73-step visit. Require each chord intersection within 0.10 frame of F36.5, F109.5, F182.5 and F255.5, respectively. These fractional times refer to straight interpolation, not a subframe observation.
+3. **Did the tip keep time locally?** For each visit use the **observed** letter to choose centre and direction. From the measured midpoint rotate the radius through a fraction `3u² − 2u³` of a turn, with u the fraction of the 73 steps elapsed. Compare both coordinates of every decoded tip to this clock. Positional error below 1.5 px passes, above 2.5 px fails. The closed band between is unknown. A good clock can still trace the wrong route.
+
+The reduction adapts the directed ray method in [Bhattacharya et al., p. 8](https://www.lehigh.edu/~sub216/local-files/homotopy_caging2_0849f.pdf#page=8) to this pair of disjoint, outward-pointing cuts. It applies to the planar path of a point around fixed centres. It says nothing about material left behind, over-under crossings, knot type or a shuttle passing over a button in depth.
+
+### What makes a crossing readable?
+
+- Use full-picture colour masks. A 3 × 3 opening locates the candidate box, not the position. Recover the original component, check area, rim radii and solid interior, and fit its centre. An unreadable disc, a second distinct disc or a mismatched button identity blocks the shot. The profile is calibrated on decoded BT.709 H.264, not on the pre-codec paint.
+- Every button centre must be under 0.8 px from its fixed location. Use the time average of those observed centres as the pair of ray origins. Both endpoints must be under 1.5 px from their midpoint. Reject as unknown any sample at most 205 px from either centre or within 4 px of an outward ray. The latter excludes a sample on the line even when a tie-breaking convention could force an answer.
+- The brief assumes a continuous tip path at most 2,880 px/s, hence at most 48 px in a 60 Hz interval. Reserve 2 px for endpoint uncertainty: a measured step of 46 px or more is unknown. The authored cubic has peak speed `3π × 340 / 73`, about 43.90 px per frame. The measured step is **not** an upper bound on hidden travel. A speed limit cannot be proved from samples.
+- Under that external bound the unknown curve during a step and the measured chord lie in a common small disc about the starting sample, well clear of both pins. Connecting the two endpoints to home also stays clear. Straightening such a step cannot add a loop around either pin. Reversals across a ray between exposures can still cancel. The gate reads the sampled crossing history; it does not certify exact continuous crossing counts. With no justified bound, the intended result is unknown.
+
+### Decoded tests
+
+| Delivery | Crossing sequence | What the test distinguishes |
+|---|---|---|
+| Original | ABab | Correct interleave. Peak position error 0.64414 px, largest step 44.13866 px, nearest pin 339.55977 px. |
+| Separately rendered undo | AaBb | Passes its own brief. Switching briefs fails both ways. |
+| Exchange the middle visits | AaBb | Fails the original pattern but passes the undo brief. All four intersection times remain on cue. |
+| Exchange the last visits | ABba | Empty after reduction, but fails the requested undo order. |
+| Exchange only F79 and F80 | ABab | Correct pattern and cues. Two positions fail, with a peak error of 14.36 px. |
+
+[The paired runner](../tools/silverloop_pair.py) compares the SHA-256 of every full RGB frame against its remapped original. Each edit is an exact permutation of the 293 pictures. Each keeps both endpoint hashes. For a second measurement it finds the three colour centres directly on the native half-resolution Cb and Cr planes, unwraps the two polar angles and differences them across each visit. This uses neither fitted ellipses nor ray intersections. Both methods read the same four signed visits in each of the five files. Across 4,395 centre comparisons the greatest disagreement is 0.263978 px. At F110 the measured tip is at (1639.35, 561.71) in the original and (280.24, 561.70) after the exchange. Even the direction of vertical travel agrees. The button does not.
+
+An extra H.264 strip tests 17 substitutions at F37, one at a time. The original and an unrelated glint pass. A radial displacement fails only at F37. The other 14 pictures are unknown, including a duplicate, a hidden centre, a near hit and a tip on the cut. Swapping the two pin patches makes the jade observation unreliable before the fixed-location check. In a separate x264 veryfast CRF 24 re-encode the tip cannot be read reliably on 195 original and 178 undo frames. Neither copy gets approval. This is loss of evidence, not a detected change of route.
+
+The [review](../evidence/silverloop/review.json) includes an in-memory visibility sweep, separate from those encodes. In each decoded RGB picture of both valid renders, take the measured rose, jade and tip in that order. For one centre at a time, round x and y, set the 11 × 11 square centred there to black and call `centre` for that key only. Restore the pixels before testing the next key. All 1,758 readings are missing. The per-file digest hashes UTF-8 lines `frame key x y unknown` with single spaces and a final LF on every line, in ascending frame order.
+
+The [regressions](../tests/test_silverloop.py) also exercise every permutation of the four balanced visits: 16 of 24 reduce to empty, but only one meets the undo brief. They compare stack reduction with repeated adjacent deletion on all 5,461 words through length six. These are symbolic and analytic controls, not additional renders.
+
+### Method and limits
+
+[OpenCV component statistics, contours and ellipse fitting](https://docs.opencv.org/4.13.0/d3/dc0/group__imgproc__shape.html) are required by the decoded verifier. [SciPy labelling](https://docs.scipy.org/doc/scipy-1.17.0/reference/generated/scipy.ndimage.label.html) ([BSD-3-Clause](https://github.com/scipy/scipy/blob/v1.17.0/LICENSE.txt)) could isolate colour regions but would need a separate rim check and geometric fit. The tested [headless wheel 4.13.0.92](https://pypi.org/project/opencv-python-headless/4.13.0.92/) uses [OpenCV 4.13.0, Apache-2.0](https://github.com/opencv/opencv/blob/4.13.0/LICENSE). The packaging scripts are MIT; third-party components including FFmpeg have separate terms. No external art, wheels or models are bundled.
+
+Run `python -m lab run silverloop`, `python -m lab verify silverloop`, `python -m lab challenge silverloop` and `python -m tools.silverloop_pair`. Compare `undo.mp4`, `exchange.mp4`, `nested.mp4` and `slip.mp4` in `build/silverloop/`. The gold tip is the only moving landmark graded here. The silver prongs, decorative stars and fading trail are not measured as independent bodies.

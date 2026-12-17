@@ -1,0 +1,12 @@
+{
+  "id": "silverloop",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "frames": 293,
+  "audio": false,
+  "camera": "fixed overhead",
+  "route": "interleave",
+  "steps_per_visit": 73,
+  "path_bound_px_per_second": 2880
+}

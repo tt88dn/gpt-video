@@ -1,0 +1,38 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "silverloop",
+  "close_views": "Inspect F0-5, then six frames from three before to two after each of F37, F73, F110, F146, F183, F219 and F256, then F287-292. Centre a 230 by 180 crop on the observed tip.",
+  "controls": "The interleave and undo renders pass their own briefs. Swapping the middle visits on either file reverses the expected reduced word. The nested edit ABba reduces to empty but does not undo each visit immediately. The two-frame slip keeps all four crossings and fails at F79 and F80 only.",
+  "decoded_occlusions": {
+    "original": {
+      "results_sha256": "01f57c33f618c4114ce02858676a7a5d5d477d70a8e287876996d5165eb36389",
+      "sha256": "276431f2e996d4757343c00a6272eabb2f4fffde5507a42f5f3e7083aabb558b",
+      "unknown": {
+        "jade": 293,
+        "rose": 293,
+        "tip": 293
+      }
+    },
+    "undo": {
+      "results_sha256": "253d2b39927749f0d37cbcd792291e793edab281ee97531354362a0350854611",
+      "sha256": "4aec45efed92eb94a57f5e2e6201abdaa5e7cd806feab185c1790c2df7a965c5",
+      "unknown": {
+        "jade": 293,
+        "rose": 293,
+        "tip": 293
+      }
+    }
+  },
+  "independent": "Native chroma centres and unwrapped angles confirm the ordered visits on five files without RGB keys, ellipses or ray crossings. Maximum centre difference: 0.263978 px across 4395 observations.",
+  "observation": "At F110 the original gold tip is beyond the jade disc. After exchanging the middle visits it is outside the rose disc. Both bright trails point upwards. At the central notch the trail contracts and the silver wings close. In the slip the tip goes down from F79 to F80 instead of up.",
+  "paired_sha256": "1ddb36bf74d056d036c5762d2ec1811e2f4e044925a42d3b37b8cee321cfde0e",
+  "proof_sha256": "8c3559fa378267e27e8a3644525e674e84a48e7a8e83abd5af989ab03cea0ebc",
+  "reasoning_effort": "persistent",
+  "reproduced": "A fresh source checkout on the same host reproduced all five MP4s, both JPEGs, proof.json and paired.json byte for byte.",
+  "review_date": "2026-12-17",
+  "review_type": "Agent review of 12 decoded contact frames, the F110 and F79-80 comparisons and 54 close views of the tip on each valid route. No real-time playback or human viewing test.",
+  "reviewed_sheets": true,
+  "revision": "The initial interval splice did not preserve the delivery duration. The final challenge explicitly sets 60 Hz and checks all timestamps, then verifies every remapped RGB hash. Local cut ambiguity is checked before the step limit. The marker tests use decoded delivery colours rather than uncompressed artwork.",
+  "scope": "Fixed frontal illustration, no audio. The verifier checks the gold tip and two enamel centres, not contact, depth, thread shape or independent wing motion. Reduced-route interpretation depends on an external travel bound. Pictures alone cannot show what happened between exposures.",
+  "transfer": "Both CRF 24 transfers are unknown. A reliable gold centre is missing in 195 interleaved and 178 undo pictures."
+}
