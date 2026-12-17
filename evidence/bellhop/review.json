@@ -1,0 +1,64 @@
+{
+  "case": "bellhop",
+  "review_date": "2026-12-17",
+  "authoring_model": "gpt-6.3-astra",
+  "reasoning_effort": "persistent",
+  "proof_sha256": "0c76e67ccdb10b10cea53e68f9a1c13f943e4b45357483640705f863f8796d48",
+  "paired_sha256": "7e8439f5a8fc18a514b0824dd908626b022604be9513316c5df546c8cc95b76a",
+  "reviewed_sheets": true,
+  "review_type": "Agent review of the decoded ten-frame sheet, comparison graphic and 30 selected decoded stage and coral-hammer views. Numerical audio tests, not a listening or real-time playback check.",
+  "observation": "At F56 the pink jewel sits left of the central star. It passes above aqua without touching at F84. On the right, coral closes a 9 px slot at F119, strikes at F120 and opens an 11 px slot by F121. On the return trip coral passes below aqua.",
+  "checks": "All 256 frames, both instruments, ten contacts, 20 source-channel timing estimates and 220 signed windows passed. The two exchanged chords retain four opening-side errors. Routing only the low D incorrectly for one window isolates F124.",
+  "cross_check": "Independent outer brightness traces agree on all 512 hammer states. A two-voice solve using the decoded solos recovers the same sides for each duet in the three mixes.",
+  "revisions": "A one-pixel slit could initially count as contact. The added seam check withholds approval. A one-sample delay on a quiet channel could leave mono alignment unchanged; a source-channel onset check now catches it.",
+  "uncertainty": "Thirteen isolated visual probes and eight audio probes lack sufficient evidence. Eight frames in the fast CRF 24 transfer are unreadable. None is approved.",
+  "limits": "The fixed observer, known dry synthetic voices and signed pan law are part of the brief. No claim about arbitrary recordings, subjective localization, real instrument mechanics or unseen depth.",
+  "extra_full_file_replays": {
+    "method": "Review-time checks through the normal verifier, separate from the default CLI. The three full AAC probes match the corresponding media hashes in paired.json. Each extra picture copy uses a black FFmpeg drawbox only on F120, libx264 veryfast QP 0, two threads and copied AAC with identical decoded PCM. Coordinates are x, y, width, height at native size.",
+    "interpretation": "The normal error names the strike at F120. The per-window probe in paired.json locates the only wrong window at F124.",
+    "results": {
+      "hammer": {
+        "box_xywh": [
+          1435,
+          388,
+          68,
+          17
+        ],
+        "media_sha256": "426b226f521c69f97a07e4e13644a50c01b6923d616b75546399bc9fb743cabb",
+        "reason": "unknown: hidden strike F120"
+      },
+      "holdout": {
+        "box_xywh": [
+          940,
+          1012,
+          40,
+          40
+        ],
+        "media_sha256": "e39d4f801ad1ffe8bb66e17f7cf5ae6e3dde0886c075313ef7aa9674a146e18a",
+        "reason": "unknown: missing or duplicate jewel F120"
+      },
+      "one_window": {
+        "media_sha256": "4d253146dadacbce3bf5e5de2547ba3d05968a7ece264b3495004ee6285742d9",
+        "reason": "pan mismatch F120 (1 sources)"
+      },
+      "right_late": {
+        "media_sha256": "f55712fe59225bc86f8ea16d8ae387b5c2333a2346ac97b25ab9c7a51635f848",
+        "reason": "unknown: source timing F120 coral"
+      },
+      "same_tone": {
+        "media_sha256": "b311b4a14b48e4e10de354cc3ff1171f3a095393e5999ecbb223a1501b30b1bd",
+        "reason": "unknown: missing or inseparable tone F120"
+      },
+      "seam": {
+        "box_xywh": [
+          1466,
+          406,
+          6,
+          1
+        ],
+        "media_sha256": "3944d59a51b4e8037ecbc0a9fcb1e38ecf416d33affd29d9b9edb072fececce7",
+        "reason": "unknown: unproven seam F120"
+      }
+    }
+  }
+}

@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| Two enamel bells trade sides on a revolving toy stage | Follow each marked bell to its visible strike. Measure the signed left/right balance of its own tone in the decoded stereo mix, including one overlapping pair. Try an explicitly reversed listening perspective. | The effects stay panned to their starting sides after the bells cross. Correct attacks, mono sum and whole-mix balance can conceal both wrong sources. An obscured strike, a centred bell or an inseparable tone cannot prove direction. |
+| An oval cam lifts a toy bird on a flat shoe | Read the rim independently of the shoe. Test its highest visible support and off-centre tangency as the cam turns. Contrast a deliberately narrow centre probe, with its own documented contact rule. | A flat shoe follows the centre-column radius and cuts through the raised shoulder between identical extrema. The pivot, spin and highest and lowest poses all match. A hidden rim, foreshortened shoe or ambiguous contact width cannot prove the lift. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.

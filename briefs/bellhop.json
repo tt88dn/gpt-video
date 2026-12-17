@@ -1,0 +1,12 @@
+{
+  "id": "bellhop",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "frames": 256,
+  "audio": true,
+  "listener": "audience",
+  "coral": [8, 56, 120, 144, 232],
+  "aqua": [32, 56, 120, 144, 208],
+  "turns": [[56, 112], [144, 200]]
+}

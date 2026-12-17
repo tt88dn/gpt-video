@@ -2,7 +2,7 @@
 
 **A video skill earns its place by rendering a scene and catching a deliberately bad version.**
 
-Fifty original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
+Fifty-one original, editable studies. No borrowed footage, font downloads, sample packs, API keys or hosted rendering. Choose a skill, change its JSON brief, render locally, then inspect the decoded frames and the failed control.
 
 | Study | What happens | What the test caught |
 |---|---|---|
@@ -56,6 +56,7 @@ Fifty original, editable studies. No borrowed footage, font downloads, sample pa
 | [Silkmark](skills/silkmark/SKILL.md) · [proof](evidence/silkmark/proof.json) | A watch strap flips to show its woven initial, then the choice is undone. 5 s · portrait · silent. | [The lining still says A](evidence/silkmark/comparison.jpg) for five frames after B is applied. The buttons, hardware and number of dark cells all match. |
 | [Owlight](skills/owlight/SKILL.md) · [proof](evidence/owlight/proof.json) | A wooden owl follows a honey lantern, then a mint one, as its head tips. 4 s · landscape · silent. | [The pupils go in opposite directions](evidence/owlight/comparison.jpg) for five frames. Their average still looks right. |
 | [Pipcart](skills/pipcart/SKILL.md) · [proof](evidence/pipcart/proof.json) | A tiny mail trolley gets a wheel and a brass star button across six close-ups. 4.8 s · landscape · stereo foley. | [The bare hub returns](evidence/pipcart/comparison.jpg) at F112–116. The same chassis, six knocks and final roll are intact. |
+| [Bellhop](skills/bellhop/SKILL.md) · [proof](evidence/bellhop/proof.json) | Two enamel bells trade places on a revolving stage. 4.27 s · landscape · original stereo duet. | [Four notes stayed on their opening sides](evidence/bellhop/comparison.jpg) at F120 and F144. All ten strikes stayed on time. A separate slip affected just the low D at F124. |
 
 <table><tr>
 <td width="25%"><a href="evidence/seedling/sheet.jpg"><img src="evidence/seedling/sheet.jpg" alt="Droplet misses a sad planter, then a second drop makes the flower bloom"></a></td>
@@ -164,7 +165,9 @@ Fifty original, editable studies. No borrowed footage, font downloads, sample pa
 
 **Pipcart: [inspection](evidence/pipcart/sheet.jpg) · [exploded view](evidence/pipcart/insert.jpg) · [removal](evidence/pipcart/remove.jpg) · [paired readings](evidence/pipcart/paired.json) · [following the wheel](docs/complex-motion.md#pipcart-a-wheel-between-cuts).** Run `python -m lab run pipcart` and `python -m tools.pipcart_pair`. At F144 the two parts trays show the same bare hub. At F192 only the removal should return without a star. In the [comparison](evidence/pipcart/comparison.jpg), the bare hub at F114 belongs to neither exception.
 
-These are contact sheets from **decoded delivery files**, not storyboard sketches. The fifty studies cover 15,400 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
+**Bellhop: [decoded frames](evidence/bellhop/sheet.jpg) · [per-note balance](evidence/bellhop/comparison.jpg) · [paired measurements](evidence/bellhop/paired.json) · [checking a duet](docs/complex-motion.md#bellhop-which-bell-rang-on-the-right).** Run `python -m lab run bellhop` and `python -m tools.bellhop_pair`. Listen in stereo. The low D starts on the left, moves to the right at F120 and ends on the left. Play `build/bellhop/stale.mp4` to hear it stay put. The separately declared backstage mix reverses every strike, not just the middle two chords.
+
+These are contact sheets from **decoded delivery files**, not storyboard sketches. The fifty-one studies cover 15,656 native frames at 60 fps, 1920 × 1080 or 1080 × 1920. Evidence is specific to the supplied studies, not a claim about every possible prompt.
 
 ## Run a study
 
@@ -179,7 +182,7 @@ python -m lab run resonance
 python -m lab audit resonance --local
 ```
 
-The second requirements file pins OpenCV for Bloomwork, Stillwater, Sidekick, Highwire, Inkfold, Crosslight, Umbra, Wayfinder, Upstage, Hedgerow, Heartline, Skybraid, Seaglass, Overtone, Inkfall, Fanlight, Daybeam, Windrose, Nightleaf, Turnover, Tintango, Twinrise, Slipstream, Starwake, Footlights, Larkspur, Cadenza, Frostline, Glowplay, Yolkdrop, Robinpress, Pearlwake, Silkmark, Owlight, Pipcart and the full test suite. It is not needed to audit existing receipts or run the other fifteen studies. Keep the optional human-footage environment separate.
+The second requirements file pins OpenCV for Bloomwork, Stillwater, Sidekick, Highwire, Inkfold, Crosslight, Umbra, Wayfinder, Upstage, Hedgerow, Heartline, Skybraid, Seaglass, Overtone, Inkfall, Fanlight, Daybeam, Windrose, Nightleaf, Turnover, Tintango, Twinrise, Slipstream, Starwake, Footlights, Larkspur, Cadenza, Frostline, Glowplay, Yolkdrop, Robinpress, Pearlwake, Silkmark, Owlight, Pipcart, Bellhop and the full test suite. It is not needed to audit existing receipts or run the other fifteen studies. Keep the optional human-footage environment separate.
 
 Open **`build/resonance/resonance.mp4`**. The same folder contains `sheet.jpg` and `proof.json`. A rerun replaces that case's local outputs only after its checks pass. It does not update the repository's reviewed evidence.
 
@@ -195,7 +198,7 @@ Change `open_at` in [the camera brief](briefs/aperture.json) from 57 to 73. Now 
 
 ## What is verified?
 
-Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these fifty studies. The two musical studies used separate visual and audio authoring passes. **Python, Pillow, NumPy, OpenCV and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The fifty renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
+Astra 6.3 (`gpt-6.3-astra`, `persistent`) authored and exercised these fifty-one studies. Resonance and Afterbeat used separate visual and audio authoring passes. **Python, Pillow, NumPy, OpenCV and FFmpeg** performed local rasterization, synthesis, encoding and analysis. The fifty-one renders do not need a runtime model call. The optional human-footage screen needs a separately supplied local model. The per-case `review.json` records the original review against a proof hash; a fresh local run does not inherit that claim. These are transparent records, not signed model attestations.
 
 The runner checks rational presentation times, dimensions, stream origins, duration, colour tags and a full RGB decode. Each profile adds its own physical observation. For example, Resonance checks 2,880 flower states against 21 audio attacks, with zero measured sample lag on this build. No adjacent decoded RGB checksums matched. That is not proof of perfect motion or audience comprehension. Different encoders can produce different file hashes.
 

@@ -1,0 +1,1059 @@
+{
+  "audio_controls": {
+    "centre": {
+      "media_sha256": "d0fc59fe21424481a272830483781717c025feac6499f5ec90bc2c457559ec6d",
+      "result": "unknown: centred or uncalibrated direction"
+    },
+    "distorted": {
+      "media_sha256": "2eb8f80fb095a9e37b662e103b1ac7ea2b043a2a399e212b7acdc897247bb336",
+      "result": "unknown: low confidence mixture"
+    },
+    "edge": {
+      "media_sha256": "e9492ae604bb21ae9628835e4a3c6abb9ae175323a14cde26420035ca9911adc",
+      "result": "unknown: centred or uncalibrated direction"
+    },
+    "extra": {
+      "media_sha256": "3e3e5ba5d738819e9d16510c5b5e8f153f53eaba92a8449ef37305d023889eff",
+      "result": "unknown: unexpected audio outside attacks"
+    },
+    "inside": {
+      "media_sha256": "9a3d602485d4e21b39053830837cfd9819c23af1f35ad50376b89c00032b375b",
+      "result": {
+        "attack_lag_samples": 0,
+        "max_condition": 4.23077366073917,
+        "max_relative_residual": 0.02672250489818823,
+        "max_rest_rms": 0.0003503354965563612,
+        "onsets": [
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 8,
+            "tone": "coral"
+          },
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 32,
+            "tone": "aqua"
+          },
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 56,
+            "tone": "coral"
+          },
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 56,
+            "tone": "aqua"
+          },
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 120,
+            "tone": "coral"
+          },
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 120,
+            "tone": "aqua"
+          },
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 144,
+            "tone": "coral"
+          },
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 144,
+            "tone": "aqua"
+          },
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 208,
+            "tone": "aqua"
+          },
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 232,
+            "tone": "coral"
+          }
+        ],
+        "peak": 0.5466325879096985,
+        "post_pan": [
+          0.4593103923020482,
+          0.4595755814980247,
+          0.4597461052895384,
+          0.45964451987278226,
+          0.4597725661789712,
+          0.4599460190634633,
+          0.46045473399199405,
+          0.4599168439869064,
+          0.46009250354652537,
+          0.4607661295789616,
+          0.46028284442725703,
+          0.4582391582674941,
+          0.4607000468516246,
+          0.4578849726066158,
+          0.4598933056146795,
+          0.46094397535480885,
+          0.4590340826509605,
+          0.4613713936415644,
+          0.4598388707700136,
+          0.4625611617690241,
+          0.46272589273363535,
+          0.4624718597852696
+        ],
+        "wrong": []
+      }
+    },
+    "late": {
+      "media_sha256": "353f26888682bd747872cdb0ae34b8febd340d3a17d04ef2ea82a831cecadaa2",
+      "result": "unknown: attack displacement F120"
+    },
+    "one_stale": {
+      "media_sha256": "824ceaa15048e3f1af74bd6515205f5a4b2f06013996b6010faf7f2c7bbf62e5",
+      "result": {
+        "attack_lag_samples": 0,
+        "max_condition": 4.23077366073917,
+        "max_relative_residual": 0.02672250489818823,
+        "max_rest_rms": 0.0003503354965563612,
+        "onsets": [
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 8,
+            "tone": "coral"
+          },
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 32,
+            "tone": "aqua"
+          },
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 56,
+            "tone": "coral"
+          },
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 56,
+            "tone": "aqua"
+          },
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 120,
+            "tone": "coral"
+          },
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 120,
+            "tone": "aqua"
+          },
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 144,
+            "tone": "coral"
+          },
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 144,
+            "tone": "aqua"
+          },
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 208,
+            "tone": "aqua"
+          },
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 232,
+            "tone": "coral"
+          }
+        ],
+        "peak": 0.6620490550994873,
+        "post_pan": [
+          -0.48033947185118986,
+          -0.48037751306524484,
+          -0.4804977938700671,
+          -0.4802941507247435,
+          -0.48041050586070716,
+          -0.47950650560512553,
+          -0.48024701881127285,
+          -0.47979021393972343,
+          -0.4808016350374671,
+          -0.47961353434101295,
+          -0.48027829605314,
+          -0.4782034052519384,
+          -0.47941272899589216,
+          -0.4768553550326888,
+          -0.47979800560218744,
+          -0.48120486134383983,
+          -0.4783221138494691,
+          -0.4781333797181461,
+          -0.47961227367155757,
+          -0.4811080827325104,
+          -0.48190237205798975,
+          -0.4781209113655004
+        ],
+        "wrong": [
+          {
+            "frames": [
+              120,
+              121,
+              122,
+              123,
+              124,
+              125,
+              126,
+              127,
+              128,
+              129,
+              130,
+              131,
+              132,
+              133,
+              134,
+              135,
+              136,
+              137,
+              138,
+              139,
+              140,
+              141
+            ],
+            "strike": 120,
+            "tone": "coral"
+          }
+        ]
+      }
+    },
+    "one_window": {
+      "media_sha256": "4d253146dadacbce3bf5e5de2547ba3d05968a7ece264b3495004ee6285742d9",
+      "result": {
+        "attack_lag_samples": 0,
+        "max_condition": 4.23077366073917,
+        "max_relative_residual": 0.02648507439540398,
+        "max_rest_rms": 0.0003714404950160836,
+        "onsets": [
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 8,
+            "tone": "coral"
+          },
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 32,
+            "tone": "aqua"
+          },
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 56,
+            "tone": "coral"
+          },
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 56,
+            "tone": "aqua"
+          },
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 120,
+            "tone": "coral"
+          },
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 120,
+            "tone": "aqua"
+          },
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 144,
+            "tone": "coral"
+          },
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 144,
+            "tone": "aqua"
+          },
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 208,
+            "tone": "aqua"
+          },
+          {
+            "channel_lag": [
+              0,
+              0
+            ],
+            "frame": 232,
+            "tone": "coral"
+          }
+        ],
+        "peak": 0.5420107841491699,
+        "post_pan": [
+          0.47980773496809226,
+          0.48038869125857003,
+          0.4798220259501297,
+          0.48014381561739994,
+          -0.47764849759871353,
+          0.4806256204781852,
+          0.4804513882718529,
+          0.47945884699701496,
+          0.48074796652436635,
+          0.4796975576730183,
+          0.4801559794629329,
+          0.4793595654563393,
+          0.4790973384086381,
+          0.47747937583842637,
+          0.47925123917880047,
+          0.48119208031718214,
+          0.4785223857343725,
+          0.4782990373740369,
+          0.4792780314815368,
+          0.4809609891375269,
+          0.48145579478214745,
+          0.47926340915037646
+        ],
+        "wrong": [
+          {
+            "frames": [
+              124
+            ],
+            "strike": 120,
+            "tone": "coral"
+          }
+        ]
+      }
+    },
+    "quiet": {
+      "media_sha256": "3b99fe245ba2dcc369c739a50d97077a5eadf1c26528be9c6ae2ce9dcc25081b",
+      "result": "unknown: missing or inseparable tone F120"
+    },
+    "right_late": {
+      "media_sha256": "f55712fe59225bc86f8ea16d8ae387b5c2333a2346ac97b25ab9c7a51635f848",
+      "result": "unknown: source timing F120 coral"
+    },
+    "same_tone": {
+      "media_sha256": "b311b4a14b48e4e10de354cc3ff1171f3a095393e5999ecbb223a1501b30b1bd",
+      "result": "unknown: missing or inseparable tone F120"
+    }
+  },
+  "bridge_cross_checks": 512,
+  "case": "bellhop",
+  "comparison_sha256": "5776fad3c97c7158a50f4a8c602e7547ed70c0a7d93cade9982dc2be88594283",
+  "identical_h264_sha256": "1bbba31ee8d9a0f48b1ee0b3cce675b23d7adf77f3e39b1a7bac716debff11e1",
+  "invariants": {
+    "aac_mono_correlation": 0.9999895664923274,
+    "aac_mono_rms_difference": 0.0002593411004010693,
+    "dry_equal_mono": true,
+    "dry_original_db": -4.676988212783468e-14,
+    "dry_stale_db": 3.6644443729024755e-14,
+    "original_db": 0.006458565594222994,
+    "overall_right_over_left_db_F120_121": -1.405818744308911,
+    "overall_right_over_left_db_F132_137": 4.9117162279948365,
+    "pcm_swap_db": -0.006831185832261604,
+    "pcm_swap_equal_mono": true,
+    "pcm_swap_wrong_sources": 4,
+    "stale_aac_db": -0.004989633454420221
+  },
+  "media_sha256": {
+    "audience": "7eea24eeb87988f8fdbff0601986fc5aff4707a5902a9885fa3bf63ffbfe1d06",
+    "backstage": "b345e283ced1907977ff104f16d9a62e88b2d7ee176eeda180cfc063563ef10a",
+    "stale": "404017ae33a3119518be0334cf149bf1b308d35071655b8def6ef4a21bf3b37e"
+  },
+  "per_source_windows": 220,
+  "proof_sha256": "0c76e67ccdb10b10cea53e68f9a1c13f943e4b45357483640705f863f8796d48",
+  "replays": {
+    "audience": {
+      "attack_lag_samples": 0,
+      "chords": [
+        {
+          "frame": 56,
+          "median_pan": -0.4798278455389685,
+          "solo_calibrated_pan": -0.48009031107875805,
+          "tone": "coral",
+          "x_px": -509.4420855883025
+        },
+        {
+          "frame": 56,
+          "median_pan": 0.4797380422347721,
+          "solo_calibrated_pan": 0.47990138208367195,
+          "tone": "aqua",
+          "x_px": 509.4242172860596
+        },
+        {
+          "frame": 120,
+          "median_pan": 0.47982785185891536,
+          "solo_calibrated_pan": 0.4800903235139213,
+          "tone": "coral",
+          "x_px": 509.4540719540719
+        },
+        {
+          "frame": 120,
+          "median_pan": -0.4797380422347721,
+          "solo_calibrated_pan": -0.47990138047027786,
+          "tone": "aqua",
+          "x_px": -509.51353794906424
+        },
+        {
+          "frame": 144,
+          "median_pan": 0.4796718239344038,
+          "solo_calibrated_pan": 0.47949265242791006,
+          "tone": "coral",
+          "x_px": 508.4888632840158
+        },
+        {
+          "frame": 144,
+          "median_pan": -0.4793552641509713,
+          "solo_calibrated_pan": -0.4766658796740123,
+          "tone": "aqua",
+          "x_px": -508.53707171967574
+        }
+      ],
+      "max_condition": 4.23077366073917,
+      "max_relative_residual": 0.02672250489818823,
+      "max_rest_rms": 0.0003503354965563612,
+      "onsets": [
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 8,
+          "tone": "coral"
+        },
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 32,
+          "tone": "aqua"
+        },
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 56,
+          "tone": "coral"
+        },
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 56,
+          "tone": "aqua"
+        },
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 120,
+          "tone": "coral"
+        },
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 120,
+          "tone": "aqua"
+        },
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 144,
+          "tone": "coral"
+        },
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 144,
+          "tone": "aqua"
+        },
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 208,
+          "tone": "aqua"
+        },
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 232,
+          "tone": "coral"
+        }
+      ],
+      "peak": 0.5466325879096985,
+      "wrong": []
+    },
+    "backstage": {
+      "attack_lag_samples": 0,
+      "chords": [
+        {
+          "frame": 56,
+          "median_pan": 0.47982784718203086,
+          "solo_calibrated_pan": 0.4800902999457773,
+          "tone": "coral",
+          "x_px": -509.4420855883025
+        },
+        {
+          "frame": 56,
+          "median_pan": -0.4797380422347721,
+          "solo_calibrated_pan": -0.4798946074575175,
+          "tone": "aqua",
+          "x_px": 509.4242172860596
+        },
+        {
+          "frame": 120,
+          "median_pan": -0.479827851957183,
+          "solo_calibrated_pan": -0.4800903020170359,
+          "tone": "coral",
+          "x_px": 509.4540719540719
+        },
+        {
+          "frame": 120,
+          "median_pan": 0.4797380422347721,
+          "solo_calibrated_pan": 0.47989460687850133,
+          "tone": "aqua",
+          "x_px": -509.51353794906424
+        },
+        {
+          "frame": 144,
+          "median_pan": -0.47967182235051453,
+          "solo_calibrated_pan": -0.4794926719543634,
+          "tone": "coral",
+          "x_px": 508.4888632840158
+        },
+        {
+          "frame": 144,
+          "median_pan": 0.47935526228081693,
+          "solo_calibrated_pan": 0.47665912587898757,
+          "tone": "aqua",
+          "x_px": -508.53707171967574
+        }
+      ],
+      "max_condition": 4.23077366073917,
+      "max_relative_residual": 0.02672250489818823,
+      "max_rest_rms": 0.0003503354965563612,
+      "onsets": [
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 8,
+          "tone": "coral"
+        },
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 32,
+          "tone": "aqua"
+        },
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 56,
+          "tone": "coral"
+        },
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 56,
+          "tone": "aqua"
+        },
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 120,
+          "tone": "coral"
+        },
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 120,
+          "tone": "aqua"
+        },
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 144,
+          "tone": "coral"
+        },
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 144,
+          "tone": "aqua"
+        },
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 208,
+          "tone": "aqua"
+        },
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 232,
+          "tone": "coral"
+        }
+      ],
+      "peak": 0.5466325879096985,
+      "wrong": []
+    },
+    "stale": {
+      "attack_lag_samples": 0,
+      "chords": [
+        {
+          "frame": 56,
+          "median_pan": -0.47983164501873105,
+          "solo_calibrated_pan": -0.4801005474340241,
+          "tone": "coral",
+          "x_px": -509.4420855883025
+        },
+        {
+          "frame": 56,
+          "median_pan": 0.4797887140965653,
+          "solo_calibrated_pan": 0.47996209290203334,
+          "tone": "aqua",
+          "x_px": 509.4242172860596
+        },
+        {
+          "frame": 120,
+          "median_pan": -0.479831616795538,
+          "solo_calibrated_pan": -0.4800992169709459,
+          "tone": "coral",
+          "x_px": 509.4540719540719
+        },
+        {
+          "frame": 120,
+          "median_pan": 0.4797887140965653,
+          "solo_calibrated_pan": 0.4799623931457166,
+          "tone": "aqua",
+          "x_px": -509.51353794906424
+        },
+        {
+          "frame": 144,
+          "median_pan": -0.479945037544776,
+          "solo_calibrated_pan": -0.48137585890717444,
+          "tone": "coral",
+          "x_px": 508.4888632840158
+        },
+        {
+          "frame": 144,
+          "median_pan": 0.47949269876824924,
+          "solo_calibrated_pan": 0.4784468548312797,
+          "tone": "aqua",
+          "x_px": -508.53707171967574
+        }
+      ],
+      "max_condition": 4.23077366073917,
+      "max_relative_residual": 0.032304260678000525,
+      "max_rest_rms": 0.00036488361896631704,
+      "onsets": [
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 8,
+          "tone": "coral"
+        },
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 32,
+          "tone": "aqua"
+        },
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 56,
+          "tone": "coral"
+        },
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 56,
+          "tone": "aqua"
+        },
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 120,
+          "tone": "coral"
+        },
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 120,
+          "tone": "aqua"
+        },
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 144,
+          "tone": "coral"
+        },
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 144,
+          "tone": "aqua"
+        },
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 208,
+          "tone": "aqua"
+        },
+        {
+          "channel_lag": [
+            0,
+            0
+          ],
+          "frame": 232,
+          "tone": "coral"
+        }
+      ],
+      "peak": 0.5460167527198792,
+      "wrong": [
+        {
+          "frames": [
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141
+          ],
+          "strike": 120,
+          "tone": "coral"
+        },
+        {
+          "frames": [
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141
+          ],
+          "strike": 120,
+          "tone": "aqua"
+        },
+        {
+          "frames": [
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165
+          ],
+          "strike": 144,
+          "tone": "coral"
+        },
+        {
+          "frames": [
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165
+          ],
+          "strike": 144,
+          "tone": "aqua"
+        }
+      ]
+    }
+  },
+  "transfer_crf24": {
+    "outcome": "not verified",
+    "readable": 248,
+    "sha256": "35c9ac70426033a8a751e2d9616c2f7b9e09aefbd9b7b6c3f0e34840c64eb620",
+    "unreadable": {
+      "36": "unknown: crooked strike F36",
+      "52": "unknown: missing support F52",
+      "53": "unknown: missing support F53",
+      "54": "unknown: missing support F54",
+      "55": "unknown: missing support F55",
+      "56": "unknown: crooked strike F56",
+      "144": "unknown: crooked strike F144",
+      "240": "unknown: crooked strike F240"
+    }
+  },
+  "undeclared_reversal_wrong": 10,
+  "visual_controls": {
+    "isolated": {
+      "bar": {
+        "frame": 120,
+        "result": "unknown: hidden strike F120"
+      },
+      "base": {
+        "frame": 120,
+        "result": "pass"
+      },
+      "brace": {
+        "frame": 120,
+        "result": "unknown: missing support F120"
+      },
+      "central": {
+        "frame": 84,
+        "result": "unknown: centred bell F84"
+      },
+      "drift": {
+        "frame": 120,
+        "result": "rail"
+      },
+      "early": {
+        "frame": 119,
+        "result": "contact"
+      },
+      "hole": {
+        "frame": 120,
+        "result": "unknown: unproven seam F120"
+      },
+      "in_slot": {
+        "frame": 84,
+        "result": "unknown: blocked slot F84"
+      },
+      "miss": {
+        "frame": 120,
+        "result": "contact"
+      },
+      "missing": {
+        "frame": 120,
+        "result": "unknown: missing or duplicate jewel F120"
+      },
+      "pad": {
+        "frame": 120,
+        "result": "unknown: hidden strike F120"
+      },
+      "second": {
+        "frame": 120,
+        "result": "unknown: missing or duplicate jewel F120"
+      },
+      "slit_1": {
+        "frame": 120,
+        "result": "unknown: unproven seam F120"
+      },
+      "slit_2": {
+        "frame": 120,
+        "result": "unknown: ambiguous clearance F120"
+      },
+      "stage": {
+        "frame": 120,
+        "result": "unknown: conflicting anchors F120"
+      },
+      "stretch": {
+        "frame": 119,
+        "result": "stroke"
+      },
+      "stud": {
+        "frame": 120,
+        "result": "unknown: missing or duplicate jewel F120"
+      },
+      "swap": {
+        "frame": 120,
+        "result": "unknown: enamel conflicts with mark F120"
+      }
+    },
+    "media_sha256": "164fab9f5eceb1af54db1e6f04ed74e045bda1a2cb1bdec426a5e5f45f18aa30"
+  }
+}

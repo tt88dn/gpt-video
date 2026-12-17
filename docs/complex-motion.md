@@ -902,3 +902,39 @@ The six shots start at zero-based F0, F48, F96, F144, F192 and F224. The first t
 A separate compact H.264 reel supplies **31 isolated observations**, not 31 complete films. Replay one decoded observation at a time in the 288-frame inspection. Nine contradictions fail, including a button without a wheel (F41 and F116) and a missing button alone (F103). The other 22 block approval: examples include a different chassis, a hidden seat, a moved holdout, two lit roles, a wrong cut and an obstructed rail. Early testing exposed two misses. A dark cover passed as an empty tray until the well colour bounds were tightened. The original rear fender was a full circle and cut through the rail. It is now an upper arc. The rail check blocks all 96 wide frames in that earlier draft.
 
 **Limits.** A separate fast x264 CRF 24 transfer leaves 45 unreadable frames on the inspection and 14 on the broken copy. In both transfers some empty tray wells fall outside the tested colour bounds. The five conflicts remain visible on the broken transfer. Neither transfer passes. Use the calibrated colours, marks, rail and cut plan, or establish new controls. This is an inspection of a fictional 2D illustration, not proof of hidden actions, rolling physics, every decorative surface or the safety of a real assembly.
+
+## Bellhop: which bell rang on the right?
+
+[Skill](../skills/bellhop/SKILL.md) · [Picture gate](../lab/cases/bellhop.py) · [Sound gate](../lab/sound/bellhop.py) · [Decoded contacts](../evidence/bellhop/sheet.jpg) · [Signed comparison](../evidence/bellhop/comparison.jpg) · [Replays](../evidence/bellhop/paired.json)
+
+At F56, coral plays D4 on the left and aqua plays A4 on the right. At F120 they play together again, on opposite sides. Listening for the attack cannot distinguish these cuts. Even the louder channel gives two different answers during one strike: at F120–121 the whole mix favours the left by 1.41 dB; at F132–137 it favours the right by 4.91 dB. Neither bell changed sides during that decay.
+
+[Afterbeat](../skills/afterbeat/SKILL.md) checks releases on fixed instruments. [Pipcart](../skills/pipcart/SKILL.md) checks edits and foley; [Sidekick](../skills/sidekick/SKILL.md) checks rotary contact. Here the unit is **one visible bell at impact and one signed pair of gains for each of its 22 subsequent audio windows**, starting with the attack. Both bells remain visible when their horizontal positions cross.
+
+### Recover the contact and the voice separately
+
+1. Find three violet theatre studs in decoded RGB, not on the rotor. The side pair gives the origin and the bottom stud checks it within 1 px. A stud or moving bell over 1.25 px from its registered position invalidates the reference or fails the rail test, respectively. Look for both moving jewels over the whole image, refine at full resolution, then cross-check the enamel and both uprights. Measure the projected ellipse in pixels, not the angle of a rotating decoration.
+2. In each local crop, read the bottom of the ivory hammer and the top of the lime pad along 46 columns. Require a straight edge and an open, dark slot on release. Up to 1.5 px of unclassified rows can occur at a real touch after chroma subsampling: the seam must also stay above 190 in BT.709-weighted RGB brightness. At least 5 px establishes separation. A dark one-pixel slit is **not verified**, not a strike. Compare all 512 clearances with the stroke envelope to 1.8 px. A visible strike within 100 px of the stage centre cannot prove direction.
+3. Read the delivered 48 kHz stereo PCM. Test both fundamentals over the first 3,200 samples and require zero measured attack displacement in the local ±16-sample search. Fit the active **mono** voices jointly to the two channels every 800 samples. Reject deficient rank, a condition number above 8, a relative RMS residual above 8%, a missing voice or an unexpected sound in a rest. Recheck the onset of each channel of each source after subtracting the fitted companion. A test delaying the right channel by one sample survived a mono-only check; it does not survive this check.
+4. Read signed pan as `(R − L) / (R + L)` from the fitted gains. Target magnitude 0.48, tolerance 0.04 with a further 0.001 guard inside either boundary. Negative means left. The normal verifier checks both streams against the same fixed score independently. The [paired replay](../tools/bellhop_pair.py) additionally joins each signed reading to its measured contact offset, checks two outer light traces per bell and recovers the three duet balances again using **only the two decoded opening solos** as calibration. A backstage listener reverses every source, not just the ones after the exchange.
+
+### Try to fool it
+
+| Decoded probe | What the check found |
+|---|---|
+| Audience and declared backstage mixes | Both pass. Same H.264 track. Replaying backstage as audience fails all 10 strikes. |
+| Opening sides retained for the two exchanged chords | Four wrong sources, F120–141 and F144–165. All 10 attack times still agree. |
+| Only coral misrouted | Just the D4 at F120–141; a separate one-window edit isolates F124 alone. Neither is a channel swap. |
+| Lower pan boundary and interior | Magnitude 0.44 is unverified; 0.46 passes. Centred, missing or indistinguishable voices, a noisy chord, an extra sound and timing shifts cannot pass. |
+| 18 isolated visual exposures | One intact, four detected errors (missed, early, off rail, altered stroke), 13 unverified. Examples include a masked pad, duplicate jewel, swapped enamel identity, displaced holdout and a centre strike. |
+| H.264 veryfast CRF 24 transfer | Eight unreadable frames, including F56 and F144. Copied audio cannot rescue the shot. |
+
+The dry error preserves the exact mono sum and total channel energies to numerical precision. Swapping the affected windows on **decoded PCM** also preserves the exact mono sum. The **re-encoded AAC** fault is not sample-identical: the mono RMS difference is 0.000259, correlation 0.999990. Whole-clip right/left energy balance changes from +0.00646 to −0.00499 dB. The stale cut and both valid versions share one compressed picture track.
+
+Run `python -m lab run bellhop`, `python -m lab verify bellhop`, `python -m lab challenge bellhop` and `python -m tools.bellhop_pair`. Compare the local `bellhop.mp4`, `stale.mp4` and `backstage.mp4` in stereo. Only stills and measurements are in Git.
+
+### Why these libraries?
+
+[OpenCV connected components](https://docs.opencv.org/4.13.0/d3/dc0/group__imgproc__shape.html) identify duplicate and incomplete markers before any local measurement. Tested with [opencv-python-headless 4.13.0.92](https://pypi.org/project/opencv-python-headless/4.13.0.92/) ([OpenCV Apache 2.0](https://github.com/opencv/opencv/blob/4.13.0/LICENSE); MIT wrapper, separate bundled-component terms). [NumPy least squares](https://numpy.org/doc/2.3/reference/generated/numpy.linalg.lstsq.html) returns the rank and singular values alongside both channels' gains ([2.3.5, BSD-3-Clause](https://github.com/numpy/numpy/blob/v2.3.5/LICENSE.txt)). A [SciPy short-time Fourier transform](https://docs.scipy.org/doc/scipy-1.17.0/reference/generated/scipy.signal.stft.html) ([BSD-3-Clause](https://github.com/scipy/scipy/blob/v1.17.0/LICENSE.txt)) could show pitch activity, but peak-bin energy alone cannot assign shared harmonics reliably. No extra package, model, sampled instrument or third-party recording is distributed.
+
+The result is limited to the supplied two synthetic timbres, fixed camera, known score, marked toy and near-dry stereo routing. It is not a separation model for arbitrary recordings, a localization or listening study, or a test of the toy's hidden mechanism.

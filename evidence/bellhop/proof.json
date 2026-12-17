@@ -1,0 +1,294 @@
+{
+  "audio": {
+    "attack_lag_samples": 0,
+    "fit": "numpy.linalg.lstsq",
+    "guard": 0.001,
+    "listener": "audience",
+    "max_condition": 4.23077366073917,
+    "max_relative_residual": 0.026722506524424063,
+    "max_rest_rms": 0.0003503354965563612,
+    "numpy": "2.3.5",
+    "onsets": [
+      {
+        "channel_lag": [
+          0,
+          0
+        ],
+        "frame": 8,
+        "tone": "coral"
+      },
+      {
+        "channel_lag": [
+          0,
+          0
+        ],
+        "frame": 32,
+        "tone": "aqua"
+      },
+      {
+        "channel_lag": [
+          0,
+          0
+        ],
+        "frame": 56,
+        "tone": "coral"
+      },
+      {
+        "channel_lag": [
+          0,
+          0
+        ],
+        "frame": 56,
+        "tone": "aqua"
+      },
+      {
+        "channel_lag": [
+          0,
+          0
+        ],
+        "frame": 120,
+        "tone": "coral"
+      },
+      {
+        "channel_lag": [
+          0,
+          0
+        ],
+        "frame": 120,
+        "tone": "aqua"
+      },
+      {
+        "channel_lag": [
+          0,
+          0
+        ],
+        "frame": 144,
+        "tone": "coral"
+      },
+      {
+        "channel_lag": [
+          0,
+          0
+        ],
+        "frame": 144,
+        "tone": "aqua"
+      },
+      {
+        "channel_lag": [
+          0,
+          0
+        ],
+        "frame": 208,
+        "tone": "aqua"
+      },
+      {
+        "channel_lag": [
+          0,
+          0
+        ],
+        "frame": 232,
+        "tone": "coral"
+      }
+    ],
+    "overlapping": [
+      56,
+      120,
+      144
+    ],
+    "pan_target": 0.48,
+    "pans": [
+      {
+        "frame": 8,
+        "high": -0.4774595946889434,
+        "low": -0.48323971197083015,
+        "tone": "coral"
+      },
+      {
+        "frame": 32,
+        "high": 0.4813777644122398,
+        "low": 0.47520349854885047,
+        "tone": "aqua"
+      },
+      {
+        "frame": 56,
+        "high": -0.47747937583842637,
+        "low": -0.48145579478214745,
+        "tone": "coral"
+      },
+      {
+        "frame": 56,
+        "high": 0.4811460305587046,
+        "low": 0.47759332206810706,
+        "tone": "aqua"
+      },
+      {
+        "frame": 120,
+        "high": 0.48145579478214745,
+        "low": 0.47747937583842637,
+        "tone": "coral"
+      },
+      {
+        "frame": 120,
+        "high": -0.47759332206810706,
+        "low": -0.4811460305587046,
+        "tone": "aqua"
+      },
+      {
+        "frame": 144,
+        "high": 0.4811141948204886,
+        "low": 0.47738539973668115,
+        "tone": "coral"
+      },
+      {
+        "frame": 144,
+        "high": -0.4712177362897962,
+        "low": -0.4823988022334669,
+        "tone": "aqua"
+      },
+      {
+        "frame": 208,
+        "high": 0.48330982714770837,
+        "low": 0.4772281443787384,
+        "tone": "aqua"
+      },
+      {
+        "frame": 232,
+        "high": -0.47699923453937065,
+        "low": -0.48155226076794594,
+        "tone": "coral"
+      }
+    ],
+    "peak": 0.5466325879096985,
+    "tolerance": 0.04,
+    "tones": 10
+  },
+  "case": "bellhop",
+  "inputs_sha256": {
+    "briefs/bellhop.json": "50dcf3682de5907718b235ad9178f3fba10d64cfd76b3fe7967801b69b1d3dfc",
+    "lab/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/__main__.py": "f5466946225d82bd4511482f36c2cf5ff5e7477949fac3b08909d8295d3dbce4",
+    "lab/cases/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/cases/bellhop.py": "3d37de32305b5ba38b95a2b783cf7a71eb6e4e0bd25cd2b2330c9f6b7c4b6b0c",
+    "lab/challenges.py": "985fe77ef3ca979aeb08181f5ad352df546f78c0befaf29b950ad13a9ad5b9ed",
+    "lab/core.py": "946692604735fc843d9a9d4ef86005c25e4cc61deaf7e3f5521c2580437672c6",
+    "lab/motion/requirements.txt": "ac5965b24e190ce78acb925a8a0aebbe0ea29fc038c5abe33bc49c4370ed08fe",
+    "lab/paint.py": "f2c45e1970571857e0aa7b0b77c6b492c9885ef2f18094b42b7c1a9a82faa11b",
+    "lab/quality.py": "cb90a19f1ccb067e00f3b43626dae296c54f15e43873354936f0969866468462",
+    "lab/scenes/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/scenes/bellhop.py": "0da459968fe1d4ed5cfe168748405a3e260d5340f353f88b5a422f925e148a96",
+    "lab/sound/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lab/sound/bellhop.py": "d4e058c6f8f33945cf523d425a378a5e07791abb81e1e2a36208ba67c848cb07",
+    "requirements.txt": "a509c49afed3ace9d354d2661e03c151c762d6c300da77c3c3b354be6a364615",
+    "skills/bellhop/SKILL.md": "b7215c9909eb52ee2b0015c9d06c24ac4cc42becdd612bd6d93d07e8a963a564",
+    "tools/bellhop_pair.py": "4795b02c2ef9c5a2fb3cb669022d35ea401fb20d0f839764bcd6d9a34a99c417"
+  },
+  "media_bytes": 2853049,
+  "media_sha256": "7eea24eeb87988f8fdbff0601986fc5aff4707a5902a9885fa3bf63ffbfe1d06",
+  "negative_control": {
+    "mutation": "retain opening directions for the two exchanged chords",
+    "reason": "pan mismatch F120 (4 sources)",
+    "rejected": true
+  },
+  "picture": {
+    "adjacent_crc_matches": 0,
+    "contact_sheet_frames": [
+      8,
+      36,
+      56,
+      78,
+      84,
+      120,
+      152,
+      172,
+      208,
+      232
+    ],
+    "frames_tested": 256,
+    "measurements": {
+      "anchors": 768,
+      "bell_observations": 512,
+      "clearance_limit_px": 1.8,
+      "contact_columns": 46,
+      "hits": [
+        {
+          "frame": 8,
+          "tone": "coral",
+          "x": -509.51239680329627
+        },
+        {
+          "frame": 32,
+          "tone": "aqua",
+          "x": 509.835842215973
+        },
+        {
+          "frame": 56,
+          "tone": "coral",
+          "x": -509.4420855883025
+        },
+        {
+          "frame": 56,
+          "tone": "aqua",
+          "x": 509.4242172860596
+        },
+        {
+          "frame": 120,
+          "tone": "coral",
+          "x": 509.4540719540719
+        },
+        {
+          "frame": 120,
+          "tone": "aqua",
+          "x": -509.51353794906424
+        },
+        {
+          "frame": 144,
+          "tone": "coral",
+          "x": 508.4888632840158
+        },
+        {
+          "frame": 144,
+          "tone": "aqua",
+          "x": -508.53707171967574
+        },
+        {
+          "frame": 208,
+          "tone": "aqua",
+          "x": 508.44916071198975
+        },
+        {
+          "frame": 232,
+          "tone": "coral",
+          "x": -509.2263845797532
+        }
+      ],
+      "max_clearance_error_px": 1.53279102821892,
+      "max_rail_px": 0.4799909870468078,
+      "max_stage_px": 0.8348746628883613,
+      "opencv": "4.13.0",
+      "package": "opencv-python-headless 4.13.0.92",
+      "rail_limit_px": 1.25,
+      "stage_limit_px": 1.25
+    }
+  },
+  "schema": 1,
+  "sheet_sha256": "5531263cc0ed56e8236cfd9cd1b8daee37d40eebc1a229fdf236ea828480a8e3",
+  "streams": {
+    "audio": "AAC stereo",
+    "color": "BT.709 limited",
+    "exact_pts": 256,
+    "fps": 60,
+    "frames": 256,
+    "height": 1080,
+    "sar": "1:1",
+    "seconds": 4.266666666666667,
+    "start_pts": 0,
+    "video": "H.264 yuv420p",
+    "width": 1920
+  },
+  "toolchain": {
+    "ffmpeg": "7.1.6-0+deb13u1",
+    "numpy": "2.3.5",
+    "pillow": "13.0.0",
+    "python": "3.12.16"
+  }
+}
