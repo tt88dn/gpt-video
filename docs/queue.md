@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| Two painted eyes follow one of two fireflies as a puppet banks its head | Recover the head plane and the centres of both eyes independently. Check each pupil against the declared firefly under the illustration’s sight-line convention. A deliberate change of target is valid. | The two pupils move by opposite offsets, so the average gaze still follows the firefly. A hidden eye, overlapping targets or missing reference must not clear. |
+| A miniature trolley assembled in close-up over clean cuts | Track a visible chassis mark, the wheel seat and its retainer. Separate chronological shots from declared exploded-view inserts. Allow a documented removal. | Five frames show a bare hub on the same unit after installation. Cut times, clicks and the final view still match. A hidden wheel seat cannot prove a dropout or a pass. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.

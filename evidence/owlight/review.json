@@ -1,0 +1,16 @@
+{
+  "case": "owlight",
+  "review_date": "2026-12-17",
+  "authoring_model": "gpt-6.3-astra",
+  "reasoning_effort": "persistent",
+  "proof_sha256": "67429675010706cfb86f9529fcc16a7c3746215856785ba1ee20ab9962574f4b",
+  "paired_sha256": "f89f36a0cde41b5ec4c9cbf08f21231d71e5e6451f66cb6f76e8f2e46e540d85",
+  "reviewed_sheets": true,
+  "review_type": "Agent inspection of both eight-frame decoded sheets, the F60 and F144 comparison and 20 additional decoded detail views. Not a human real-time playback test.",
+  "observation": "The chest pendant stays fixed while the owl banks. The honey firefly leads until the colour starts to change. At F120 the pendant is half mint; by F132 both pupils have crossed to mint. The alternate at F144 still faces honey under a gold pendant.",
+  "method": "OpenCV components, corner homography, two independent holdouts, separate fitted white and pupil contours, pigment and glint checks. Per-eye displacement relative to both observed targets, plus an independent pendant check.",
+  "checks": "Two briefs pass. Opposite displacements fail on F58-62 even though the mean residual vector stays below 0.48 units. At F60 the signed bearing errors are -34.64 and +20.36 degrees. One control reel gives six isolated contradictions and 22 unknowns, including a dark internal occlusion that contour fitting alone missed.",
+  "independent_cross_check": "Raw luma bounding boxes with a separate nominal six-point projection. Across the two valid clips and the split-pupil challenge, all 1440 classifications agree. No inferred position fills a missing observation.",
+  "transfer": "Original and split pupils were separately transcoded to fast CRF 24. The split version still yields five visible conflicts for each eye. An unreadable frame anywhere prevents full verification.",
+  "limits": "A painted plane, calibrated camera, controlled palette, two lanterns and a defined graphic convention. No assessment of human gaze, attention, animal behaviour, hidden features or all decoration."
+}

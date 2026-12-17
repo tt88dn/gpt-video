@@ -1,0 +1,13 @@
+{
+  "id": "owlight",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "frames": 240,
+  "audio": false,
+  "targets": ["honey", "mint"],
+  "turn": 108,
+  "blend_frames": 24,
+  "view": "painted face, fixed forest",
+  "sight": "42 units from each socket; blend the two displacements"
+}
