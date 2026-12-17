@@ -1,0 +1,17 @@
+{
+  "case": "pearlwake",
+  "review_date": "2026-12-17",
+  "authoring_model": "gpt-6.3-astra",
+  "reasoning_effort": "persistent",
+  "proof_sha256": "d21ae1b5e32995817e66bdc9bfe7365997e88d2bda94e61d0a9a7f896f4767ff",
+  "paired_sha256": "3a562474a7b18c0317d46d4f5c0620a60024226e60b62b7853577a112a657564",
+  "reviewed_sheets": true,
+  "review_type": "Agent inspection of both decoded eight-frame sheets, the F120/F154 comparison, nine native contact details F116-124 and six coral crops around the nudge. Programmatic checks on every decoded frame; not a human playback review.",
+  "observation": "Both pairs meet on the rosette. The gold-centred coral counter departs steeply in the elastic version. In the swap it nearly retraces its approach. The softer version opens more slowly, with the two centres visibly closer at F154.",
+  "method": "Require four stationary table studs. Identify coral-gold and jade-iris independently from rim and stone. Fit each outer contour and check a complete interior band. Locate the unique contact and recover its normal from the centres. Test each normal and tangential velocity, every step and every track position.",
+  "checks": "Both approved briefs pass 240 frames with 480 counters and 239 velocity intervals per body. Impact F120, normal (0.894427, 0.447214). Swapping velocities preserves 240 separations and midpoints plus 239 total momenta and energies but changes tangential speeds by +2.236068 and -2.236068 px/frame. The soft brief passes only when declared. A 4.472136 px nudge displaces F152-156 with step errors at F152 and F157. Ten ambiguous or missing-contact edits are unknown.",
+  "independent_cross_check": "Direct U/V masks recover all 480 centres per version in the elastic, soft, swap and nudge files. Long-baseline impulse cross products are +400 and -400 for the swap and zero for the rest. This endpoint check alone misses the nudge.",
+  "transfer": "Fast CRF 24 re-encodes lose 67 original and 12 swap readings. Both are unknown, not passes.",
+  "rebuild": "A clean Git source export reproduced the original MP4, proof and sheet byte for byte. Direct verify and challenge matched the run.",
+  "limits": "This is a test of a fixed, integer-grid illustration with unit masses, a declared rebound and a single visible frictionless impact. Not a calibration of arbitrary footage, hidden contacts, spin, surface friction, real material behaviour or audience perception."
+}

@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| Two smooth painted pucks glance off one another on a tabletop | Recover the contact normal from the two centres and radii. Measure each velocity before and after the oblique impact. Check the normal impulse and each tangential component separately under a frictionless brief. Compare an intentionally softer rebound. | Exchanging the full velocities of equal masses can conserve total momentum and kinetic energy while inventing a sideways impulse. An uncertain contact frame, hidden centre or ambiguous identity blocks the test. |
+| A fictional, unbranded 9:16 mobile strap personalizer commits A to B, flips to show the inside, then undoes to A | Register the moving insert and read its stamp against the committed selection on every legible frame. Keep camera, exterior, colour totals, selector and final state matched. Test a deliberate pending state separately. | The human-readable code still says A on the visible inside at F45–49 after B is committed. A hidden or poorly fitted insert must not clear. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.

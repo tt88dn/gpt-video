@@ -1,0 +1,16 @@
+{
+  "id": "pearlwake",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "frames": 240,
+  "audio": false,
+  "table": "fixed overhead, square pixels, no cuts",
+  "grid": "integer centres, linear travel between samples",
+  "bodies": ["coral-gold", "jade-iris"],
+  "mass_units": [1, 1],
+  "radius_squared_px": 8000,
+  "motion": "free translation, one instantaneous frictionless collision",
+  "beat": 120,
+  "restitution": 1.0
+}
