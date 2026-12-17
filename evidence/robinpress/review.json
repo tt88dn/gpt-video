@@ -1,0 +1,17 @@
+{
+  "authoring_model": "gpt-6.3-astra",
+  "case": "robinpress",
+  "checks": "Both native briefs pass 240/240 frames with 484 complete ink triangles, 720 surface registrations and 480 shoe pairs each. The F225 mirror changes +10234.572 to -10234.572 square pixels. The same 0.3728 px centre error, 0.3527 px maximum edge error and both untouched rollers would otherwise pass. A deliberate back view reads -10224.568 square pixels before correction. Other rejects: middle reversal at F93-95, 4 px open contact at F70, early impression at F165 and 6 px offset at F225. Twelve missing, ambiguous or ill-conditioned edits are unknown.",
+  "independent_cross_check": "Use the two native chroma planes with fixed colour windows and median positions, not RGB centroids or OpenCV contour area. All 484 triangles agree in sign for each approved brief. The only wrong signs in the two parity controls are paper F225 and roller F93-95 respectively.",
+  "limits": "Fixed orthographic cutaways, authored timings, distinct printed marks, visible registration and viewing tabs. This does not verify every feather, moving rim, arbitrary print geometry, hidden transfer dynamics or human perception.",
+  "method": "Register each moving surface from four pins. Check centre positions and shoe gaps, first visible ink and its persistence. Measure the ordered eye, breast and tail centroids, then correct signed area for the observed and declared face. Do not infer the side from the ink.",
+  "observation": "The green and pink shoes close before either print appears. The middle bird faces the type. On the paper the bird faces away from the type when seen from the front. In the two left-facing paper crops the ink looks plausible in isolation; the pink tab above the crown changes sides only in the authorised back view.",
+  "paired_sha256": "9292174d41852e08ecd9026f2d1808a242d2778f58308f53673e320cf73579bf",
+  "proof_sha256": "21c583032e8160688f552fac5ea9f75b7308cbfb522fbcfdc6babbb75ad781ac",
+  "reasoning_effort": "persistent",
+  "rebuild": "A clean Git source export reproduced the native MP4, decoded sheet and proof byte for byte. Direct verify and challenge matched the run.",
+  "review_date": "2026-12-17",
+  "review_type": "Agent inspection of both eight-frame decoded sheets, the three native F225 comparison crops and twelve additional decoded contact details. All-frame programmatic decode, not human playback.",
+  "reviewed_sheets": true,
+  "transfer": "Both fast CRF 24 copies lose contact evidence at F203, F207, F209 and F211. The original is unverified. The reflected version is rejected for an observed parity fault at F225 despite those separate unknowns."
+}

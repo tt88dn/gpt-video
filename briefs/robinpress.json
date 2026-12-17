@@ -1,0 +1,11 @@
+{
+  "id": "robinpress",
+  "width": 1920,
+  "height": 1080,
+  "frames": 240,
+  "fps": 60,
+  "audio": false,
+  "transfers": [[64, 70, 77], [160, 166, 173]],
+  "faces": ["front", "front", "front"],
+  "labels": ["eye", "breast", "tail"]
+}

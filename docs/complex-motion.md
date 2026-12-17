@@ -767,3 +767,32 @@ One golden chick lands in two enamel instruments. On the turquoise board two eye
 Run `python -m lab run yolkdrop`, `python -m lab verify yolkdrop`, `python -m lab challenge yolkdrop`, then `python -m tools.yolkdrop_pair`. Each native master has 240 distinct frames and exact sample times at 60 fps. The original and deeper squash stay within 0.201% and 0.238% of rest volume respectively; both reject their own profile enlargement. The altered original keeps the left half byte-identical on all 240 frames. Separately, a horizontal chord on native decoded luma at F120, using a threshold of 128 rather than fitted ellipse parameters, stays 418 px at the front and grows from 306 to 368 px in profile. A front-only gate would miss the pop. A separate [slice integration check](../evidence/yolkdrop/review.json) on 720 native frames, using luma and chroma instead of fitted axes, gives +19.86% at F120 and no other out-of-range frame.
 
 **Missing evidence is not a pass.** The pair run checks twelve single-frame edits and two lossier transfers. Nine edits that hide a feature or create conflicting measurements are unknown at F120, and the separate borderline edit holds for review. The CRF 24 clean transfer loses the platform reading at F110, F111, F189 and F211 and is not approved. The faulty transfer loses those four plus F113 and F131 but still proves the contradiction at F120. Do not infer hidden volume by averaging readable frames. The two views test the declared ellipsoid under calibrated artwork constraints. Two silhouettes cannot establish the volume of an arbitrary body, certify a camera setup or prove a real physical impact.
+
+## Robinpress: which way should the bird face?
+
+[Skill](../skills/robinpress/SKILL.md) · [Decoded gate](../lab/cases/robinpress.py) · [Three views of F225](../evidence/robinpress/comparison.jpg) · [Paired measurements](../evidence/robinpress/paired.json)
+
+Two contacts reverse the print twice. The bird starts facing right, appears on the middle roller facing left, then faces right again on the paper. But **a left-facing bird is correct if you are looking through the back of that sheet**. Look for the pink tab above it. The brief declares the viewing side in advance, and the tab must agree.
+
+### How to check the transfer
+
+1. Register all three moving windows in each decoded frame. Four turquoise pins must form a 340 × 284 px rectangle in the fixed upright view. Locate the pink tab separately, 54 px to the left (front) or right (back) of the centre. Do not use the shape of the bird to decide which side is visible.
+2. Track the two pairs of coloured shoes independently of the ink. The shoes are 28 px wide with centres 250 px from their own plate centres. In the 4:2:0 image the coloured core can lose one pixel on each side at odd positions. Check its observed size and use the calibrated width with the measured centres. Require zero gap at F64–77 and F160–173 only. The middle and last windows must be blank until F70 and F166 respectively. Require all three dots on every printed surface thereafter.
+3. Label the **violet eye, green breast, pink tail**, in that order. The original offsets from centre are (88, −32), (−18, 84) and (−70, −52) px. Reject uncertain components, any edge of 35 px or less, or an absolute area no greater than 0.065 times the longest edge squared. Do not sort by horizontal position. That would silently relabel the reflected bird.
+4. Use OpenCV 4.13.0 [connected components and signed contour area](https://docs.opencv.org/4.13.0/d3/dc0/group__imgproc__shape.html) ([Apache-2.0](https://github.com/opencv/opencv/blob/4.13.0/LICENSE), [wheel pin](../lab/motion/requirements.txt)). The default unsigned area cannot distinguish a reflection. Set `oriented=True` on the ordered triangle. With y increasing downwards the original is positive. Negate the observed sign for a back view; the corrected signs must be +, −, +. Separately require at most 1.15 px of centroid error, edge-length error and per-mark error after normalising horizontal handedness. That last check catches a rotation without confusing it with a mirror.
+
+The [4.13.0.92 wheel notice](https://pypi.org/project/opencv-python-headless/4.13.0.92/) distinguishes MIT packaging scripts from Apache-2.0 OpenCV and separately licensed binaries. The lab pins the dependency; it does not redistribute wheels, pretrained weights or third-party artwork.
+
+The [paired tool](../tools/robinpress_pair.py) also reads the native Cb and Cr planes without converting to RGB. Three disjoint colour ranges, median dot coordinates and a direct determinant recover 484 triangles per file, without reusing the component fits. They flag just the same sign changes in the first-roller and paper faults. This independent check uses the same colour and timing assumptions.
+
+| Decoded control | What a simpler test misses | Result |
+|---|---|---|
+| Front and back, 240 frames each | The back has negative paper area on screen (−10,224.568 px² at F225). | Both pass with their own tabs and briefs. |
+| Reflect just the print on the paper, F225 | The centre error stays 0.3728 px and the largest edge error stays 0.3527 px. All earlier windows are unchanged. | Signed area changes from +10,234.572 to −10,234.572 px². Reject only F225. |
+| Reflect the middle roller at F93–95 | The final paper looks fine. | Reject those three samples on the first transfer. |
+| Open a 4 px gap at F70; separately print one frame early at F165 | A plausible print can arrive across a gap. Closed shoes alone do not authorise early ink. | Contact and chronology fail independently. |
+| Shift the paper artwork 6 px, F225 | Correct sign and edge lengths. | Reject registration. |
+| Hide a feature, duplicate a label, show the wrong tab or flatten the triangle | A guessed view or sign can turn absence into approval. | Twelve edits return unknown. |
+| Re-encode front and fault with libx264, fast, CRF 24 | The shoe boundaries become uncertain at F203, F207, F209 and F211 in both. | Original unknown. The faulty copy still shows the wrong sign at F225 (−10,225.434 px²), so it is rejected. |
+
+Run `python -m lab run robinpress` and `python -m tools.robinpress_pair` with the front-view brief. These toy cutaways display the flat artwork upright. They do not infer hidden roller geometry, arbitrary camera motion or ink behaviour. Passing the three marks does not prove that every feather, spoke or other unmeasured detail is correct.

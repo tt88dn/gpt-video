@@ -4,6 +4,6 @@ The following are hypotheses, **not completed renders**. Each needs original sou
 
 | Problem | Candidate test | Plausible silent failure |
 |---|---|---|
-| A letterpress toy transfers a three-mark bird stamp through two rollers | Register three labelled, non-collinear ink marks on each visible surface. Check the orientation of the ordered triangle after each contact, accounting for the declared viewing side. Compare a one-contact transfer under its own brief. | A mirrored hand-off puts the whole mark at the right location and size but flips its handedness. A hidden ink dot, almost straight triangle or unknown viewing side leaves handedness unverified. |
+| Two smooth painted pucks glance off one another on a tabletop | Recover the contact normal from the two centres and radii. Measure each velocity before and after the oblique impact. Check the normal impulse and each tangential component separately under a frictionless brief. Compare an intentionally softer rebound. | Exchanging the full velocities of equal masses can conserve total momentum and kinetic energy while inventing a sideways impulse. An uncertain contact frame, hidden centre or ambiguous identity blocks the test. |
 
 After the queue is exhausted, first identify an untested failure mode, then propose a new study. Keep research links out of the verified list until local tests pass.
